@@ -1,0 +1,1336 @@
+{
+  "pandora-os4020": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "01fb71af15ca328e7ef5e3e06e5fb6b4",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4050",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "9851109679c697c146bba35ccc644b2f",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4050",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "b6200f3a7ee100c718f77f113aec6679",
+      "digest": "de3620d143d0157941b188fe0bfe48e7e154f55df20fce49c9bc09a3aeb421d7",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4050",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "6cec7ff108be191bef5ab18421c37a23",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4050",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "40e3771d5bcf1615e68d37b7e89c0902",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4050",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "cc70368a41909b329fc23027de1fac2e",
+      "digest": "e4f09caf6642a562481a2a6a4f21620c60f4469a0d3be39f52336978159dfa7f",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4050",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "2218a8ecb41028b4390a125b768f2432",
+      "digest": "a5295c29a156f24ee5646077b16d2915f4cf46ab1221c8ed7047ecb323a5faa3",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4050",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "4e157355b4a878a56d79dd1f093ce0fd",
+      "digest": "c17ff2eb3d656d2fa2fd91c393dcfc91ed86dc691c2524d600870396fd5a25cf",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4050",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "477e33c39514bd5370709e3b37328d92",
+      "digest": "449ce36eb4fa33d43ca959fa24cf3b7aa1cbded0fd32bc7acb75dfad61eca248",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4050",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "c3816d998bfbded81d65ad399723111e",
+      "digest": "6c5b76e70e01b323d15ee09f74d9f2307612b922cfceed7f68cd9234eccb6fac",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4050",
+        "pandora-os4060"
+      ]
+    }
+  },
+  "pandora-os4050": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "e124450c9fa1399174bb0c3b6387fc76",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "a8788b2f406a5a4c5edfe6379074846e",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "291902b21bb8506484ea79cc016987a3",
+      "digest": "de3620d143d0157941b188fe0bfe48e7e154f55df20fce49c9bc09a3aeb421d7",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "6b313a2a69a6450ee9ffc40b85fa45c2",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "565cecc132ee6ab9574f1becaad0f8a2",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "b2a1e5b27d0f72a7beb1f8b39eaacd0d",
+      "digest": "e4f09caf6642a562481a2a6a4f21620c60f4469a0d3be39f52336978159dfa7f",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "68ec32b726a734fa370e683a72d8195d",
+      "digest": "a5295c29a156f24ee5646077b16d2915f4cf46ab1221c8ed7047ecb323a5faa3",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "f888c6ba3cc1ef3b085ceda733aa3fed",
+      "digest": "c17ff2eb3d656d2fa2fd91c393dcfc91ed86dc691c2524d600870396fd5a25cf",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "88310b12254e3b75620c06508d43508b",
+      "digest": "449ce36eb4fa33d43ca959fa24cf3b7aa1cbded0fd32bc7acb75dfad61eca248",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "790192864f3b8d207baa6cca4c90ca17",
+      "digest": "6c5b76e70e01b323d15ee09f74d9f2307612b922cfceed7f68cd9234eccb6fac",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4060"
+      ]
+    }
+  },
+  "pandora-os4060": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "19bae20e7c8a03e95e225123370a121d",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4050"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "214baea12e9bbbb1193b06f3542f27ef",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4050"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "1290282d4a8a115ff04ec7f9f8643fe8",
+      "digest": "de3620d143d0157941b188fe0bfe48e7e154f55df20fce49c9bc09a3aeb421d7",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4050"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "a389e733dde76514a95bb41fa528d9f3",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4050"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "0a7ef9c3df6ef7681f694a6b84d62674",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4050"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "ae7c38b3abb60065b3a08c37041d47e5",
+      "digest": "e4f09caf6642a562481a2a6a4f21620c60f4469a0d3be39f52336978159dfa7f",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4050"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "04423464b518f6bb31d89ab0f374cbee",
+      "digest": "a5295c29a156f24ee5646077b16d2915f4cf46ab1221c8ed7047ecb323a5faa3",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4050"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "08c5eee98740aee7a4585422d0b0192b",
+      "digest": "c17ff2eb3d656d2fa2fd91c393dcfc91ed86dc691c2524d600870396fd5a25cf",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4050"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "951e69dd549efc5022b0060698204310",
+      "digest": "449ce36eb4fa33d43ca959fa24cf3b7aa1cbded0fd32bc7acb75dfad61eca248",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4050"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "2980b19bc90ec57f03a07f04cadce019",
+      "digest": "6c5b76e70e01b323d15ee09f74d9f2307612b922cfceed7f68cd9234eccb6fac",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "pandora-os4020",
+        "pandora-os4050"
+      ]
+    }
+  },
+  "popsicle": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "b11dc9b66ca3df89379405844fd72d0b",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle-os4020",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "e60bcf5de3e58995144264218b7c8659",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle-os4020",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "596b730e83a55fbdb3b439db1b603ae3",
+      "digest": "72b971236b01ddf3a35d66e6ce5a5870e36d9745b4a6dca9184128b0709971f0",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle-os4020",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "40a134adb3e7662d3f4b9bb7a69b1496",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle-os4020",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "33f363ff2bc019dc9979484af98fa047",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle-os4020",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "288fa83d7a45000e53b4100625a7185b",
+      "digest": "3bfbd6e03b9d491dd862fb7d7a1f1afefe0a96e257fc7fee928438b8b1a6c5e3",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle-os4020",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "b6a80519265103dd80cd906e8b827a8e",
+      "digest": "5ca808f1ca163e62fc302bd65bc8b12d484aa69c7455769f9b71f6a00c40f941",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle-os4020",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "d741ca4870ccbd5f6e4622648bf8494b",
+      "digest": "21ed96a3ee97b9645030450a7d610e897cb07c0052a25b16313700cc1a9ddbf8",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle-os4020",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "cda60d9d18af8b18a999e6ef9f84a89c",
+      "digest": "ec794424f1df8a58ad186e92f2f62ed4500f42935a487d8446ca2ffad551ffde",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle-os4020",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "5b250c3fed380147335a7ca2beaaa40e",
+      "digest": "3b339485b42893610919a47471593ea36ea48c357121981d508c7381fe935d43",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle-os4020",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    }
+  },
+  "popsicle-os4020": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "133f48b6f5b6e674023fa410d8516b21",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "bb87fc3b9fbd981dff4e370b2e486c6a",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "6b60ff0c2b53af907146192dff4ea5ed",
+      "digest": "72b971236b01ddf3a35d66e6ce5a5870e36d9745b4a6dca9184128b0709971f0",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "f5aff70dafb3c352bd198052e109c3ae",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "e82d0b2b48e19b12b0cba04bafa1e598",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "3c04d28c58bd4d9f67a438bf52df65f0",
+      "digest": "3bfbd6e03b9d491dd862fb7d7a1f1afefe0a96e257fc7fee928438b8b1a6c5e3",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "34fc16e0c29a525fb1d493010b5a7818",
+      "digest": "5ca808f1ca163e62fc302bd65bc8b12d484aa69c7455769f9b71f6a00c40f941",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "2020030b899b09fdb26773aac7f5fef9",
+      "digest": "21ed96a3ee97b9645030450a7d610e897cb07c0052a25b16313700cc1a9ddbf8",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "17a995be3b5601111e28f91261b2cac0",
+      "digest": "ec794424f1df8a58ad186e92f2f62ed4500f42935a487d8446ca2ffad551ffde",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "76af8a84f47c82bdea405336f352c6cd",
+      "digest": "3b339485b42893610919a47471593ea36ea48c357121981d508c7381fe935d43",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4050",
+        "popsicle-os4060"
+      ]
+    }
+  },
+  "popsicle-os4050": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "84256e0448d9bfddad0417014d298ed1",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4020",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "978838c26b2b509a1b16b72d7cb18e81",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4020",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "d4c8cdf6629c871d9f3a551395225d07",
+      "digest": "72b971236b01ddf3a35d66e6ce5a5870e36d9745b4a6dca9184128b0709971f0",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4020",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "3df2a62b34dc0ec3b325dfb269ea94e6",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4020",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "9af7c55f0d04aa03b09d8da0cc7a5b99",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4020",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "de193a79eb223c051f3674b4991445e9",
+      "digest": "3bfbd6e03b9d491dd862fb7d7a1f1afefe0a96e257fc7fee928438b8b1a6c5e3",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4020",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "54ccfad9ec80a3d526336371a1d088b8",
+      "digest": "5ca808f1ca163e62fc302bd65bc8b12d484aa69c7455769f9b71f6a00c40f941",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4020",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "dd1240d813e6d27a19f7893c6c92adee",
+      "digest": "21ed96a3ee97b9645030450a7d610e897cb07c0052a25b16313700cc1a9ddbf8",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4020",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "96c55ce3bfe26ff77a7262f84e2af155",
+      "digest": "ec794424f1df8a58ad186e92f2f62ed4500f42935a487d8446ca2ffad551ffde",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4020",
+        "popsicle-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "4933db38fa4ae47848b8a96fb97cc05b",
+      "digest": "3b339485b42893610919a47471593ea36ea48c357121981d508c7381fe935d43",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "popsicle",
+        "popsicle-os4020",
+        "popsicle-os4060"
+      ]
+    }
+  },
+  "pudding": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "a817226c4510295e3f5de34be03a5888",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "1d7d4506b2f1e600f87267ab9a227ca0",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "486b39c4282ec74d7912c2bd870e1b8a",
+      "digest": "cd3ba15032f923fd7a87458d406332e908039734f35603d0905a3e78bc874355",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "b2a079b974ffd2c5d89039645bf0d98e",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "04ffed4dcf78122468560f7028cfcbd6",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "2519472e6b7f7cdd11165db22862e9b9",
+      "digest": "45aab3752626c3be17409336e6dc3f9ce3f0275b9862d60bfd2f4aa675da2b27",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "9509ae8eddf81d0ace280efb4a7aad9b",
+      "digest": "1e9f72ed5e11155cf67ab4ad208ed0f7129faf8adbce7138db503137918e2f49",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "e3f5265560a1304af29fcc9d7a2ca60d",
+      "digest": "ec8df6334afeeab8033799e5a8d6ed177267a479069dc7cb077ae097890229a8",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "5e23f65fb23f702a0ebf0b10c4b84bbe",
+      "digest": "419f22498e7f4d857ce04be48678f760b77967e60fdb64c0e326031d6fbbea5c",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "4b1eecc8ee3f4941272c27cf12f66a9e",
+      "digest": "3bd56e5667e090cb6459d16a3e723ba26735d7922346f05af61a81b9e29c1e8f",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    }
+  },
+  "pudding-os4020": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "3ea4fb5f77b88ebd6c725674e3f84549",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "2febc99acc1a0baf5b0aa4fa17f301b5",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "78aa9b455bbd2fdd217d7c664214f1d2",
+      "digest": "cd3ba15032f923fd7a87458d406332e908039734f35603d0905a3e78bc874355",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "9e647ed8cec9d951f75f6fc3638d9a7e",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "71650f912f62dde15913c2b6068e54c8",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "49d6c20038a87a8b2e48871c40e7ac32",
+      "digest": "45aab3752626c3be17409336e6dc3f9ce3f0275b9862d60bfd2f4aa675da2b27",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "ac02776839a5310d17eaaeda2aba8e34",
+      "digest": "1e9f72ed5e11155cf67ab4ad208ed0f7129faf8adbce7138db503137918e2f49",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "f7873e0b652e9f087050fcd264fb1454",
+      "digest": "ec8df6334afeeab8033799e5a8d6ed177267a479069dc7cb077ae097890229a8",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "4172fd84f2828e33bade85c9c5f86374",
+      "digest": "419f22498e7f4d857ce04be48678f760b77967e60fdb64c0e326031d6fbbea5c",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "d7d6655f97fc736a9066a1b8baf9d7a0",
+      "digest": "3bd56e5667e090cb6459d16a3e723ba26735d7922346f05af61a81b9e29c1e8f",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4040",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    }
+  },
+  "pudding-os4040": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "056a40c7e8bfa724a35964b05949e38b",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "62c4309dfb9f5af903d953383d02785a",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "a47e7cdc7befd15e9f245c768e50e445",
+      "digest": "cd3ba15032f923fd7a87458d406332e908039734f35603d0905a3e78bc874355",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "85dd8cd01df225a1c54b924be63d969e",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "cc410cb144edd77a4eb64c501cc84edc",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "205cdf2e0357fa726ebe98ad5f1b5cf1",
+      "digest": "45aab3752626c3be17409336e6dc3f9ce3f0275b9862d60bfd2f4aa675da2b27",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "1395545ba5e0e6c22ac00c40312f4cfc",
+      "digest": "1e9f72ed5e11155cf67ab4ad208ed0f7129faf8adbce7138db503137918e2f49",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "8c0f7f670b4325ac6bd542fbcd14b0c2",
+      "digest": "ec8df6334afeeab8033799e5a8d6ed177267a479069dc7cb077ae097890229a8",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "9a7e960c44f8b76cfae78fe0d6f35bea",
+      "digest": "419f22498e7f4d857ce04be48678f760b77967e60fdb64c0e326031d6fbbea5c",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "63b6aecb1da86459765f13e338eacd69",
+      "digest": "3bd56e5667e090cb6459d16a3e723ba26735d7922346f05af61a81b9e29c1e8f",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4050",
+        "pudding-os4060"
+      ]
+    }
+  },
+  "pudding-os4050": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "20b9d6de2a59addf162fdfe4ada0ecc0",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "6647e570af64c20727bf832ba4d36219",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "0a4a81a6cd9da99027fa3bad879cfb1b",
+      "digest": "cd3ba15032f923fd7a87458d406332e908039734f35603d0905a3e78bc874355",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "a195d14764a2fbc4ddf095dfcd1380ac",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "090c37d5bd7f1c400cfcbeda11cf6cc3",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "47d426340a9aecdae670f0446d8ad1b8",
+      "digest": "45aab3752626c3be17409336e6dc3f9ce3f0275b9862d60bfd2f4aa675da2b27",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "a3972343e4d60bebfd5f90be6dcabc6f",
+      "digest": "1e9f72ed5e11155cf67ab4ad208ed0f7129faf8adbce7138db503137918e2f49",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "f2d66f1a3f70b80834737e983440e8b7",
+      "digest": "ec8df6334afeeab8033799e5a8d6ed177267a479069dc7cb077ae097890229a8",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "f4336841d7c761d9c0585e5d742ff0bc",
+      "digest": "419f22498e7f4d857ce04be48678f760b77967e60fdb64c0e326031d6fbbea5c",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "cb62f93ec473a928d3dff4e5678f3365",
+      "digest": "3bd56e5667e090cb6459d16a3e723ba26735d7922346f05af61a81b9e29c1e8f",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "pudding",
+        "pudding-os4020",
+        "pudding-os4040",
+        "pudding-os4060"
+      ]
+    }
+  },
+  "myron-os4040": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "67239aef2903b805c69ad11679ab007a",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4050",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "309c035f6c8b8826e8836584e24e088e",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4050",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "e37b6223462c0df5ffc9e5207a93be52",
+      "digest": "eef061373075e45c3521d1c522ee3eb3ef8abe9472589fad9f0f2015dcc07226",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4050",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "6c5e16e8f790ba21bbba1b18b305ad99",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4050",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "dffb342393aeff361910aa2d59e8f850",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4050",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "86cf3012a0920e6d5a0df648cc7c43f4",
+      "digest": "7b7126dabf1d1f9fb46d8a0ceeb5531c630571928e244892621bdd9ef93818f4",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4050",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "6ff8255d23fa4ddc228ee526f61554a5",
+      "digest": "090578146ce1cfcfcf098ea97431f89ea127f2d3c327e2477a3a9db60752a10d",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4050",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "a03bbd1ca624de014e75f26e1ce337d9",
+      "digest": "123ddf17ee39ae795909f508fcb0110101303d2e42e0b5f6331885b6bf689e77",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4050",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "74e0c08396a16d3b1f35d0a43d92dad6",
+      "digest": "1788a402cbee1e3b5ce45b0ee4eec3f14cd770eaac14b55c635cfa1350d00003",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4050",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "40d0ff9c727dffabec4da5c276ce87c2",
+      "digest": "300a50ba0521c582e065a1498938a70f21e6fc3d502422de2c1a66d5843c2b94",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4050",
+        "myron-os4060"
+      ]
+    }
+  },
+  "myron-os4050": {
+    "lib64/camera/components/com.qti.hwcfg.bps.so": {
+      "buildID": "41a1491187d55e31a21e1bb85259401b",
+      "digest": "6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d",
+      "size": 117904,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4040",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ife.so": {
+      "buildID": "1c97de5a8891cbd0f1a36a97671d062f",
+      "digest": "f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c",
+      "size": 150664,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4040",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ipe.so": {
+      "buildID": "9047cf17774ed7ffea2eeaac8ceb5bbc",
+      "digest": "eef061373075e45c3521d1c522ee3eb3ef8abe9472589fad9f0f2015dcc07226",
+      "size": 236816,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4040",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.mctfe.so": {
+      "buildID": "47210004e5a9564eeca605ff6c7a24ca",
+      "digest": "540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698",
+      "size": 85160,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4040",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.hwcfg.ofe.so": {
+      "buildID": "dae061bf5bbb2fa3a4551b5d21d4b080",
+      "digest": "542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e",
+      "size": 118072,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4040",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv2.so": {
+      "buildID": "559bcda09e310b57f02fc0055ec25688",
+      "digest": "7b7126dabf1d1f9fb46d8a0ceeb5531c630571928e244892621bdd9ef93818f4",
+      "size": 516168,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4040",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.eisv3.so": {
+      "buildID": "df70ead93b137994400191d3e42b85b4",
+      "digest": "090578146ce1cfcfcf098ea97431f89ea127f2d3c327e2477a3a9db60752a10d",
+      "size": 516488,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4040",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.fd.so": {
+      "buildID": "245420660ae141f4c7152adf74de5288",
+      "digest": "123ddf17ee39ae795909f508fcb0110101303d2e42e0b5f6331885b6bf689e77",
+      "size": 583528,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4040",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.gme.so": {
+      "buildID": "01396b171f4e1e74891ba41606d0d982",
+      "digest": "1788a402cbee1e3b5ce45b0ee4eec3f14cd770eaac14b55c635cfa1350d00003",
+      "size": 1242144,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4040",
+        "myron-os4060"
+      ]
+    },
+    "lib64/camera/components/com.qti.node.muxer.so": {
+      "buildID": "40701cd53270f02d32aa205cb677bda0",
+      "digest": "300a50ba0521c582e065a1498938a70f21e6fc3d502422de2c1a66d5843c2b94",
+      "size": 286320,
+      "offset": 776,
+      "historicalAliases": [
+        "myron-os4040",
+        "myron-os4060"
+      ]
+    }
+  }
+}

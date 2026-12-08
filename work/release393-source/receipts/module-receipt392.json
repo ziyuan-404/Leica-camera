@@ -1,0 +1,24 @@
+{
+  "status": "PASS_HOST_DIAGNOSTIC_MODULE",
+  "candidateVersion": 392,
+  "baselineVersion": 391,
+  "candidateModule": "/Volumes/d/18pm_camera/work/remote17-bokeh75-20261104/candidate/module",
+  "candidateTreeSHA256": "cebf5cf89832d78ebe8e1a6dce4d61abe99d640ec598e20f4718edb444d0dc0e",
+  "changed": [
+    ".guard-proof",
+    "Leica-camera-0.391-build391.apk",
+    "Leica-camera-0.392-build392.apk",
+    "README.md",
+    "controls.zip",
+    "customize.sh",
+    "install.sha256",
+    "module.prop",
+    "runtime.sha256",
+    "service.sh",
+    "source-scripts.json"
+  ],
+  "pCheck": "",
+  "apkSHA256": "cf1823773ab61b44d16abd6f098056b7dbcaa87fdae276e3d0773d40bd5ddffa",
+  "phoneVerified": false,
+  "issuesFixed": false
+}

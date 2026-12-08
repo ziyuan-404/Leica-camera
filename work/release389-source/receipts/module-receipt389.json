@@ -1,0 +1,33 @@
+{
+  "status": "PASS_HOST_FOUR4060_389_MODULE",
+  "candidateVersion": 389,
+  "baselineVersion": 388,
+  "candidateModule": "/Volumes/d/18pm_camera/work/series4060-build389-20261104/candidate/module",
+  "candidateTreeSHA256": "bf0ca80cc4c23b3d85fc43b313d8f25a19bc83a5320094dd713323c8cd39181d",
+  "changed": [
+    ".guard-proof",
+    "Leica-camera-0.388-build388.apk",
+    "Leica-camera-0.389-build389.apk",
+    "README.md",
+    "controls.zip",
+    "customize.sh",
+    "install.sha256",
+    "module.prop",
+    "profiles/myron-os4060/legendbokehsnapshot.json",
+    "profiles/myron-os4060/monopanbokehsnapshot.json",
+    "profiles/pandora-os4060/legendbokehsnapshot.json",
+    "profiles/pandora-os4060/monopanbokehsnapshot.json",
+    "profiles/popsicle-os4060/legendbokehsnapshot.json",
+    "profiles/popsicle-os4060/monopanbokehsnapshot.json",
+    "profiles/pudding-os4060/legendbokehsnapshot.json",
+    "profiles/pudding-os4060/monopanbokehsnapshot.json",
+    "runtime.sha256",
+    "service.sh",
+    "source-scripts.json"
+  ],
+  "profileCount": 16,
+  "pCheck": "",
+  "apkSHA256": "9d8261372bedd38d321e6ab0e7297e8f3b0b5f14876bb0925c6f9a825adc3903",
+  "phoneVerified": false,
+  "releaseZipBuilt": false
+}

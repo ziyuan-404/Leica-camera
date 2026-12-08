@@ -1,0 +1,16 @@
+{
+  "device": "popsicle-os40040",
+  "experimental": true,
+  "deviceTested": false,
+  "identity": "actual ELF and configuration fingerprints",
+  "manualProColorCalibrationCopied": false,
+  "m9MainGainFactors": null,
+  "sourceProfile": "popsicle-os4020",
+  "firmware": "OS4.0.0.40",
+  "runtimeStatus": "pending-device-validation",
+  "imageStatus": "pending-device-validation",
+  "releaseReady": false,
+  "policyBoundaryReviewStatus": "root-approved-narrow-identity-guard; whole-callgraph-equivalence-failed",
+  "nativeManifestPathCount": 296,
+  "configManifestPathCount": 584
+}

@@ -1,0 +1,15 @@
+{
+  "device": "myron-os4040",
+  "experimental": true,
+  "deviceTested": false,
+  "identity": "actual ELF and configuration fingerprints",
+  "manualProColorCalibrationCopied": false,
+  "m9MainGainFactors": null,
+  "baseVersion": 230,
+  "manualColorCalibration": false,
+  "sourceStrategy": "Nezha OS4.0.0.28 original M3/M9; device calibration only",
+  "rawProcessingMethod": "shared 17Pro guarded continuous phase trial",
+  "savedOutputContractsVerified": false,
+  "teleSpecialQueryModeRemapEnabled": false,
+  "phoneVerified": false
+}

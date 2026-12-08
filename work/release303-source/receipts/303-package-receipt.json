@@ -1,0 +1,32 @@
+{
+  "status": "PASS_HOST_ONLY",
+  "versionCode": 303,
+  "versionName": "0.303",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.303-build303-PM-Capture-Test-KernelSU.zip",
+  "zipSHA256": "9ed158b674aeb79b04e42b18c2af018cc52dd957abc7e55849626fb94a785c6d",
+  "zipBytes": 909584195,
+  "zipMemberCount": 245,
+  "zipHardlinkedToEvidence": true,
+  "changedModuleFiles": [
+    ".guard-proof",
+    "README.md",
+    "controls.zip",
+    "customize.sh",
+    "diagnostics.sh",
+    "install.sha256",
+    "module.prop",
+    "runtime.sha256",
+    "service.sh"
+  ],
+  "sourceAlgorithmPayloadsPreserved": true,
+  "frozen302Unchanged": true,
+  "allNativeProfilesPreserved": true,
+  "runtimeIndexSHA256": "a12ed71d552d700a542f50d8bdead1920b1879c249ebe06efce97599bfeb47e4",
+  "pCheck": "",
+  "diagnosticsReceiptSHA256": "12d6bebedad5842c42517f4eed5c9fa5dc6c6c6868f22e647908059592792786",
+  "inherited302CallerFix": true,
+  "additionalNativeFix": false,
+  "phoneAccessed": false,
+  "deviceVerified": false,
+  "nativeCrashFixed": false
+}

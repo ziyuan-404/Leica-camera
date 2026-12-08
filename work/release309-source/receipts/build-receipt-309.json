@@ -1,0 +1,58 @@
+{
+  "versionCode": 309,
+  "versionName": "0.309",
+  "apk": "/Volumes/d/18pm_camera/work/rawguard309-20261026/build-output-309/309/leica-camera-0.309-build309.apk",
+  "apkSHA256": "c3b0b740170a7eba215a9aed98fa275c24226bebf0b5742526b039a4eae7f0be",
+  "apkBytes": 164759,
+  "sourceDir": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309",
+  "sourceFileCount": 37,
+  "sourceFreezeSHA256": "4a31140658ae2a730cb8f7586a70b7814b0e60dd452f7221686c874c572df75d",
+  "baselineBuildReceiptSHA256": "aa6f94cbd0c8cd4575d0e7303ebe42c1d99d5b3cb6c74d37a7960b829f3c0760",
+  "applicationLabel": "Leica camera",
+  "launcherLabel": "Leica camera",
+  "scope": [
+    "com.android.camera",
+    "com.miui.mediaeditor"
+  ],
+  "apkVerification": {
+    "versionCode": 309,
+    "versionName": "0.309",
+    "apkSHA256": "c3b0b740170a7eba215a9aed98fa275c24226bebf0b5742526b039a4eae7f0be",
+    "apkBytes": 164759,
+    "certificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "label": "Leica camera",
+    "launcherLabel": "Leica camera",
+    "scope": [
+      "com.android.camera",
+      "com.miui.mediaeditor"
+    ],
+    "badgingVersionLabelVerified": true
+  },
+  "onlyVersionMarkerClassChanged": [
+    "com/kobbin/leicaflavor/LeicaFlavor.class"
+  ],
+  "classTree309SHA256": "df4a41f3320c5b0b5a83474c241fb9f692ff0743d5d1cb0671019d488baa34a5",
+  "classTree308SHA256": "39597a7c3c8c8828aa02cac608c8725e20d636a58ac9127a82d5d92712b5e419",
+  "normalizedDexMatches308AfterVersionMarker": true,
+  "launcherIconsByteIdenticalTo308": true,
+  "apkMemberDeltaVs308": {
+    "sameMemberInventory": true,
+    "changedMembers": [
+      "AndroidManifest.xml",
+      "META-INF/ANDROIDD.RSA",
+      "META-INF/ANDROIDD.SF",
+      "META-INF/MANIFEST.MF",
+      "classes.dex"
+    ],
+    "nonRuntimeAndSignatureMembersByteIdentical": true
+  },
+  "editorTaskHistoryMainSelfCheck": {
+    "status": "PASS",
+    "stdout": "PASS: editor task history scope, nested context, gate consumption and thread isolation checks",
+    "returnCode": 0,
+    "checks": [
+      "EditorTaskHistory.main source self-check"
+    ]
+  },
+  "deviceVerified": false
+}

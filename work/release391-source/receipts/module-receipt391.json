@@ -1,0 +1,28 @@
+{
+  "status": "PASS_HOST_FOUR4060_391_MODULE",
+  "candidateVersion": 391,
+  "baselineVersion": 390,
+  "candidateModule": "/Volumes/d/18pm_camera/work/remote-multidevice391-20261104/candidate/module",
+  "candidateTreeSHA256": "a8ed853195b04ec8ca8a2f5685b683baa69b9198608944600326a164f4fbb1d1",
+  "changed": [
+    ".guard-proof",
+    "Leica-camera-0.390-build390.apk",
+    "Leica-camera-0.391-build391.apk",
+    "README.md",
+    "controls.zip",
+    "customize.sh",
+    "install.sha256",
+    "module.prop",
+    "profiles/myron-os4060/scripts/native.js",
+    "profiles/popsicle-os4060/scripts/native.js",
+    "profiles/pudding-os4060/scripts/native.js",
+    "runtime.sha256",
+    "service.sh",
+    "source-scripts.json"
+  ],
+  "profileCount": 16,
+  "pCheck": "",
+  "apkSHA256": "a7be88d79c523b18ec7825162b0712ef0a56209b47278d82a9d11b735ffcffb9",
+  "phoneVerified": false,
+  "releaseZipBuilt": false
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS_HOST_ONLY",
+  "buildReceiptSHA256": "9057afcbe8c34d5ac914225e7b45a09b20a397fd4e46dc482fb7cf10de2904db",
+  "sourceReceiptSHA256": "d72afb90051d94588337ac2957c833b1f7bcca1cf36c40241efcbec09a078ae9",
+  "apkVerification": {
+    "versionCode": 307,
+    "versionName": "0.307",
+    "apkSHA256": "91b227939b7aaeca4f1730bf24ce0faf555611b34d6b130b2a84a4c4ffa3746b",
+    "apkBytes": 164759,
+    "certificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "label": "Leica camera",
+    "launcherLabel": "Leica camera",
+    "scope": [
+      "com.android.camera",
+      "com.miui.mediaeditor"
+    ],
+    "badgingVersionLabelVerified": true
+  },
+  "preR8ClassDeltaPassed": true,
+  "apkMemberDeltaPassed": true,
+  "editorTaskHistoryMainSelfCheck": {
+    "status": "PASS",
+    "stdout": "PASS: editor task history scope, nested context, gate consumption and thread isolation checks",
+    "returnCode": 0,
+    "checks": [
+      "EditorTaskHistory.main source self-check"
+    ]
+  },
+  "labelAndLauncherVerified": true,
+  "signerMatchesFrozen304": true,
+  "scopeMatchesFrozen304": true,
+  "frozen304dInputsUnchanged": true,
+  "phoneAccessed": false,
+  "deviceVerified": false,
+  "zipBuilt": false
+}

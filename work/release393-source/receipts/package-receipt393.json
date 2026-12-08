@@ -1,0 +1,16 @@
+{
+  "status": "PASS_PUDDING4050_EXPERIMENTAL_ZIP",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.393-build393-Pudding4050-M10R-Experimental-KernelSU.zip",
+  "sha256": "103ff8c0f87c24123ff7d9e8d2b0d6e21d00f23f9dfc341c030d745669b0ee99",
+  "bytes": 995586855,
+  "entries": 350,
+  "version": 393,
+  "moduleTree": "a955766a776030de19dbaf33721642bc07058aca0f5b7881bf899e265397e6fd",
+  "warnings": [
+    "Pudding 4.0.5 M10R and bokeh are offline experimental only",
+    "75mm crash remains unresolved",
+    "17PM overexposure unresolved",
+    "No target phone testing"
+  ],
+  "phoneVerifiedComplete": false
+}

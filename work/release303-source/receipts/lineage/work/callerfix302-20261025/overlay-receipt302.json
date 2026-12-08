@@ -1,0 +1,385 @@
+{
+  "status": "PASS_HOST_ONLY",
+  "scope": "two profile overlays only; no module assembly",
+  "rootCallsiteAudit": "/Volumes/d/18pm_camera/work/diagnostics301-return-20261025/caller-guard-audit.json",
+  "rootCallsiteAuditSHA256": "fdd20431eed9ea0beeb4e78bcab27ec32a5241ece3e7bd18f6d04505840bead7",
+  "auditedRvas": {
+    "pudding-os4050": {
+      "buildID": "cb9cfcf815e5f986f7e27b2261edcf27",
+      "ELFSHA256": "8c6ce627d682d498419ea9e2d247259f1d3561ce96f27ad54a179e24dd595efd",
+      "configuredOld": "0x1bd9c0",
+      "verifiedEngineCaller": "0x1ba5d0",
+      "blrAt": "0x1ba5cc",
+      "returnAt": "0x1ba5d0"
+    },
+    "popsicle-os4050": {
+      "buildID": "6a2cbd2411115890cb59730eacaefb8a",
+      "ELFSHA256": "fe8bad33bbdf4074fc1d8f4858e0d199b3e71c537d7de5bb0f7418c72f05756e",
+      "configuredOld": "0xc6430",
+      "verifiedEngineCaller": "0x14f130",
+      "blrAt": "0x14f12c",
+      "returnAt": "0x14f130"
+    }
+  },
+  "sourceModule": "/Volumes/d/18pm_camera/work/diagnostics301-20261025/candidate301",
+  "sourceFilesUnchangedByConstruction": true,
+  "profileSpecConsistencyBefore": {
+    "profileCount": 11,
+    "rows": [
+      {
+        "profile": "myron-os4040",
+        "engineCaller": "0x6fd80",
+        "prepare": "0x6fd80",
+        "routeArgument": "0x6fd80",
+        "diagnostic": "0x6fd80",
+        "routeGuard": "0x6fd80",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pandora",
+        "engineCaller": "0x170b90",
+        "prepare": "0x170b90",
+        "routeArgument": "0x170b90",
+        "diagnostic": "0x170b90",
+        "routeGuard": "0x170b90",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pandora-os4020",
+        "engineCaller": "0x133e70",
+        "prepare": "0x133e70",
+        "routeArgument": "0x133e70",
+        "diagnostic": "0x133e70",
+        "routeGuard": "0x133e70",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pandora-os4050",
+        "engineCaller": "0x1b6680",
+        "prepare": "0x1b6680",
+        "routeArgument": "0x1b6680",
+        "diagnostic": "0x1b6680",
+        "routeGuard": "0x1b6680",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "popsicle",
+        "engineCaller": "0x8a9f0",
+        "prepare": "0x8a9f0",
+        "routeArgument": "0x8a9f0",
+        "diagnostic": "0x8a9f0",
+        "routeGuard": "0x8a9f0",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "popsicle-os4020",
+        "engineCaller": "0xc6430",
+        "prepare": "0xc6430",
+        "routeArgument": "0xc6430",
+        "diagnostic": "0xc6430",
+        "routeGuard": "0xc6430",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "popsicle-os4050",
+        "engineCaller": "0x14f130",
+        "prepare": "0xc6430",
+        "routeArgument": "0xc6430",
+        "diagnostic": "0xc6430",
+        "routeGuard": "0x14f130",
+        "mismatchedExpressions": [
+          "prepare",
+          "route call",
+          "diagnostic"
+        ]
+      },
+      {
+        "profile": "pudding",
+        "engineCaller": "0xcbd30",
+        "prepare": "0xcbd30",
+        "routeArgument": "0xcbd30",
+        "diagnostic": "0xcbd30",
+        "routeGuard": "0xcbd30",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pudding-os4020",
+        "engineCaller": "0x1b1530",
+        "prepare": "0x1b1530",
+        "routeArgument": "0x1b1530",
+        "diagnostic": "0x1b1530",
+        "routeGuard": "0x1b1530",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pudding-os4040",
+        "engineCaller": "0x1bd9c0",
+        "prepare": "0x1bd9c0",
+        "routeArgument": "0x1bd9c0",
+        "diagnostic": "0x1bd9c0",
+        "routeGuard": "0x1bd9c0",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pudding-os4050",
+        "engineCaller": "0x1ba5d0",
+        "prepare": "0x1bd9c0",
+        "routeArgument": "0x1bd9c0",
+        "diagnostic": "0x1bd9c0",
+        "routeGuard": "0x1ba5d0",
+        "mismatchedExpressions": [
+          "prepare",
+          "route call",
+          "diagnostic"
+        ]
+      }
+    ]
+  },
+  "profileSpecConsistencyAfter": {
+    "profileCount": 11,
+    "rows": [
+      {
+        "profile": "myron-os4040",
+        "engineCaller": "0x6fd80",
+        "prepare": "0x6fd80",
+        "routeArgument": "0x6fd80",
+        "diagnostic": "0x6fd80",
+        "routeGuard": "0x6fd80",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pandora",
+        "engineCaller": "0x170b90",
+        "prepare": "0x170b90",
+        "routeArgument": "0x170b90",
+        "diagnostic": "0x170b90",
+        "routeGuard": "0x170b90",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pandora-os4020",
+        "engineCaller": "0x133e70",
+        "prepare": "0x133e70",
+        "routeArgument": "0x133e70",
+        "diagnostic": "0x133e70",
+        "routeGuard": "0x133e70",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pandora-os4050",
+        "engineCaller": "0x1b6680",
+        "prepare": "0x1b6680",
+        "routeArgument": "0x1b6680",
+        "diagnostic": "0x1b6680",
+        "routeGuard": "0x1b6680",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "popsicle",
+        "engineCaller": "0x8a9f0",
+        "prepare": "0x8a9f0",
+        "routeArgument": "0x8a9f0",
+        "diagnostic": "0x8a9f0",
+        "routeGuard": "0x8a9f0",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "popsicle-os4020",
+        "engineCaller": "0xc6430",
+        "prepare": "0xc6430",
+        "routeArgument": "0xc6430",
+        "diagnostic": "0xc6430",
+        "routeGuard": "0xc6430",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "popsicle-os4050",
+        "engineCaller": "0x14f130",
+        "prepare": "legendPrunerVtableSpec.engineCaller",
+        "routeArgument": "legendPrunerVtableSpec.engineCaller",
+        "diagnostic": "legendPrunerVtableSpec.engineCaller",
+        "routeGuard": "0x14f130",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pudding",
+        "engineCaller": "0xcbd30",
+        "prepare": "0xcbd30",
+        "routeArgument": "0xcbd30",
+        "diagnostic": "0xcbd30",
+        "routeGuard": "0xcbd30",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pudding-os4020",
+        "engineCaller": "0x1b1530",
+        "prepare": "0x1b1530",
+        "routeArgument": "0x1b1530",
+        "diagnostic": "0x1b1530",
+        "routeGuard": "0x1b1530",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pudding-os4040",
+        "engineCaller": "0x1bd9c0",
+        "prepare": "0x1bd9c0",
+        "routeArgument": "0x1bd9c0",
+        "diagnostic": "0x1bd9c0",
+        "routeGuard": "0x1bd9c0",
+        "mismatchedExpressions": []
+      },
+      {
+        "profile": "pudding-os4050",
+        "engineCaller": "0x1ba5d0",
+        "prepare": "legendPrunerVtableSpec.engineCaller",
+        "routeArgument": "legendPrunerVtableSpec.engineCaller",
+        "diagnostic": "legendPrunerVtableSpec.engineCaller",
+        "routeGuard": "0x1ba5d0",
+        "mismatchedExpressions": []
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "profile": "pudding-os4050",
+      "source": "/Volumes/d/18pm_camera/work/diagnostics301-20261025/candidate301/module/profiles/pudding-os4050/scripts/native.js",
+      "overlay": "/Volumes/d/18pm_camera/work/callerfix302-20261025/overlay/profiles/pudding-os4050/scripts/native.js",
+      "sourceSHA256": "80114d23eaff355cff2bc15bcba9f80041116e66f950db19cc060f7889b5a8d4",
+      "overlaySHA256": "67120a352f877d8316f4e1c57ea1defab635747c2b37aad2ee25a88705d88d56",
+      "authorizedExpressionCount": 3,
+      "changedExpressions": [
+        "prepare caller",
+        "route caller",
+        "expectedCallerReturn diagnostic"
+      ]
+    },
+    {
+      "profile": "popsicle-os4050",
+      "source": "/Volumes/d/18pm_camera/work/diagnostics301-20261025/candidate301/module/profiles/popsicle-os4050/scripts/native.js",
+      "overlay": "/Volumes/d/18pm_camera/work/callerfix302-20261025/overlay/profiles/popsicle-os4050/scripts/native.js",
+      "sourceSHA256": "9e1d7ee7e9027be20b0b0eb694f9bd05bd4c144c19461cf7289af75672784fa5",
+      "overlaySHA256": "aef23a0adfad45a822328b83d222010d4d2adbd7b8951bfec0c412ccf939a672",
+      "authorizedExpressionCount": 3,
+      "changedExpressions": [
+        "prepare caller",
+        "route caller",
+        "expectedCallerReturn diagnostic"
+      ]
+    }
+  ],
+  "hostChecks": {
+    "node": [
+      {
+        "profile": "pudding-os4050",
+        "syntax": "PASS",
+        "routeSpecAndExactName": "PASS"
+      },
+      {
+        "profile": "popsicle-os4050",
+        "syntax": "PASS",
+        "routeSpecAndExactName": "PASS"
+      }
+    ],
+    "nativeSelectorDispatch": {
+      "status": "PASS",
+      "productionSelectorIncluded": true,
+      "scenarioCount": 10,
+      "scenarios": [
+        {
+          "case": "pudding-old-M9-forwards",
+          "configuredCaller": "0x1bd9c0",
+          "actualCaller": "0x1ba5d0",
+          "name": "legendsnapshot",
+          "sourceCalls": 0,
+          "targetCalls": 1,
+          "status": "PASS"
+        },
+        {
+          "case": "pudding-fixed-M9-selects-source",
+          "configuredCaller": "0x1ba5d0",
+          "actualCaller": "0x1ba5d0",
+          "name": "legendsnapshot",
+          "sourceCalls": 1,
+          "targetCalls": 0,
+          "status": "PASS"
+        },
+        {
+          "case": "pudding-fixed-M3-selects-source",
+          "configuredCaller": "0x1ba5d0",
+          "actualCaller": "0x1ba5d0",
+          "name": "legendmonopansnapshot",
+          "sourceCalls": 1,
+          "targetCalls": 0,
+          "status": "PASS"
+        },
+        {
+          "case": "pudding-fixed-other-mode-forwards",
+          "configuredCaller": "0x1ba5d0",
+          "actualCaller": "0x1ba5d0",
+          "name": "satsnapshot",
+          "sourceCalls": 0,
+          "targetCalls": 1,
+          "status": "PASS"
+        },
+        {
+          "case": "pudding-fixed-wrong-caller-forwards",
+          "configuredCaller": "0x1ba5d0",
+          "actualCaller": "0x1ba5d4",
+          "name": "legendsnapshot",
+          "sourceCalls": 0,
+          "targetCalls": 1,
+          "status": "PASS"
+        },
+        {
+          "case": "popsicle-old-M9-forwards",
+          "configuredCaller": "0xc6430",
+          "actualCaller": "0x14f130",
+          "name": "legendsnapshot",
+          "sourceCalls": 0,
+          "targetCalls": 1,
+          "status": "PASS"
+        },
+        {
+          "case": "popsicle-fixed-M9-selects-source",
+          "configuredCaller": "0x14f130",
+          "actualCaller": "0x14f130",
+          "name": "legendsnapshot",
+          "sourceCalls": 1,
+          "targetCalls": 0,
+          "status": "PASS"
+        },
+        {
+          "case": "popsicle-fixed-M3-selects-source",
+          "configuredCaller": "0x14f130",
+          "actualCaller": "0x14f130",
+          "name": "legendmonopansnapshot",
+          "sourceCalls": 1,
+          "targetCalls": 0,
+          "status": "PASS"
+        },
+        {
+          "case": "popsicle-fixed-other-mode-forwards",
+          "configuredCaller": "0x14f130",
+          "actualCaller": "0x14f130",
+          "name": "satsnapshot",
+          "sourceCalls": 0,
+          "targetCalls": 1,
+          "status": "PASS"
+        },
+        {
+          "case": "popsicle-fixed-wrong-caller-forwards",
+          "configuredCaller": "0x14f130",
+          "actualCaller": "0x14f134",
+          "name": "legendsnapshot",
+          "sourceCalls": 0,
+          "targetCalls": 1,
+          "status": "PASS"
+        }
+      ]
+    }
+  },
+  "phoneAccessed": false,
+  "frozenModuleModified": false,
+  "nativeCrashFixVerified": false,
+  "captureSuccessClaimed": false
+}

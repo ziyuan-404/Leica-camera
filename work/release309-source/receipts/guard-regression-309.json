@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "guardStatementsFromProductionScripts": true,
+  "realOldAndNewElfHeaderBytes": true,
+  "scanShimOnly": true,
+  "exactGuardPreserved": true,
+  "cases": [
+    {
+      "name": "308 reproduces rejection of real OS4050 core",
+      "passed": true,
+      "error": "actual target core build ID"
+    },
+    {
+      "name": "308 accepts its original OS4040 core",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "fixed accepts real OS4050 core",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "fixed rejects old OS4040 core",
+      "passed": true,
+      "error": "actual target core build ID"
+    },
+    {
+      "name": "fixed rejects unknown core",
+      "passed": true,
+      "error": "actual target core build ID"
+    },
+    {
+      "name": "fixed rejects unknown device",
+      "passed": true,
+      "error": "CFA requires verified actual device"
+    },
+    {
+      "name": "fixed rejects missing core module",
+      "passed": true,
+      "error": "actual target core build ID"
+    },
+    {
+      "name": "fixed rejects wrong module path",
+      "passed": true,
+      "error": "actual target core build ID"
+    },
+    {
+      "name": "fixed rejects duplicate identity hits",
+      "passed": true,
+      "error": "actual target core build ID"
+    }
+  ],
+  "runtimeVerified": false,
+  "phoneAccessed": false
+}

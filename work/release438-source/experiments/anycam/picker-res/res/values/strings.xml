@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="m10r_name">Modern vintage</string>
+    <string name="m240_name">Classic CMOS</string>
+    <string name="fuji_name">Film Simulation</string>
+    <string name="m240_desc">Recreates the classic Leica M (Typ 240) / M-P CMOS rendering with warm organic midtones, smooth shadow roll-off, and Standard, Vivid, and Natural film modes.</string>
+    <string name="fuji_desc">Offers 20 Fujifilm X100VI film simulations, highlight and shadow tone curves, Color Chrome effects, and film grain.</string>
+    <string name="oppo_name">Master Mode</string>
+    <string name="arri_name">LogC3</string>
+    <string name="x2d_name">Hasselblad HNCS</string>
+    <string name="film_name">Spectral Film</string>
+    <string name="oppo_desc">OPPO Find X9 Ultra Master Mode pipeline with 23mm colour matrix, scene-adaptive 6-slot LMT, and tone, warmth, and tint controls.</string>
+    <string name="arri_desc">Single-DCP scene transfer into ALEXA Wide Gamut 3 / LogC3, graded with ARRI Look Library 3D LUTs and K1S1 display transform.</string>
+    <string name="x2d_desc">Recreates Hasselblad X2D II 100C HNCS natural colour science and film curve with six HNCS looks plus temperature and tint trim.</string>
+    <string name="film_desc">FotuFilm spectral-physical model simulating 44 colour negative, slide, and B&amp;W film stocks with darkroom paper, halation, and grain.</string>
+</resources>

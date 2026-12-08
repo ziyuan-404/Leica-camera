@@ -1,0 +1,600 @@
+{
+  "status": "PASS_HOST_KIT389_PREPARED",
+  "baselineVersion": 387,
+  "candidateVersion": 389,
+  "baselineModuleTreeSHA256": "9ba93e63cbec752bc47f4edb0ead1ca435207908b13bd294ce594351b8fc1b95",
+  "candidateModuleTreeSHA256": "bf0ca80cc4c23b3d85fc43b313d8f25a19bc83a5320094dd713323c8cd39181d",
+  "baselineModuleReceiptSHA256": "feebea5cbbdd8e5b284c015feec06b44b8d3d28ff5d510bf6e59eca1ec159fd9",
+  "candidateModuleReceiptSHA256": "d7609c6102abee7f73006d7b85a0fb5eeb7865be0819b87e1efea0f9163277dd",
+  "candidateApkReceiptSHA256": "e7594f9709491b92fb3b019494a1aad923e97d43d08922a3c40201573dce5197",
+  "changed": [
+    ".guard-proof",
+    "Leica-camera-0.387-build387.apk",
+    "Leica-camera-0.389-build389.apk",
+    "README.md",
+    "controls.zip",
+    "customize.sh",
+    "install.sha256",
+    "module.prop",
+    "profiles/myron-os4060/NOT_DEPLOYABLE.txt",
+    "profiles/myron-os4060/cfa-coverage.json",
+    "profiles/myron-os4060/chi-override.so",
+    "profiles/myron-os4060/core.sha256",
+    "profiles/myron-os4060/legendbokehsnapshot.json",
+    "profiles/myron-os4060/monopanbokehsnapshot.json",
+    "profiles/myron-os4060/payload-extra.tar",
+    "profiles/myron-os4060/profile.json",
+    "profiles/myron-os4060/scripts/aec-loader.js",
+    "profiles/myron-os4060/scripts/awb-live.js",
+    "profiles/myron-os4060/scripts/awb-loader.js",
+    "profiles/myron-os4060/scripts/awb-ready.js",
+    "profiles/myron-os4060/scripts/color-diagnostics.js",
+    "profiles/myron-os4060/scripts/field.js",
+    "profiles/myron-os4060/scripts/native.js",
+    "profiles/myron-os4060/scripts/prime.js",
+    "profiles/myron-os4060/scripts/raw-cfa.js",
+    "profiles/myron-os4060/scripts/readonly.js",
+    "profiles/myron-os4060/scripts/tele-awb.js",
+    "profiles/myron-os4060/stock-config.sha256",
+    "profiles/myron-os4060/stock-native.sha256",
+    "profiles/pandora-os4060/legendbokehsnapshot.json",
+    "profiles/pandora-os4060/monopanbokehsnapshot.json",
+    "profiles/pandora-os4060/scripts/native.js",
+    "profiles/popsicle-os4060/NOT_DEPLOYABLE.txt",
+    "profiles/popsicle-os4060/cfa-coverage.json",
+    "profiles/popsicle-os4060/chi-override.so",
+    "profiles/popsicle-os4060/core.sha256",
+    "profiles/popsicle-os4060/legendbokehsnapshot.json",
+    "profiles/popsicle-os4060/monopanbokehsnapshot.json",
+    "profiles/popsicle-os4060/payload-extra.tar",
+    "profiles/popsicle-os4060/profile.json",
+    "profiles/popsicle-os4060/scripts/aec-loader.js",
+    "profiles/popsicle-os4060/scripts/awb-live.js",
+    "profiles/popsicle-os4060/scripts/awb-loader.js",
+    "profiles/popsicle-os4060/scripts/awb-ready.js",
+    "profiles/popsicle-os4060/scripts/color-diagnostics.js",
+    "profiles/popsicle-os4060/scripts/field.js",
+    "profiles/popsicle-os4060/scripts/native.js",
+    "profiles/popsicle-os4060/scripts/prime.js",
+    "profiles/popsicle-os4060/scripts/raw-cfa.js",
+    "profiles/popsicle-os4060/scripts/readonly.js",
+    "profiles/popsicle-os4060/scripts/tele-awb.js",
+    "profiles/popsicle-os4060/stock-config.sha256",
+    "profiles/popsicle-os4060/stock-native.sha256",
+    "profiles/pudding-os4060/cfa-coverage.json",
+    "profiles/pudding-os4060/chi-override.so",
+    "profiles/pudding-os4060/core.sha256",
+    "profiles/pudding-os4060/legendbokehsnapshot.json",
+    "profiles/pudding-os4060/monopanbokehsnapshot.json",
+    "profiles/pudding-os4060/payload-extra.tar",
+    "profiles/pudding-os4060/profile.json",
+    "profiles/pudding-os4060/scripts/aec-loader.js",
+    "profiles/pudding-os4060/scripts/awb-live.js",
+    "profiles/pudding-os4060/scripts/awb-loader.js",
+    "profiles/pudding-os4060/scripts/awb-ready.js",
+    "profiles/pudding-os4060/scripts/color-diagnostics.js",
+    "profiles/pudding-os4060/scripts/field.js",
+    "profiles/pudding-os4060/scripts/native.js",
+    "profiles/pudding-os4060/scripts/prime.js",
+    "profiles/pudding-os4060/scripts/raw-cfa.js",
+    "profiles/pudding-os4060/scripts/readonly.js",
+    "profiles/pudding-os4060/scripts/tele-awb.js",
+    "profiles/pudding-os4060/stock-config.sha256",
+    "profiles/pudding-os4060/stock-native.sha256",
+    "runtime.sha256",
+    "service.sh",
+    "session.sh",
+    "source-scripts.json"
+  ],
+  "addedFiles": [
+    "Leica-camera-0.389-build389.apk",
+    "profiles/myron-os4060/NOT_DEPLOYABLE.txt",
+    "profiles/myron-os4060/cfa-coverage.json",
+    "profiles/myron-os4060/chi-override.so",
+    "profiles/myron-os4060/core.sha256",
+    "profiles/myron-os4060/legendbokehsnapshot.json",
+    "profiles/myron-os4060/monopanbokehsnapshot.json",
+    "profiles/myron-os4060/payload-extra.tar",
+    "profiles/myron-os4060/profile.json",
+    "profiles/myron-os4060/scripts/aec-loader.js",
+    "profiles/myron-os4060/scripts/awb-live.js",
+    "profiles/myron-os4060/scripts/awb-loader.js",
+    "profiles/myron-os4060/scripts/awb-ready.js",
+    "profiles/myron-os4060/scripts/color-diagnostics.js",
+    "profiles/myron-os4060/scripts/field.js",
+    "profiles/myron-os4060/scripts/native.js",
+    "profiles/myron-os4060/scripts/prime.js",
+    "profiles/myron-os4060/scripts/raw-cfa.js",
+    "profiles/myron-os4060/scripts/readonly.js",
+    "profiles/myron-os4060/scripts/tele-awb.js",
+    "profiles/myron-os4060/stock-config.sha256",
+    "profiles/myron-os4060/stock-native.sha256",
+    "profiles/popsicle-os4060/NOT_DEPLOYABLE.txt",
+    "profiles/popsicle-os4060/cfa-coverage.json",
+    "profiles/popsicle-os4060/chi-override.so",
+    "profiles/popsicle-os4060/core.sha256",
+    "profiles/popsicle-os4060/legendbokehsnapshot.json",
+    "profiles/popsicle-os4060/monopanbokehsnapshot.json",
+    "profiles/popsicle-os4060/payload-extra.tar",
+    "profiles/popsicle-os4060/profile.json",
+    "profiles/popsicle-os4060/scripts/aec-loader.js",
+    "profiles/popsicle-os4060/scripts/awb-live.js",
+    "profiles/popsicle-os4060/scripts/awb-loader.js",
+    "profiles/popsicle-os4060/scripts/awb-ready.js",
+    "profiles/popsicle-os4060/scripts/color-diagnostics.js",
+    "profiles/popsicle-os4060/scripts/field.js",
+    "profiles/popsicle-os4060/scripts/native.js",
+    "profiles/popsicle-os4060/scripts/prime.js",
+    "profiles/popsicle-os4060/scripts/raw-cfa.js",
+    "profiles/popsicle-os4060/scripts/readonly.js",
+    "profiles/popsicle-os4060/scripts/tele-awb.js",
+    "profiles/popsicle-os4060/stock-config.sha256",
+    "profiles/popsicle-os4060/stock-native.sha256",
+    "profiles/pudding-os4060/cfa-coverage.json",
+    "profiles/pudding-os4060/chi-override.so",
+    "profiles/pudding-os4060/core.sha256",
+    "profiles/pudding-os4060/legendbokehsnapshot.json",
+    "profiles/pudding-os4060/monopanbokehsnapshot.json",
+    "profiles/pudding-os4060/payload-extra.tar",
+    "profiles/pudding-os4060/profile.json",
+    "profiles/pudding-os4060/scripts/aec-loader.js",
+    "profiles/pudding-os4060/scripts/awb-live.js",
+    "profiles/pudding-os4060/scripts/awb-loader.js",
+    "profiles/pudding-os4060/scripts/awb-ready.js",
+    "profiles/pudding-os4060/scripts/color-diagnostics.js",
+    "profiles/pudding-os4060/scripts/field.js",
+    "profiles/pudding-os4060/scripts/native.js",
+    "profiles/pudding-os4060/scripts/prime.js",
+    "profiles/pudding-os4060/scripts/raw-cfa.js",
+    "profiles/pudding-os4060/scripts/readonly.js",
+    "profiles/pudding-os4060/scripts/tele-awb.js",
+    "profiles/pudding-os4060/stock-config.sha256",
+    "profiles/pudding-os4060/stock-native.sha256"
+  ],
+  "removedFiles": [
+    "Leica-camera-0.387-build387.apk"
+  ],
+  "oldManifestCount": 284,
+  "newManifestCount": 346,
+  "oldInstalledFileCount": 291,
+  "newInstalledFileCount": 353,
+  "oldApkSHA256": "b67f3277be308a6c6629b78416313c254b5e84fd3d4e32221608d742e3f673e6",
+  "newApkSHA256": "9d8261372bedd38d321e6ab0e7297e8f3b0b5f14876bb0925c6f9a825adc3903",
+  "oldRuntimeIndexSHA256": "e0501ca859b8e1047c5659255de9fd9be7a359d4b5c0e270af433fec1601338a",
+  "newRuntimeIndexSHA256": "7e02e7b0bc09812e85496a1c8ad175760655e5c3de950698e5e7fae20a3da82c",
+  "oldInstallIndexSHA256": "2d2a7701699f195fe8200cb5cb6aaf2a8b6aa59e40c1872db17d4e4d1b24759a",
+  "newInstallIndexSHA256": "dc48770fe2044357d91e20ebb7a624e02148acf3d490a7524ff04ae54288a616",
+  "addedProfiles": [
+    "myron-os4060",
+    "popsicle-os4060",
+    "pudding-os4060"
+  ],
+  "profileCountOld": 13,
+  "profileCountNew": 16,
+  "oldProfileDirectories": [
+    "myron-os4040",
+    "myron-os4040/scripts",
+    "myron-os4050",
+    "myron-os4050/scripts",
+    "pandora",
+    "pandora-os4020",
+    "pandora-os4020/scripts",
+    "pandora-os4050",
+    "pandora-os4050/scripts",
+    "pandora-os4060",
+    "pandora-os4060/scripts",
+    "pandora/scripts",
+    "popsicle",
+    "popsicle-os4020",
+    "popsicle-os4020/scripts",
+    "popsicle-os4050",
+    "popsicle-os4050/scripts",
+    "popsicle/scripts",
+    "pudding",
+    "pudding-os4020",
+    "pudding-os4020/scripts",
+    "pudding-os4040",
+    "pudding-os4040/scripts",
+    "pudding-os4050",
+    "pudding-os4050/scripts",
+    "pudding/scripts"
+  ],
+  "newProfileDirectories": [
+    "myron-os4040",
+    "myron-os4040/scripts",
+    "myron-os4050",
+    "myron-os4050/scripts",
+    "myron-os4060",
+    "myron-os4060/scripts",
+    "pandora",
+    "pandora-os4020",
+    "pandora-os4020/scripts",
+    "pandora-os4050",
+    "pandora-os4050/scripts",
+    "pandora-os4060",
+    "pandora-os4060/scripts",
+    "pandora/scripts",
+    "popsicle",
+    "popsicle-os4020",
+    "popsicle-os4020/scripts",
+    "popsicle-os4050",
+    "popsicle-os4050/scripts",
+    "popsicle-os4060",
+    "popsicle-os4060/scripts",
+    "popsicle/scripts",
+    "pudding",
+    "pudding-os4020",
+    "pudding-os4020/scripts",
+    "pudding-os4040",
+    "pudding-os4040/scripts",
+    "pudding-os4050",
+    "pudding-os4050/scripts",
+    "pudding-os4060",
+    "pudding-os4060/scripts",
+    "pudding/scripts"
+  ],
+  "addedProfileDirectories": [
+    "myron-os4060",
+    "myron-os4060/scripts",
+    "popsicle-os4060",
+    "popsicle-os4060/scripts",
+    "pudding-os4060",
+    "pudding-os4060/scripts"
+  ],
+  "profileMetadataDonors": [
+    {
+      "path": "profiles/myron-os4060/NOT_DEPLOYABLE.txt",
+      "donor": "profiles/myron-os4050/profile.json",
+      "donorSHA256": "e3ff3400b3ff1097e66961fc4123449d5580c4a3e4634efb1081bf6590488a52"
+    },
+    {
+      "path": "profiles/myron-os4060/cfa-coverage.json",
+      "donor": "profiles/myron-os4050/cfa-coverage.json",
+      "donorSHA256": "0adcfcf5e7f4368f65c6dcc8fe5e79f3fbf44f64d328f3e333504f773e866063"
+    },
+    {
+      "path": "profiles/myron-os4060/chi-override.so",
+      "donor": "profiles/myron-os4050/chi-override.so",
+      "donorSHA256": "a721835132619273a12d9f37d9de9f69760317a8f37440862345e2c5eae06376"
+    },
+    {
+      "path": "profiles/myron-os4060/core.sha256",
+      "donor": "profiles/myron-os4050/core.sha256",
+      "donorSHA256": "7401e10e2128b51de196809e2b6e8fa404d5dc396e9409baefc952cfb800e51d"
+    },
+    {
+      "path": "profiles/myron-os4060/legendbokehsnapshot.json",
+      "donor": "profiles/pandora-os4060/legendbokehsnapshot.json",
+      "donorSHA256": "02c52e89351f7b1ebc397d696fd731dfd7b6bf72f8050019c32c26df48d62672"
+    },
+    {
+      "path": "profiles/myron-os4060/monopanbokehsnapshot.json",
+      "donor": "profiles/pandora-os4060/monopanbokehsnapshot.json",
+      "donorSHA256": "c329a44f1779bfea9661a8889bdaaa4afe118d08655e460b7eb4a2db06f42fdf"
+    },
+    {
+      "path": "profiles/myron-os4060/payload-extra.tar",
+      "donor": "profiles/myron-os4050/payload-extra.tar",
+      "donorSHA256": "c3310f60f658e796fe3f2a529641137ccec836345990652df7bd3675638b7fd7"
+    },
+    {
+      "path": "profiles/myron-os4060/profile.json",
+      "donor": "profiles/myron-os4050/profile.json",
+      "donorSHA256": "e3ff3400b3ff1097e66961fc4123449d5580c4a3e4634efb1081bf6590488a52"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/aec-loader.js",
+      "donor": "profiles/myron-os4050/scripts/aec-loader.js",
+      "donorSHA256": "a59e0b5c31212d6959e2aa8a6ec39f2fffe1c2bc7db545ddea323fa64e041c81"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/awb-live.js",
+      "donor": "profiles/myron-os4050/scripts/awb-live.js",
+      "donorSHA256": "03cc84882d1f30139a6daec3d981fdae12122e9ca3704dbda9314cbee97c71da"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/awb-loader.js",
+      "donor": "profiles/myron-os4050/scripts/awb-loader.js",
+      "donorSHA256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/awb-ready.js",
+      "donor": "profiles/myron-os4050/scripts/awb-ready.js",
+      "donorSHA256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/color-diagnostics.js",
+      "donor": "profiles/myron-os4050/scripts/color-diagnostics.js",
+      "donorSHA256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/field.js",
+      "donor": "profiles/myron-os4050/scripts/field.js",
+      "donorSHA256": "130acb8bab7c5782b5ad33dfbd68dad1c697617b91242738d5cbf9c4224357b0"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/native.js",
+      "donor": "profiles/myron-os4050/scripts/native.js",
+      "donorSHA256": "20f1b86ce43f7a124be5f63c9641597a71a070df7648761723aef3e69d3a4fb4"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/prime.js",
+      "donor": "profiles/myron-os4050/scripts/prime.js",
+      "donorSHA256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/raw-cfa.js",
+      "donor": "profiles/myron-os4050/scripts/raw-cfa.js",
+      "donorSHA256": "33ff4f5ff3af1ce05101195df64d85535b83168ca5ae1d80d21572f4e03dd33d"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/readonly.js",
+      "donor": "profiles/myron-os4050/scripts/readonly.js",
+      "donorSHA256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "profiles/myron-os4060/scripts/tele-awb.js",
+      "donor": "profiles/myron-os4050/scripts/tele-awb.js",
+      "donorSHA256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "profiles/myron-os4060/stock-config.sha256",
+      "donor": "profiles/myron-os4050/stock-config.sha256",
+      "donorSHA256": "20e8d7173e53d0fa6ca3e966faee275bda6f5febccd43d06607c26cb29f962a2"
+    },
+    {
+      "path": "profiles/myron-os4060/stock-native.sha256",
+      "donor": "profiles/myron-os4050/stock-native.sha256",
+      "donorSHA256": "bbb2761706f9995db57a8888352fdad84b1c934122ee592c6ab5fc2063457d24"
+    },
+    {
+      "path": "profiles/popsicle-os4060/NOT_DEPLOYABLE.txt",
+      "donor": "profiles/popsicle-os4050/profile.json",
+      "donorSHA256": "9279804e2cf2b2246987b136733d9e4bb81d299d971f69b0c480bd416ef6c674"
+    },
+    {
+      "path": "profiles/popsicle-os4060/cfa-coverage.json",
+      "donor": "profiles/popsicle-os4050/cfa-coverage.json",
+      "donorSHA256": "d3f68a36ed2c25faca0d03e041fd0f22d1d2082f06f3ba7c00a4bf9a1b83327e"
+    },
+    {
+      "path": "profiles/popsicle-os4060/chi-override.so",
+      "donor": "profiles/popsicle-os4050/chi-override.so",
+      "donorSHA256": "a74bc941df1709b1024ead010de6ac760ce363b2e4fac9e5994175bf4c7993b1"
+    },
+    {
+      "path": "profiles/popsicle-os4060/core.sha256",
+      "donor": "profiles/popsicle-os4050/core.sha256",
+      "donorSHA256": "b893f8d96e84e7e962c8597297b01873f23ea18d9436cc2d6f023437c3c95e2c"
+    },
+    {
+      "path": "profiles/popsicle-os4060/legendbokehsnapshot.json",
+      "donor": "profiles/pandora-os4060/legendbokehsnapshot.json",
+      "donorSHA256": "02c52e89351f7b1ebc397d696fd731dfd7b6bf72f8050019c32c26df48d62672"
+    },
+    {
+      "path": "profiles/popsicle-os4060/monopanbokehsnapshot.json",
+      "donor": "profiles/pandora-os4060/monopanbokehsnapshot.json",
+      "donorSHA256": "c329a44f1779bfea9661a8889bdaaa4afe118d08655e460b7eb4a2db06f42fdf"
+    },
+    {
+      "path": "profiles/popsicle-os4060/payload-extra.tar",
+      "donor": "profiles/popsicle-os4050/payload-extra.tar",
+      "donorSHA256": "9fae81fbb02741700e644042495cef9b55a252b18251b4e85ddcfbb0f4851e75"
+    },
+    {
+      "path": "profiles/popsicle-os4060/profile.json",
+      "donor": "profiles/popsicle-os4050/profile.json",
+      "donorSHA256": "9279804e2cf2b2246987b136733d9e4bb81d299d971f69b0c480bd416ef6c674"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/aec-loader.js",
+      "donor": "profiles/popsicle-os4050/scripts/aec-loader.js",
+      "donorSHA256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/awb-live.js",
+      "donor": "profiles/popsicle-os4050/scripts/awb-live.js",
+      "donorSHA256": "5a9db55be59760636343b26887823f30ade4ce032b535a05b0ad06089e1dac1c"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/awb-loader.js",
+      "donor": "profiles/popsicle-os4050/scripts/awb-loader.js",
+      "donorSHA256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/awb-ready.js",
+      "donor": "profiles/popsicle-os4050/scripts/awb-ready.js",
+      "donorSHA256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/color-diagnostics.js",
+      "donor": "profiles/popsicle-os4050/scripts/color-diagnostics.js",
+      "donorSHA256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/field.js",
+      "donor": "profiles/popsicle-os4050/scripts/field.js",
+      "donorSHA256": "56840ac313f75daed8e88532574ade4261dce2f796f90023c30374cfbabeb352"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/native.js",
+      "donor": "profiles/popsicle-os4050/scripts/native.js",
+      "donorSHA256": "7283d7ece90daaf385dd7bc02bd0bbee570cac9e76d5c49ac18d94e572e85f35"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/prime.js",
+      "donor": "profiles/popsicle-os4050/scripts/prime.js",
+      "donorSHA256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/raw-cfa.js",
+      "donor": "profiles/popsicle-os4050/scripts/raw-cfa.js",
+      "donorSHA256": "500b5eff247ffd412ed3f3a003d8254f9fb6e04e6e52deb6b0523cf003b10d40"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/readonly.js",
+      "donor": "profiles/popsicle-os4050/scripts/readonly.js",
+      "donorSHA256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "profiles/popsicle-os4060/scripts/tele-awb.js",
+      "donor": "profiles/popsicle-os4050/scripts/tele-awb.js",
+      "donorSHA256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "profiles/popsicle-os4060/stock-config.sha256",
+      "donor": "profiles/popsicle-os4050/stock-config.sha256",
+      "donorSHA256": "950fe895ff605130fdc9159d9182784fd69f0fc7f53bc2119ce7282e8de941a7"
+    },
+    {
+      "path": "profiles/popsicle-os4060/stock-native.sha256",
+      "donor": "profiles/popsicle-os4050/stock-native.sha256",
+      "donorSHA256": "128fdc0b7bc2eeb7294e68f36f783cf3659bf07454cd7ff905c330470d737b34"
+    },
+    {
+      "path": "profiles/pudding-os4060/cfa-coverage.json",
+      "donor": "profiles/pudding-os4050/cfa-coverage.json",
+      "donorSHA256": "01407bcc824a64fc5b77ee860f2414c2f2c7a7639478afd71a73f90540e5a476"
+    },
+    {
+      "path": "profiles/pudding-os4060/chi-override.so",
+      "donor": "profiles/pudding-os4050/chi-override.so",
+      "donorSHA256": "4717e4ff73b77d7a1282940f0afa24c5184b85c6d4c3350ca47f0ad5f11e919b"
+    },
+    {
+      "path": "profiles/pudding-os4060/core.sha256",
+      "donor": "profiles/pudding-os4050/core.sha256",
+      "donorSHA256": "e5fbe2f12a5e4dc082b5c3e61aec3b7f9b431c6d2330a2fe1de312fa2cb8d852"
+    },
+    {
+      "path": "profiles/pudding-os4060/legendbokehsnapshot.json",
+      "donor": "profiles/pandora-os4060/legendbokehsnapshot.json",
+      "donorSHA256": "02c52e89351f7b1ebc397d696fd731dfd7b6bf72f8050019c32c26df48d62672"
+    },
+    {
+      "path": "profiles/pudding-os4060/monopanbokehsnapshot.json",
+      "donor": "profiles/pandora-os4060/monopanbokehsnapshot.json",
+      "donorSHA256": "c329a44f1779bfea9661a8889bdaaa4afe118d08655e460b7eb4a2db06f42fdf"
+    },
+    {
+      "path": "profiles/pudding-os4060/payload-extra.tar",
+      "donor": "profiles/pudding-os4050/payload-extra.tar",
+      "donorSHA256": "909a82d0f02412c9888e882644c60a37712587bdd4f8fda5f0e901c236831210"
+    },
+    {
+      "path": "profiles/pudding-os4060/profile.json",
+      "donor": "profiles/pudding-os4050/profile.json",
+      "donorSHA256": "bebdbdfa136dcfe20bac29dffd711a5fe129794bf2253fbe987b22576d4ef33d"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/aec-loader.js",
+      "donor": "profiles/pudding-os4050/scripts/aec-loader.js",
+      "donorSHA256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/awb-live.js",
+      "donor": "profiles/pudding-os4050/scripts/awb-live.js",
+      "donorSHA256": "5c69df3d12a9b4e2d5428b843b85c9df6682e942f54b331ee4728c8d1c50ba02"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/awb-loader.js",
+      "donor": "profiles/pudding-os4050/scripts/awb-loader.js",
+      "donorSHA256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/awb-ready.js",
+      "donor": "profiles/pudding-os4050/scripts/awb-ready.js",
+      "donorSHA256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/color-diagnostics.js",
+      "donor": "profiles/pudding-os4050/scripts/color-diagnostics.js",
+      "donorSHA256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/field.js",
+      "donor": "profiles/pudding-os4050/scripts/field.js",
+      "donorSHA256": "7dc7b12ade2797d106d9a4948877544445175fa64af01736a355b1b8d41d514e"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/native.js",
+      "donor": "profiles/pudding-os4050/scripts/native.js",
+      "donorSHA256": "8e6329cb8fd9a66cf22ce54e3810bcb6f78c598129b9d6396a42622cec5a10b0"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/prime.js",
+      "donor": "profiles/pudding-os4050/scripts/prime.js",
+      "donorSHA256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/raw-cfa.js",
+      "donor": "profiles/pudding-os4050/scripts/raw-cfa.js",
+      "donorSHA256": "7965bbdc3c4cf39c245f640699fce535a318728290d6a86d6786357814a529f5"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/readonly.js",
+      "donor": "profiles/pudding-os4050/scripts/readonly.js",
+      "donorSHA256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "profiles/pudding-os4060/scripts/tele-awb.js",
+      "donor": "profiles/pudding-os4050/scripts/tele-awb.js",
+      "donorSHA256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "profiles/pudding-os4060/stock-config.sha256",
+      "donor": "profiles/pudding-os4050/stock-config.sha256",
+      "donorSHA256": "c330cdb4b63335c2a85d116ca1a1b25e98d6bacdeb978874db05b85d2137a152"
+    },
+    {
+      "path": "profiles/pudding-os4060/stock-native.sha256",
+      "donor": "profiles/pudding-os4050/stock-native.sha256",
+      "donorSHA256": "48b93020aaaebc60cc282fa7758d7e9247e58678d894fb7e538e71c045046ed3"
+    }
+  ],
+  "profileDirectoryDonors": {
+    "myron-os4060": "profiles/myron-os4050",
+    "myron-os4060/scripts": "profiles/myron-os4050/scripts",
+    "popsicle-os4060": "profiles/popsicle-os4050",
+    "popsicle-os4060/scripts": "profiles/popsicle-os4050/scripts",
+    "pudding-os4060": "profiles/pudding-os4050",
+    "pudding-os4060/scripts": "profiles/pudding-os4050/scripts"
+  },
+  "directoryLifecycle": "Only three added profile trees are created after camera stop, with exact counterpart 4050 directory mode/uid/gid/SELinux context and readback; rollback removes only empty directories in those trees under ensure_stopped and verifies exact old profile-directory set.",
+  "profileDirectoryHostTest": "PASS",
+  "actualRecoveryDirectory": "/data/adb/leica-389-recovery",
+  "uploadDirectory": "/data/local/tmp/leica-389",
+  "device": {
+    "serial": "16a133e",
+    "product": "pandora",
+    "firmware": "OS4.0.6.0.XBLCNXM"
+  },
+  "baselineRuntimeGuard": "ready:*:0.387",
+  "runtimeGeneratedExtras": [
+    "editor-installed",
+    "editor-scope-preserve",
+    "editor-scope-reboot"
+  ],
+  "generatedExtrasPolicy": "Inherited from frozen 387 switch unchanged; optional markers, partial old/new union and post-stop snapshot guards retained.",
+  "transactionControlFlowTemplate": "work/series4060-build387-20261103/deploy-kit-r1/387-switch.sh",
+  "transactionControlFlowTemplateSHA256": "8918f05a5115d08ee2abcd39ec980709abc833985aa197116344cde7f56dde96",
+  "controlFlowInherited": true,
+  "controlFlowChanges": [
+    "exact added-profile directory creation, safe empty-directory rollback, and old/new profile-directory set checks"
+  ],
+  "pCheckBoundToModuleReceipt": true,
+  "moduleCandidatePCheckStatus": "PASS per module receipt",
+  "payloadBytesChanged": false,
+  "protected64HexTokensBeforeVersionRewrite": 35,
+  "files": {
+    "389-switch.sh": "ea828633a301fe9eb5268e9d66d7267999c6712b67b3bd3292ff4b78202817ab",
+    "389-restore.tar": "db9e6f831d747944a39b4bf30328d5d7e8059762a8b21861c91c8262514319b1",
+    "389-delta.tar": "aebfa9ef526277a89cd764b471f2d1e91cbb75f6153554f90cd966d7c6870234"
+  },
+  "switchScriptSHA256": "ea828633a301fe9eb5268e9d66d7267999c6712b67b3bd3292ff4b78202817ab",
+  "moduleReceipt": "work/series4060-build389-20261104/module-receipt389.json",
+  "apkReceipt": "work/series4060-build389-20261104/apk-candidate-receipt-389.json",
+  "phoneUsed": false,
+  "releaseZipBuilt": false
+}

@@ -1,0 +1,125 @@
+{
+  "device": "pandora",
+  "firmware": "OS4.0.5.0 profile; sample's exact phone firmware/build is unknown",
+  "candidateVersion": 318,
+  "baseCandidateVersion": 317,
+  "runtimeVerified": false,
+  "imageVerified": false,
+  "releaseReady": false,
+  "status": "offline-candidate-awaiting-runtime-and-same-mode-saved-RAW-verification",
+  "scriptPath": "profiles/pandora-os4050/scripts/raw-cfa.js",
+  "scriptSHA256": "ca9ee77b928032fd221c130dbc7a3106c75177f68523d9fdb208f33bbfaa7328",
+  "frozen317ScriptSHA256": "0295ff6309e09ef2226f454df3cdd7825128e047ba25f9b85a79500d0188bf13",
+  "frozen309313317ScriptSHA256": "0295ff6309e09ef2226f454df3cdd7825128e047ba25f9b85a79500d0188bf13",
+  "coreBuildIdGuard": "4f 4f f6 a1 e5 5f a6 c8 ab 7d aa 69 47 29 29 b9 8d 0d fe 6f",
+  "savedOutputContracts": [
+    {
+      "sensorType": 1,
+      "sensorMode": 0,
+      "rawType": 0,
+      "width": 4096,
+      "height": 3072,
+      "savedOutputBayer": 2,
+      "transform": "phase-shift"
+    },
+    {
+      "sensorType": 1,
+      "sensorMode": 2,
+      "rawType": 0,
+      "width": 4096,
+      "height": 3072,
+      "savedOutputBayer": 2,
+      "transform": "phase-shift"
+    },
+    {
+      "sensorType": 2,
+      "sensorMode": 0,
+      "rawType": 0,
+      "width": 4096,
+      "height": 3072,
+      "savedOutputBayer": 1,
+      "transform": "phase-shift-x"
+    }
+  ],
+  "targetMode2Candidate": {
+    "sensorType": 1,
+    "sensorMode": 2,
+    "rawType": 0,
+    "width": 4096,
+    "height": 3072,
+    "inputBayer": "RGGB",
+    "savedOutputBayer": "BGGR",
+    "transform": "phase-shift XY; source(x+1,y+1), reflect101 at final row/column",
+    "status": "candidate-only; requires real runtime rawType=0 and device verification"
+  },
+  "existingContractsPreserved": [
+    {
+      "sensorType": 1,
+      "sensorMode": 0,
+      "rawType": 0,
+      "width": 4096,
+      "height": 3072,
+      "savedOutputBayer": "BGGR",
+      "transform": "phase-shift XY"
+    },
+    {
+      "sensorType": 2,
+      "sensorMode": 0,
+      "rawType": 0,
+      "width": 4096,
+      "height": 3072,
+      "savedOutputBayer": "GRBG",
+      "transform": "phase-shift X"
+    }
+  ],
+  "nonTargetTupleBehavior": {
+    "finiteMatrixTuplesCompared": 15552,
+    "onlyChangedTuple": {
+      "device": "pandora",
+      "sensorType": 1,
+      "sensorMode": 2,
+      "rawType": 0,
+      "width": 4096,
+      "height": 3072,
+      "before": false,
+      "after": true
+    },
+    "allOtherComparedTuplesUnchanged": true,
+    "callerPhysicalBayerCodecBufferOwnershipAndCoreGuards": "source-identical to frozen 317"
+  },
+  "sampleEvidence": {
+    "zipSha256": "ac69d9acb60ce772ea0c81a58257ab74d037ea240fd65e63a18b9a3d5e0321f8",
+    "originalJpegSha256": "1ccca55ebf1b9a65e66d6f600b5457012860cbe9e874355985507c1e3c58b79b",
+    "metadataTuple": {
+      "sensorType": 1,
+      "sensorMode": 2,
+      "width": 4096,
+      "height": 3072
+    },
+    "rawType": {
+      "present": false,
+      "value": null,
+      "meaning": "not serialized in this Meta protobuf"
+    },
+    "runtimeModuleVersion": "unknown",
+    "previousTransformAndHookHit": "unknown"
+  },
+  "pendingVerification": [
+    "Capture runtime StartParam for the same M9 mode2 route and confirm rawType=0 before enabling this candidate.",
+    "Confirm installed module/profile version and correlate the capture to a raw-cfa converted/skip receipt.",
+    "Make a same-firmware mode2 capture, verify saved RAW/XMP, then perform one authorized OEM enhancement and inspect the final image."
+  ],
+  "readOnlyMode15Observer": {
+    "candidateVersion": 379,
+    "tuple": [
+      1,
+      15,
+      0,
+      4096,
+      3072
+    ],
+    "conversionEnabled": false,
+    "validatedSavedOutputContractAdded": false,
+    "phoneVerified": false
+  }
+}

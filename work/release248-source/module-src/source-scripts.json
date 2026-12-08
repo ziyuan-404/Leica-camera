@@ -1,0 +1,35 @@
+[
+  {
+    "name": "native",
+    "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/tone-20261012/native.js",
+    "sha256": "8ed4056843257a806ceb7118afac8275b0208bacc04d27989a8b0cfcd4905718",
+    "removedDiagnostics": [
+      "preview-config-v90"
+    ]
+  },
+  {
+    "name": "awb-loader",
+    "source": "work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261009/system-nezha-99/raw-audit/awb-tof3-loader/probe.js",
+    "sha256": "eaaa705df24b181e3dda7c0b1e56814116b6624218fc7ab2156dc7bc7ef64363"
+  },
+  {
+    "name": "awb-live",
+    "source": "work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261009/system-nezha-99/raw-audit/awb-tof3-live/probe.js",
+    "sha256": "8424ff041cbcb8cf597701d402557995bd6909efb0bd268d9998d974a405e9f9"
+  },
+  {
+    "name": "aec-loader",
+    "source": "work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261009/original-aec/original-aec-load.js",
+    "sha256": "e99353ddbcfbb2b87fd7b9077498ac47cb935c01264781db54cd408a8da50394"
+  },
+  {
+    "name": "field",
+    "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/field.js.s1cand",
+    "sha256": "ca0aa4427aab0890b55262340d46143974b499697bca5d6d86940e3eee6a4507"
+  },
+  {
+    "name": "tele-awb",
+    "source": "work/18pro-to-17pro-ksu/src/leica-moment-nezha28/tele_awb_style_key_trial.js",
+    "sha256": "40153cf8acaae4d63333704d5aec8713abac0b321c0f9fcabec6fd843da3a844"
+  }
+]

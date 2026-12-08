@@ -1,0 +1,72 @@
+{
+  "status": "isolated host-only Full readiness candidate; NOT buildable or installable",
+  "transform": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/prepare_full_readiness.py",
+  "version": "unset; no APK or module version allocated",
+  "sourceInput": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/app-src267",
+  "sourceInputTreeSha256": "f0ab202db6d36708725821f936082cbf470a75449a7aa72d8c10a8f6c7cc83d1",
+  "sourceOutput": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src",
+  "sourceOutputTreeSha256": "88b0c002f5724413346ef1c39f90df702f61f5b2447c7140f3dab528598e7d9f",
+  "moduleInput": "/Volumes/d/18pm_camera/work/perf274-20261022/package274-candidate/module",
+  "moduleInputTreeSha256": "17e3f174da996c4b9e568aac65641e60575b47a5401f9cf02ff02cd629168893",
+  "moduleOutput": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-controls-candidate",
+  "moduleOutputTreeSha256": "23131f54cdc0eadd51840e7a31de1596671892b87b08268b87bd8ce15b5e42a9",
+  "changedFiles": {
+    "GalleryMomentEntry.java": {
+      "inputSha256": "a2caeea5f37e4c028718f2e167852a251be811247cad90277a6f8c13d1a58d36",
+      "outputSha256": "6c108ad187f3a91f3e37b8935fb6d408c9412be171eca72928dd7bce5f4d969d"
+    },
+    "module/service.sh": {
+      "inputSha256": "8db5ee269441e2a654647aa89039661af196faff078b2a24e671041b0922b126",
+      "outputSha256": "0f06e15a2deca5cf312906dcb2782f2272349643142f2a617be478570fa2fcd4"
+    },
+    "module/editor-install.sh": {
+      "inputSha256": "f8f80132dfddc41976d9074555b77bdfa23eeaf8c814562cbebb12879be395f4",
+      "outputSha256": "31e2ec1798495657b3f54885907a3be0b21d94268af6760370c6ad31e7b7153c"
+    },
+    "module/controls.zip": {
+      "inputSha256": "da6eca8bbcfb588dac98195dfd4ed0809bc8a21b0bb493fe626f20b0d9e927e1",
+      "outputSha256": "304784e12e2b60f38327ea5fe1ec26ed13099b4a3eaeb118b0e1cdd856fd255f"
+    }
+  },
+  "integritySeals": {
+    "runtime.sha256": {
+      "baselineSha256": "b8f24815829ae03b8f4b660827fd3160fabf289a67c3020bff2365c4c6e99db7",
+      "status": "unchanged and stale for changed controls"
+    },
+    ".guard-proof": {
+      "baselineSha256": "d04e0e14c9c676208f43b2f6994f487f99f9f855ad2c452aff1a9c6cd45fbf85",
+      "status": "unchanged and stale for changed controls"
+    },
+    "install.sha256": {
+      "baselineSha256": "843055fc7ae4c0e516ce20f34653a176b16838e0ab023009f19801ee6f24bab5",
+      "status": "unchanged; no reseal performed"
+    }
+  },
+  "readinessContract": {
+    "method": "leica_camera_gallery_ready_v1",
+    "authority": "content://com.miui.mediaeditor.api",
+    "callerGate": "Binder.getCallingUid()==0; every other caller gets null/fail-closed",
+    "response": {
+      "leica_gallery_ready": true,
+      "provider_pid": "Process.myPid()"
+    },
+    "serviceGate": "holder liveness -> bounded BusyBox timeout -k 1 5 content call -> exact stable editor PID match -> Gallery force-stop/cache invalidation -> Gallery ready status",
+    "cacheMutation": "only media_editor_capabilities.xml and its .bak; if XML exists, first pre-refresh backup remains one-time; both cache files are removed even if XML is absent; Gallery force-stop is unconditional after provider health succeeds",
+    "failureBehavior": "pending Gallery status, owner-checked holder cleanup; camera startup remains independent; no Gallery retry loop"
+  },
+  "evidenceBoundary": "Controlled false is_legend_available cache reproduced missing arrow/clickable=false. The probe and ordering repair are a candidate; natural failure cause remains unknown and no natural recovery is claimed.",
+  "validation": {
+    "javaReadinessGate": "passed: source contains a pure UID gate self-test for 0/1000/2000; Android Bundle construction/response shape is not host-executed and remains for device validation",
+    "healthParser": "passed: both valid Bundle field orders; null, false, missing, extra, malformed, and noisy outputs rejected",
+    "boundedHealthCall": "passed: exact BusyBox timeout -k 1 5 invocation; Root verified target BusyBox 1.36.1.1 supports it",
+    "cacheOrdering": "passed: editor_prepare no longer invalidates; provider health precedes refresh; Gallery is force-stopped even without XML; only XML and .bak removed, including an orphan .bak",
+    "failurePath": "passed: provider health failure sets Gallery pending, calls existing owner-checked holder cleanup, and camera flow continues without Gallery retry",
+    "shellSyntax": "passed: /bin/sh -n on candidate root shell scripts",
+    "controlsZip": "passed: deterministic membership/content match for all root shell scripts",
+    "baselineIsolation": "passed: unchanged source/module files remain hardlinks; edited files use atomic replacement"
+  },
+  "build": false,
+  "install": false,
+  "deviceOrADB": false,
+  "baselineModified": false
+}

@@ -1,0 +1,20 @@
+{
+  "IMG_20261111_204557.jpg": {
+    "sha256": "cd9838369783492e1b0bc17bbf48013b7a9928be017e07c1e6ca606035bb3582",
+    "description": "LeicaFlavor/MomentStyle/M10R/1",
+    "legendmode": 1,
+    "containers": [
+      "Legend.M9",
+      "Legend.M9.meta"
+    ]
+  },
+  "IMG_20261111_204611.jpg": {
+    "sha256": "4f8c305c6896662c6efb726281881497d1fea2839580f6215249d5ba222c245b",
+    "description": null,
+    "legendmode": 1,
+    "containers": [
+      "Legend.M9",
+      "Legend.M9.meta"
+    ]
+  }
+}

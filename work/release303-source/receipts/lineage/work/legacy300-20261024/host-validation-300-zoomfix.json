@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "buildResultSHA256": "b031ec4c1ab04fae19255b10d5b7824add354a386af5bca42138785a50abb6d6",
+  "sourceReceiptSHA256": "53ecefe870034438bb3552a436b12f5649aa75ad31517671bab42ce0e9556d7d",
+  "zoomTableHostTest": {
+    "status": "passed-host-table-copy-check",
+    "stdout": "PASS: actual compiled 300 fallback preserves nested front/other entries and replaces only exact rear tables",
+    "hostTestSource": "/Volumes/d/18pm_camera/work/legacy300-20261024/zoom-table-host-test/com/kobbin/leicaflavor/ZoomTableHostTest.java",
+    "hostTestSHA256": "539ed36aa5aef5d3598b9b0740c08fe595f823041617314077ed9f503af5d35d",
+    "testShimSHA256": "f11839563a0f505618a953d9f65a58c7af20e0aeec405920dc3f800e27d0751e",
+    "compiledClassesTreeSHA256": "7f4ae41c7b5dff256063af7c19ec1df9074772ce3cb930bb48331d412f1c87dc",
+    "checkedMethods": [
+      "fallbackZoomStops",
+      "applyZoomFallback",
+      "nativeTeleScale",
+      "normalizeTeleScale"
+    ],
+    "phoneVerified": false
+  },
+  "apkVerification": {
+    "versionCode": 300,
+    "versionName": "0.300",
+    "apkSHA256": "4c7f9c7622b410769040a695977a4b878e2795d863787a36d82ce0c2c6689826",
+    "apkBytes": 160663,
+    "certificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "label": "Leica camera",
+    "launcherLabel": "Leica camera",
+    "scope": [
+      "com.android.camera",
+      "com.miui.mediaeditor"
+    ],
+    "badgingVersionLabelVerified": true
+  },
+  "normalizedDexMatchesSameSource280": true,
+  "nonManifestNonDexNonSignatureAPKMembersIdenticalToFrozen280": true,
+  "phoneAccessed": false,
+  "zipBuilt": false
+}

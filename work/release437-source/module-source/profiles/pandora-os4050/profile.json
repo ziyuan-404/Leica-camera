@@ -1,0 +1,22 @@
+{
+  "device": "pandora-os4050",
+  "experimental": true,
+  "deviceTested": false,
+  "identity": "exact OS4.0.5.0 core ELF SHA256 + complete stock-native/config manifests",
+  "manualProColorCalibrationCopied": false,
+  "m9MainGainFactors": null,
+  "inheritedProfile": "pandora-os4020",
+  "newFirmware": "OS4.0.5.0",
+  "candidate": true,
+  "runtimeTested": false,
+  "sourceFirmware": "nezha OS4.0.0.28 source payload/strategy",
+  "sourceStrategy": "Frozen Nezha M3/M9 source and private-native handlers; target-only Pandora OS4.0.5 ABI guards; 304 shared M9 AWB curves rolled back in 317 and absent; nominal main/tele AEC experiments retained; hardware calibration unchanged",
+  "calibration": "304 shared M9 AWB curves (main R0.95/B1.10; tele R0.95/B1.05) were rolled back in 317 and remain absent; base/hardware AWB calibration is unchanged. Nominal AEC experiments remain main -0.55 EV and tele -0.20 EV; these are unverified shared experiments, not physical calibration. CFA unchanged; runtime/image not verified.",
+  "runtimeVerified": false,
+  "imageVerified": false,
+  "m9TeleGainFactors": null,
+  "m9NominalAEStops": {
+    "main": -0.55,
+    "tele": -0.2
+  }
+}

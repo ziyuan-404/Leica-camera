@@ -1,0 +1,8 @@
+{
+  "device": "popsicle-os4080",
+  "firmware": "OS4.0.8.0.XPBCNXM",
+  "firmwareBuildIncremental": "OS4.0.7.1.XPBCN",
+  "inheritedProfile": "popsicle-os4060",
+  "experimental": true,
+  "sourceStrategy": "Retain the previous M3/M9/M10R paths and merge their policy records into stock OS4.0.8.0 calibration."
+}

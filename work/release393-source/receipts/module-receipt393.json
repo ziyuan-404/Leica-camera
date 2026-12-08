@@ -1,0 +1,28 @@
+{
+  "status": "PASS_HOST_PUDDING4050_EXPERIMENTAL_MODULE",
+  "candidateVersion": 393,
+  "baselineVersion": 392,
+  "candidateModule": "/Volumes/d/18pm_camera/work/pudding4050-393-20261104/candidate/module",
+  "candidateTreeSHA256": "a955766a776030de19dbaf33721642bc07058aca0f5b7881bf899e265397e6fd",
+  "changed": [
+    ".guard-proof",
+    "Leica-camera-0.392-build392.apk",
+    "Leica-camera-0.393-build393.apk",
+    "README.md",
+    "controls.zip",
+    "customize.sh",
+    "install.sha256",
+    "module.prop",
+    "profiles/pudding-os4050/legendbokehsnapshot.json",
+    "profiles/pudding-os4050/monopanbokehsnapshot.json",
+    "profiles/pudding-os4050/scripts/native.js",
+    "runtime.sha256",
+    "service.sh",
+    "source-scripts.json"
+  ],
+  "pCheck": "",
+  "apkSHA256": "9ad1d455dc2946fa74400889a1a2facfde3f84205412b680cccd38c42be3c3e6",
+  "phoneVerified": false,
+  "bokeh75CrashFixed": false,
+  "pmOverexposureFixed": false
+}

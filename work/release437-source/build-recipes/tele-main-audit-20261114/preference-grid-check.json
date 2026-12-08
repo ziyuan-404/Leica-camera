@@ -1,0 +1,43 @@
+{
+  "status": "PASS_HOST_GRID_BYTES_ONLY",
+  "teleSHA256": "1babe32fcc5a687f0c155b6c54cd6df63c598e8f22185412a07cbbc1c3c5aba2",
+  "mainSHA256": "e72b6d1f083b4a2ec71c0e8847a97f7c6c12e2bbdbf0fa602fe31247d6f86ff0",
+  "bytes": 30550,
+  "changedBytes": 360,
+  "gridTransitions": {
+    "8:1": {
+      "10000->10000": 502,
+      "9800->10000": 24,
+      "9600->10000": 2
+    },
+    "8:2": {
+      "10000->10000": 494,
+      "9800->10000": 24,
+      "9600->10000": 10
+    },
+    "10:1": {
+      "10000->10000": 502,
+      "9800->10000": 24,
+      "9600->10000": 2
+    },
+    "10:2": {
+      "10000->10000": 494,
+      "9800->10000": 24,
+      "9600->10000": 10
+    },
+    "12:1": {
+      "10000->10000": 502,
+      "9800->10000": 24,
+      "9600->10000": 2
+    },
+    "12:2": {
+      "10000->10000": 494,
+      "9800->10000": 24,
+      "9600->10000": 10
+    }
+  },
+  "allOtherFieldsEqual": true,
+  "actualRequestSelectedGridProven": false,
+  "deviceCalibrationVerified": false,
+  "gainSemantics": "channel1/2 described R/B in historical calibration code; reciprocal direction empirically measured on historical Pandora main only"
+}

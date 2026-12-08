@@ -1,0 +1,10 @@
+6c4ee0486d6fa9bfcd5ea7b3f805a7d6d15f33eabd94510f6b3272c32d0ff95d 117904 776 16 lib64/camera/components/com.qti.hwcfg.bps.so
+f5b801877c32c20214abc3bdfa41e5baf4dad1d3a73d6d9eddf10df0512cfb5c 150664 776 16 lib64/camera/components/com.qti.hwcfg.ife.so
+eef061373075e45c3521d1c522ee3eb3ef8abe9472589fad9f0f2015dcc07226 236816 776 16 lib64/camera/components/com.qti.hwcfg.ipe.so
+540ac4c1cb7791c81b8e8880708a4a637d3c1d8de88ec244d7a57926c42e1698 85160 776 16 lib64/camera/components/com.qti.hwcfg.mctfe.so
+542da59fc24723ecbd25d359d65523eee0acb36ccb4fd4e7b5ab437080d24c7e 118072 776 16 lib64/camera/components/com.qti.hwcfg.ofe.so
+7b7126dabf1d1f9fb46d8a0ceeb5531c630571928e244892621bdd9ef93818f4 516168 776 16 lib64/camera/components/com.qti.node.eisv2.so
+090578146ce1cfcfcf098ea97431f89ea127f2d3c327e2477a3a9db60752a10d 516488 776 16 lib64/camera/components/com.qti.node.eisv3.so
+123ddf17ee39ae795909f508fcb0110101303d2e42e0b5f6331885b6bf689e77 583528 776 16 lib64/camera/components/com.qti.node.fd.so
+1788a402cbee1e3b5ce45b0ee4eec3f14cd770eaac14b55c635cfa1350d00003 1242144 776 16 lib64/camera/components/com.qti.node.gme.so
+300a50ba0521c582e065a1498938a70f21e6fc3d502422de2c1a66d5843c2b94 286320 776 16 lib64/camera/components/com.qti.node.muxer.so

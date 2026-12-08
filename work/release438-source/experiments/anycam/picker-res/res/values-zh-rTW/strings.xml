@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="m10r_name">當代經典</string>
+    <string name="m240_name">經典旁軸</string>
+    <string name="fuji_name">底片模擬</string>
+    <string name="m240_desc">復刻徠卡全畫幅 CMOS 旁軸 M (Typ 240) / M-P 的經典顯影曲線，提供標準、鮮豔、自然三種底片模式，兼顧溫潤的暗部層次與沉穩耐看的紀實影調</string>
+    <string name="fuji_desc">提供富士 X100VI 的二十種底片模擬，支援高光與陰影色調曲線、動態範圍、彩色效果、白平衡偏移及底片顆粒精細調節</string>
+    <string name="oppo_name">大師模式</string>
+    <string name="arri_name">電影 Log</string>
+    <string name="x2d_name">哈蘇色彩</string>
+    <string name="film_name">光譜底片</string>
+    <string name="oppo_desc">還原 OPPO Find X9 Ultra 大師模式色彩管線，融合 23mm 主攝色彩矩陣、場景自適應 6 槽 LMT 與影調、飽和度及冷暖青品調節</string>
+    <string name="arri_desc">透過單 DCP 校正將畫面送入 ALEXA Wide Gamut 3 與 LogC3 空間，接入 ARRI Look Library 風格與 K1S1 電影顯示變換</string>
+    <string name="x2d_desc">以哈蘇 X2D II 100C 的 HNCS 自然色彩解決方案還原色彩與底片曲線，提供六種 HNCS 預設及色溫、色調微調</string>
+    <string name="film_desc">基於 FotuFilm 光譜底片模型，模擬 44 種彩色負片、正片與黑白底片的染料光譜、相紙印放、暈光與顆粒</string>
+</resources>

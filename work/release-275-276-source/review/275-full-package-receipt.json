@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "status": "host-built candidate; not device-verified",
+  "mode": "full",
+  "versionCode": 275,
+  "versionName": "0.275",
+  "module": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.275-build275-Full-Candidate-KernelSU.zip",
+  "zipSHA256": "cf6fb3d191eaf33022eee3f5d53b6eb0926341ec3cb7d665131d45af7e2de1cb",
+  "zipBytes": 879287123,
+  "zipEntries": 192,
+  "zipHardlinkedToProjectZip": true,
+  "apk": {
+    "path": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/leica-camera-0.275-build275.apk",
+    "sha256": "fa4f3a5b01c7db5b2b1f38c4c8e5a6add8a723a85d737b755ab1897ca83eafe7",
+    "certificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5"
+  },
+  "pCheck": "",
+  "shellSyntax": "passed",
+  "javascriptSyntaxFiles": 94,
+  "profileHarboRoutes": {
+    "myron-os4040": "global-P1-json",
+    "pandora": "global-P1-json",
+    "pandora-os4020": "pandora-private-stock-json",
+    "popsicle": "global-P1-json",
+    "popsicle-os4020": "global-P1-json",
+    "pudding": "global-P1-json",
+    "pudding-os4020": "global-P1-json",
+    "pudding-os4040": "global-P1-json"
+  },
+  "payloadTarHashes": {
+    "payload.tar": "67aec412080074befdb6e1318bc24d22cd2855cd268429a94d69b30cf5d4df66",
+    "profiles/pudding-os4040/payload-extra.tar": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84",
+    "profiles/pandora-os4020/payload-extra.tar": "8a2e8edcd356b918c5a05da581b3002e0037a811c33bc593aa884c5559ac1fbf",
+    "profiles/popsicle-os4020/payload-extra.tar": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b",
+    "profiles/pudding/payload-extra.tar": "0990628f78a46f2af0c779781691fe37126b4a66b7ad634ea96e2c2df511a681",
+    "profiles/myron-os4040/payload-extra.tar": "91ed9610e99b568f3b259688182ebbf03919cabb4ed4fa59a7fef5b58f5a290d",
+    "profiles/pudding-os4020/payload-extra.tar": "bd930168632f69ef3360d7719837f9a7768f9c822dcac85f63c4ea502cc4daf3",
+    "profiles/popsicle/payload-extra.tar": "a2ed6b68405b6b01395925542dd674fb52159b3b945f9d912891f94e6b3fe824"
+  },
+  "deviceVerified": false,
+  "phoneVerified": false,
+  "formalRelease": false,
+  "performanceOrPhotoClaims": "none; host packaging checks only"
+}

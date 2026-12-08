@@ -1,0 +1,9 @@
+# Leica camera 0.303 full source snapshot
+
+This is the complete authored 0.303 source snapshot: the exact frozen `app-src303` tree (including branding assets), all authored module scripts and text configuration for all 11 profiles, the 300–303 module assembly/package/diagnostic transforms and checks, the 303 packaging and diagnostics code, its imported APK builder chain, the active native loader/M9 shim/Final selector C sources and builders, release notes for 0.300–0.303, and the shared camera RAW contracts. `SOURCE_MANIFEST.json` records each included file's original source path, destination path, byte count, and SHA-256. `EXCLUDED_MODULE_ASSETS.json` accounts for every omitted file in the frozen 303 module, with its source path, size, SHA-256, and exclusion reason; it also records the hashes of the two project-built shared objects inside the omitted payload archive.
+
+This snapshot is **not a self-contained or independently buildable binary distribution**. Proprietary profile libraries and payload archives, models, loader executables, APKs, generated ZIPs and integrity seals are omitted. `EXTERNAL_DEPENDENCIES.json` lists the external build inputs and host environment that remain necessary. The migrated recipes retain their original repository-relative paths and source-root assumptions for provenance; they have not been rewritten to run from this repository. No phone test, binary rebuild, commit, or push is represented by this snapshot.
+
+The native C sources and builders are limited to the loader and the two project-built libraries present in the 303 runtime payload. The offline `native_null_private_abi` and bootstrap experiments are not staged by this module and are intentionally outside this migration.
+
+The 0.303 release remains a host-validated remote-capture diagnostics test build. The included 0.300–0.303 notes preserve the device-validation boundary for each release.

@@ -1,0 +1,112 @@
+--- baseline/service.sh
++++ full-readiness/service.sh
+@@ -117,6 +117,30 @@
+   holder_ticks=$(printf '%s\n' "$holder_tail" | "$ROOT_BUSYBOX" awk '{print $20}')
+   case "$holder_ticks" in ''|*[!0-9]*) return 1;; esac
+   printf '%s\n' "$holder_ticks"
++}
++gallery_health_bundle_pid() {
++  case "$1" in *'
++'*) return 0;; esac
++  printf '%s\n' "$1" | sed -n \
++    -e 's/^Result: Bundle\[{leica_gallery_ready=true, provider_pid=\([0-9][0-9]*\)}\]$/\1/p' \
++    -e 's/^Result: Bundle\[{provider_pid=\([0-9][0-9]*\), leica_gallery_ready=true}\]$/\1/p'
++}
++gallery_provider_health() {
++  health_pid_before=$(/system/bin/pidof com.miui.mediaeditor 2>/dev/null) || return 1
++  case "$health_pid_before" in ''|*[!0-9]*) echo 'GALLERY_PROVIDER_HEALTH_BAD_INITIAL_PID'; return 1;; esac
++  health_call_result=0
++  health_output=$("$ROOT_BUSYBOX" timeout -k 1 5 /system/bin/content call --user 0 --uri content://com.miui.mediaeditor.api --method leica_camera_gallery_ready_v1 2>&1) || health_call_result=$?
++  if [ "$health_call_result" != 0 ]; then
++    echo 'GALLERY_PROVIDER_HEALTH_CALL_FAILED: bounded timeout or content error'
++    return 1
++  fi
++  health_pid_after=$(/system/bin/pidof com.miui.mediaeditor 2>/dev/null) || return 1
++  case "$health_pid_after" in ''|*[!0-9]*) echo 'GALLERY_PROVIDER_HEALTH_BAD_FINAL_PID'; return 1;; esac
++  [ "$health_pid_before" = "$health_pid_after" ] || { echo 'GALLERY_PROVIDER_HEALTH_PID_CHANGED'; return 1; }
++  health_bundle_pid=$(gallery_health_bundle_pid "$health_output")
++  case "$health_bundle_pid" in ''|*[!0-9]*) echo 'GALLERY_PROVIDER_HEALTH_BAD_BUNDLE'; return 1;; esac
++  [ "$health_bundle_pid" = "$health_pid_after" ] || { echo 'GALLERY_PROVIDER_HEALTH_BUNDLE_PID_MISMATCH'; return 1; }
++  echo "GALLERY_PROVIDER_HEALTH_OK pid=$health_bundle_pid"
+ }
+ gallery_holder_start() {
+   [ ! -f "$MODDIR/disable" ] && [ ! -f "$MODDIR/remove" ] || return 1
+@@ -148,7 +172,7 @@
+           && grep -Fx "$holder_expected_ready" "$holder_ready" >/dev/null 2>&1 \
+           && /system/bin/pidof com.miui.mediaeditor >/dev/null 2>&1; then
+         holder_active=1
+-        echo 'ready:provider-holder' > "$RUNDIR/gallery-status"
++        echo 'pending:provider-health' > "$RUNDIR/gallery-status"
+         echo "GALLERY_PROVIDER_HOLDER_READY pid=$holder_pid owner=$holder_owner_pid"
+         return 0
+       fi
+@@ -214,8 +238,8 @@
+   exit 1
+ fi
+ setprop sys.leica_camera.guard ready
+-# Refresh only Gallery's regenerable capability cache; the holder below owns
+-# provider readiness and keeps the editor process bound while Gallery reopens.
++# Gallery remains pending until holder and installed-provider health both pass.
++# Refresh only the regenerable Gallery capability cache after that gate.
+ echo waiting-unlock > "$RUNDIR/status"
+ while [ "$(getprop sys.user.0.ce_available)" != true ]; do sleep 2; done
+ . "$MODDIR/camera-install.sh"
+@@ -226,7 +250,22 @@
+ fi
+ . "$MODDIR/editor-install.sh"
+ if editor_prepare; then
+-  if gallery_holder_start; then :; else
++  if gallery_holder_start; then
++    if gallery_provider_health; then
++      if gallery_refresh_capabilities; then
++        echo 'ready:provider-health' > "$RUNDIR/gallery-status"
++        echo 'GALLERY_READY: provider hook health verified and capability cache invalidated'
++      else
++        echo 'pending:capability-refresh:check-editor-state.log' > "$RUNDIR/gallery-status"
++        holder_stop_owned
++        echo 'GALLERY_PENDING: capability refresh failed; camera runtime remains independent'
++      fi
++    else
++      echo 'pending:provider-health:check-editor-state.log' > "$RUNDIR/gallery-status"
++      holder_stop_owned
++      echo 'GALLERY_PENDING: provider hook health failed; camera runtime remains independent'
++    fi
++  else
+     echo 'pending:editor-or-provider-holder:check-editor-state.log' > "$RUNDIR/gallery-status"
+     echo 'GALLERY_PROVIDER_HOLDER_PENDING: camera runtime remains independent'
+   fi
+--- baseline/editor-install.sh
++++ full-readiness/editor-install.sh
+@@ -53,6 +53,18 @@
+   cat "$MODDIR/editor-install.log"
+   exit "$editor_result"
+ )
++gallery_refresh_capabilities() {
++  gallery_cache=/data/user/0/com.miui.gallery/shared_prefs/media_editor_capabilities.xml
++  # Health was verified first; stop Gallery even when its XML cache is absent.
++  am force-stop --user 0 com.miui.gallery </dev/null >/dev/null 2>&1 || return 1
++  if [ -f "$gallery_cache" ]; then
++    if [ ! -f "$MODDIR/gallery-capabilities-before.xml" ]; then
++      cp -p "$gallery_cache" "$MODDIR/gallery-capabilities-before.xml" || return 1
++    fi
++  fi
++  rm -f "$gallery_cache" "$gallery_cache.bak" || return 1
++  echo 'GALLERY_CAPABILITIES_REFRESHED'
++}
+ editor_prepare_locked() {
+   state=$(editor_query) || { echo 'GALLERY_EDITOR_QUERY_FAILED'; return 1; }
+   printf '%s\n' "$state" > "$MODDIR/editor-state.log"
+@@ -132,13 +144,6 @@
+     fi
+     rm -f "$MODDIR/editor-scope-reboot"
+   fi
+-  gallery_cache=/data/user/0/com.miui.gallery/shared_prefs/media_editor_capabilities.xml
+-  if [ -f "$gallery_cache" ]; then
+-    am force-stop --user 0 com.miui.gallery </dev/null >/dev/null 2>&1 || return 1
+-    [ -f "$MODDIR/gallery-capabilities-before.xml" ] || cp -p "$gallery_cache" "$MODDIR/gallery-capabilities-before.xml"
+-    rm -f "$gallery_cache" "$gallery_cache.bak"
+-    echo 'GALLERY_CAPABILITIES_REFRESHED'
+-  fi
+   echo 'GALLERY_EDITOR_APK_READY original signed editor; grants and quotas preserved'
+   printf '%s\n' "$state" | sed -n '/^LSPOSED_/p'
+   case "$state" in *LSPOSED_MODULE_ENABLED=0*|*LSPOSED_MODULE_ENABLED=-1*|*LSPOSED_EDITOR_SCOPE=false*) echo 'GALLERY_SCOPE_NOT_ENABLED'; return 2;; esac

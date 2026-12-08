@@ -1,0 +1,481 @@
+{
+  "status": "OFFLINE_CANDIDATE_NOT_DEPLOYED",
+  "profile": "pudding-os4050",
+  "inputNativeSha256": "8e6329cb8fd9a66cf22ce54e3810bcb6f78c598129b9d6396a42622cec5a10b0",
+  "outputNativeSha256": "c707d3f15a9d68416791ab0b7e3a24f007b392d3c0c36df7f4b2a3a6d17fa675",
+  "targetEngineBuildId": "cb9cfcf815e5f986f7e27b2261edcf27",
+  "targetSelectVA": "0x144bd0",
+  "graphs": [
+    {
+      "file": "legendbokehsnapshot.json",
+      "sha256": "715c3d87186432fb520cbd4966e16213ac86ca7458e4b562424aa5eb5e7170c2",
+      "bytes": 27662,
+      "pipelineName": "legendsnapshot",
+      "nodes": 35,
+      "links": 58,
+      "features": [
+        "preanchormfnrsatsnapshot.json",
+        "preanchorallinonesatsnapshot.json"
+      ],
+      "pluginsResolved": [
+        {
+          "plugin": "com.xiaomi.plugin.anchor",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.anchor.so",
+          "sha256": "42e061146ecccb426c1dbf4dc5893df8b671b77bcd3049b420364dbf13503496",
+          "buildId": "395674a6eefd2092eff124686c8bdda2"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.arcbeautydeformation",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.arcbeautydeformation.so",
+          "sha256": "1868e76c08c62e6f0bad9faf71c818b297da4b889fe2c172e3c090d3722052da",
+          "buildId": "52c66fad0101b15a1280bd9751697ac7"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.capbokeh",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/dynamicplugins/com.xiaomi.plugin.capbokeh.so",
+          "sha256": "c852a79c565ab8beba8039cdbb597a04c1b8b26c94b825fb05437f15bc69aebb",
+          "buildId": "258e6dad8b774173bb5298ff3c7ab33b"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.capdepth",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/dynamicplugins/com.xiaomi.plugin.capdepth.so",
+          "sha256": "4ce868229e9966c0a5c2f46e90107036c6822a89e37f894750b2b2b8ee3bdbfe",
+          "buildId": "149dbd76302b0e8a8f5a47ecbf3d17c5"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.capdepthrefine",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/dynamicplugins/com.xiaomi.plugin.capdepthrefine.so",
+          "sha256": "63973ce58e06640d06edab0a79edae92187a86348d4937d2157852a1e3755385",
+          "buildId": "6a809c6c5e209c9cf7dbf2110ea2a359"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.depurple",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.depurple.so",
+          "sha256": "d6ae22cfeb38caf848ea47cc7dc03989f0b458b86b6c93b801886b3cc1577c4f",
+          "buildId": "4c9af13360dbb581b828931389c1f2f4"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.gainmap",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.gainmap.so",
+          "sha256": "9b6176b6a7f39c50417b10ae3d419ca9406e579c77e34ad318608abd513bf65d",
+          "buildId": "3646a7e438b0585b03f00c066858efa7"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.gainmapPostProc",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.gainmapPostProc.so",
+          "sha256": "d3e5b90ceee541d2bdad6b8b22df79f57884c000bb6ee65a2f647addaa00a6fc",
+          "buildId": "6e031321ceda60eeabc5265e8c69b68f"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.jpegrAggr",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/com.xiaomi.plugin.jpegrAggr.so",
+          "sha256": "fa63e66846bafbb32b756a71b3e6cc87cabf1fdfba9859f3c81345d41575ddc8",
+          "buildId": "53a18ba9a32915174d71b62e06d99180",
+          "group": "raw_original_100"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.ldc",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/dynamicplugins/com.xiaomi.plugin.ldc.so",
+          "sha256": "5c21b9379c75f57abb21e4d5818c0b3f38c094d0bd41552f2a3c4720ce2218e9",
+          "buildId": "583c2fa0b1ecd1402311c2e176e01251"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.legendST",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/m9-runtime/lib/com.xiaomi.plugin.legendST.so",
+          "sha256": "5febdb53e695ee41dcd2f12a92fbb1f2bf17c31e2b78be1e812f8ae776782c15",
+          "buildId": "610bba80296baa57f128bbc721436157",
+          "group": "m9"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.mialgoallinone",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/com.xiaomi.plugin.mialgoallinone.so",
+          "sha256": "0ccb5e69345ff4428f99212ee366d27cf95c297696da8b069363888539d5939e",
+          "buildId": "d575eee6a1ea9bd83fb2ff5e3bc61f32",
+          "group": "raw_original_100"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.mialgoanchor",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.mialgoanchor.so",
+          "sha256": "2ce727a942fe2cda947d8682191c7318a942c45a2da96af28535b82557d11e3c",
+          "buildId": "94c9c252d730f134f3437feca6642897"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.mileicafilter",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/isolated-v84/nezha28/com.xiaomi.plugin.mileicafilter.so",
+          "sha256": "b98e4422ce7991d8ac55f2ec6eb88da0d08c1aad1752b90073819bb3ffe8c566",
+          "buildId": "60ccc9ca97a4613ab439501e5c67698f",
+          "group": "nezha28"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.offcamb2y",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/preloadplugins/com.xiaomi.plugin.offcamb2y.so",
+          "sha256": "066ef9b0e1d9acb5250830725f3d663d53ee7b811f073637ee2c646743217f90",
+          "buildId": "a6ccbe212027b8231792086ddae128a2"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.offcamformatconvertor",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/isolated-v84/nezha28/com.xiaomi.plugin.offcamformatconvertor.so",
+          "sha256": "4088aa45c7dc1577f906964077e8bb1b54a0b0c4511745b31fc600bbd53d9ae0",
+          "buildId": "50a4ba45bedc612fcfe1596d99e2dedd",
+          "group": "nezha28"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.offcamjpeg",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/isolated-v84/nezha28/com.xiaomi.plugin.offcamjpeg.so",
+          "sha256": "470b1048aa51b6d75041f4c4b7dcd24c9f441dfed8e133112beebfff98f4eed2",
+          "buildId": "1c206649e8724e9a99ab17e63ec59c4a",
+          "group": "nezha28"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.offcammfnr",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/isolated-v84/nezha28/com.xiaomi.plugin.offcammfnr.so",
+          "sha256": "0769fbaec523b86ea2994fae4837ce495c9a5d3df18d82ef45aca0cd43b2576a",
+          "buildId": "c2ad6a0b1e2026909ce3e89479173aec",
+          "group": "nezha28"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.swjpegencode",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.swjpegencode.so",
+          "sha256": "2f888cb6f943b4923169de3b9c5eacf1412359bff13d0cad1b3c3cfd34a84bff",
+          "buildId": "4d8109dd9e3b8785f32da653e55c1916"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.virtual",
+          "kind": "graph-internal-virtual-token"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.watermark",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.watermark.so",
+          "sha256": "5ef1808c76e6ca41765302714c9f57573b88108f9f9141bf66ec6b6fe496129b",
+          "buildId": "9cffcf0921ffcdcc37de3e6c6b546a73"
+        }
+      ],
+      "targetUpstream": [
+        {
+          "file": "preanchormfnrsatsnapshot.json",
+          "sha256": "d10e8fc4efde06226ee003abfa8fb882df7dd234f7cc5252712a91ecb5a28df3",
+          "bytes": 4538,
+          "pipelineName": "PreAnchorMfnrSatSnapshot",
+          "nodes": 6,
+          "links": 6,
+          "sourceBufferInputs": [
+            {
+              "source": "SourceBuffer0",
+              "sourcePort": 0,
+              "target": "virtualInstanceDSACSplit",
+              "targetPort": 0,
+              "followType": 3,
+              "followPort": 0
+            },
+            {
+              "source": "SourceBuffer1",
+              "sourcePort": 1,
+              "target": "DSACInstancePort1",
+              "targetPort": 0,
+              "followType": null,
+              "followPort": null
+            },
+            {
+              "source": "SourceBuffer2",
+              "sourcePort": 2,
+              "target": "DSACInstancePort2",
+              "targetPort": 0,
+              "followType": null,
+              "followPort": null
+            }
+          ]
+        },
+        {
+          "file": "preanchorallinonesatsnapshot.json",
+          "sha256": "ef25a877d8c9fd34fde9c24dddb216a478ab65dd4b9b85a262ace301cbb7379a",
+          "bytes": 6627,
+          "pipelineName": "PreAnchorAllinoneSatSnapshot",
+          "nodes": 9,
+          "links": 9,
+          "sourceBufferInputs": [
+            {
+              "source": "SourceBuffer0",
+              "sourcePort": 0,
+              "target": "qualityInstance0",
+              "targetPort": 0,
+              "followType": 3,
+              "followPort": 0
+            },
+            {
+              "source": "SourceBuffer1",
+              "sourcePort": 1,
+              "target": "qualityInstance1",
+              "targetPort": 0,
+              "followType": 3,
+              "followPort": 0
+            },
+            {
+              "source": "SourceBuffer2",
+              "sourcePort": 2,
+              "target": "DSACInstancePort2",
+              "targetPort": 0,
+              "followType": null,
+              "followPort": null
+            }
+          ]
+        }
+      ],
+      "stockLeicaFeatureNamesSame": true
+    },
+    {
+      "file": "monopanbokehsnapshot.json",
+      "sha256": "bc78137cd72209456d2d2397230ddf170ebf66997e2928dfdfcbc36d0a76cd7a",
+      "bytes": 25189,
+      "pipelineName": "legendmonopansnapshot",
+      "nodes": 32,
+      "links": 53,
+      "features": [
+        "preanchormfnrsatsnapshot.json",
+        "preanchorallinonesatsnapshot.json"
+      ],
+      "pluginsResolved": [
+        {
+          "plugin": "com.xiaomi.plugin.anchor",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.anchor.so",
+          "sha256": "42e061146ecccb426c1dbf4dc5893df8b671b77bcd3049b420364dbf13503496",
+          "buildId": "395674a6eefd2092eff124686c8bdda2"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.arcbeautydeformation",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.arcbeautydeformation.so",
+          "sha256": "1868e76c08c62e6f0bad9faf71c818b297da4b889fe2c172e3c090d3722052da",
+          "buildId": "52c66fad0101b15a1280bd9751697ac7"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.capbokeh",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/dynamicplugins/com.xiaomi.plugin.capbokeh.so",
+          "sha256": "c852a79c565ab8beba8039cdbb597a04c1b8b26c94b825fb05437f15bc69aebb",
+          "buildId": "258e6dad8b774173bb5298ff3c7ab33b"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.capdepth",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/dynamicplugins/com.xiaomi.plugin.capdepth.so",
+          "sha256": "4ce868229e9966c0a5c2f46e90107036c6822a89e37f894750b2b2b8ee3bdbfe",
+          "buildId": "149dbd76302b0e8a8f5a47ecbf3d17c5"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.capdepthrefine",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/dynamicplugins/com.xiaomi.plugin.capdepthrefine.so",
+          "sha256": "63973ce58e06640d06edab0a79edae92187a86348d4937d2157852a1e3755385",
+          "buildId": "6a809c6c5e209c9cf7dbf2110ea2a359"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.filmnoise",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/isolated-v84/nezha28/com.xiaomi.plugin.filmnoise.so",
+          "sha256": "7363b8f61dab02fc38b190dbc127e97565306a79a5b5ad2b0009e226de33cc6b",
+          "buildId": "5c5b9f75f7d8c7de4fc0b06100e36211",
+          "group": "nezha28"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.gainmap",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.gainmap.so",
+          "sha256": "9b6176b6a7f39c50417b10ae3d419ca9406e579c77e34ad318608abd513bf65d",
+          "buildId": "3646a7e438b0585b03f00c066858efa7"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.gainmapPostProc",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.gainmapPostProc.so",
+          "sha256": "d3e5b90ceee541d2bdad6b8b22df79f57884c000bb6ee65a2f647addaa00a6fc",
+          "buildId": "6e031321ceda60eeabc5265e8c69b68f"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.jpegrAggr",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/com.xiaomi.plugin.jpegrAggr.so",
+          "sha256": "fa63e66846bafbb32b756a71b3e6cc87cabf1fdfba9859f3c81345d41575ddc8",
+          "buildId": "53a18ba9a32915174d71b62e06d99180",
+          "group": "raw_original_100"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.ldc",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/dynamicplugins/com.xiaomi.plugin.ldc.so",
+          "sha256": "5c21b9379c75f57abb21e4d5818c0b3f38c094d0bd41552f2a3c4720ce2218e9",
+          "buildId": "583c2fa0b1ecd1402311c2e176e01251"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.mialgoallinone",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/com.xiaomi.plugin.mialgoallinone.so",
+          "sha256": "0ccb5e69345ff4428f99212ee366d27cf95c297696da8b069363888539d5939e",
+          "buildId": "d575eee6a1ea9bd83fb2ff5e3bc61f32",
+          "group": "raw_original_100"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.mialgoanchor",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.mialgoanchor.so",
+          "sha256": "2ce727a942fe2cda947d8682191c7318a942c45a2da96af28535b82557d11e3c",
+          "buildId": "94c9c252d730f134f3437feca6642897"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.mileicafilter",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/isolated-v84/nezha28/com.xiaomi.plugin.mileicafilter.so",
+          "sha256": "b98e4422ce7991d8ac55f2ec6eb88da0d08c1aad1752b90073819bb3ffe8c566",
+          "buildId": "60ccc9ca97a4613ab439501e5c67698f",
+          "group": "nezha28"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.offcamb2y",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/preloadplugins/com.xiaomi.plugin.offcamb2y.so",
+          "sha256": "066ef9b0e1d9acb5250830725f3d663d53ee7b811f073637ee2c646743217f90",
+          "buildId": "a6ccbe212027b8231792086ddae128a2"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.offcamformatconvertor",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/isolated-v84/nezha28/com.xiaomi.plugin.offcamformatconvertor.so",
+          "sha256": "4088aa45c7dc1577f906964077e8bb1b54a0b0c4511745b31fc600bbd53d9ae0",
+          "buildId": "50a4ba45bedc612fcfe1596d99e2dedd",
+          "group": "nezha28"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.offcamjpeg",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/isolated-v84/nezha28/com.xiaomi.plugin.offcamjpeg.so",
+          "sha256": "470b1048aa51b6d75041f4c4b7dcd24c9f441dfed8e133112beebfff98f4eed2",
+          "buildId": "1c206649e8724e9a99ab17e63ec59c4a",
+          "group": "nezha28"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.offcammfnr",
+          "kind": "shared-source-plugin",
+          "path": "/data/vendor/camera/leica-moment-nezha28/isolated-v84/nezha28/com.xiaomi.plugin.offcammfnr.so",
+          "sha256": "0769fbaec523b86ea2994fae4837ce495c9a5d3df18d82ef45aca0cd43b2576a",
+          "buildId": "c2ad6a0b1e2026909ce3e89479173aec",
+          "group": "nezha28"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.swjpegencode",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.swjpegencode.so",
+          "sha256": "2f888cb6f943b4923169de3b9c5eacf1412359bff13d0cad1b3c3cfd34a84bff",
+          "buildId": "4d8109dd9e3b8785f32da653e55c1916"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.virtual",
+          "kind": "graph-internal-virtual-token"
+        },
+        {
+          "plugin": "com.xiaomi.plugin.watermark",
+          "kind": "target-stock-plugin",
+          "path": "odm/lib64/camera/plugins/com.xiaomi.plugin.watermark.so",
+          "sha256": "5ef1808c76e6ca41765302714c9f57573b88108f9f9141bf66ec6b6fe496129b",
+          "buildId": "9cffcf0921ffcdcc37de3e6c6b546a73"
+        }
+      ],
+      "targetUpstream": [
+        {
+          "file": "preanchormfnrsatsnapshot.json",
+          "sha256": "d10e8fc4efde06226ee003abfa8fb882df7dd234f7cc5252712a91ecb5a28df3",
+          "bytes": 4538,
+          "pipelineName": "PreAnchorMfnrSatSnapshot",
+          "nodes": 6,
+          "links": 6,
+          "sourceBufferInputs": [
+            {
+              "source": "SourceBuffer0",
+              "sourcePort": 0,
+              "target": "virtualInstanceDSACSplit",
+              "targetPort": 0,
+              "followType": 3,
+              "followPort": 0
+            },
+            {
+              "source": "SourceBuffer1",
+              "sourcePort": 1,
+              "target": "DSACInstancePort1",
+              "targetPort": 0,
+              "followType": null,
+              "followPort": null
+            },
+            {
+              "source": "SourceBuffer2",
+              "sourcePort": 2,
+              "target": "DSACInstancePort2",
+              "targetPort": 0,
+              "followType": null,
+              "followPort": null
+            }
+          ]
+        },
+        {
+          "file": "preanchorallinonesatsnapshot.json",
+          "sha256": "ef25a877d8c9fd34fde9c24dddb216a478ab65dd4b9b85a262ace301cbb7379a",
+          "bytes": 6627,
+          "pipelineName": "PreAnchorAllinoneSatSnapshot",
+          "nodes": 9,
+          "links": 9,
+          "sourceBufferInputs": [
+            {
+              "source": "SourceBuffer0",
+              "sourcePort": 0,
+              "target": "qualityInstance0",
+              "targetPort": 0,
+              "followType": 3,
+              "followPort": 0
+            },
+            {
+              "source": "SourceBuffer1",
+              "sourcePort": 1,
+              "target": "qualityInstance1",
+              "targetPort": 0,
+              "followType": 3,
+              "followPort": 0
+            },
+            {
+              "source": "SourceBuffer2",
+              "sourcePort": 2,
+              "target": "DSACInstancePort2",
+              "targetPort": 0,
+              "followType": null,
+              "followPort": null
+            }
+          ]
+        }
+      ],
+      "stockLeicaFeatureNamesSame": true
+    }
+  ],
+  "warnings": [
+    "no 4050 target device test",
+    "75mm crash not fixed",
+    "EXIF vendor ELF identity not verified for 4050",
+    "AEC and physical image output unverified"
+  ]
+}

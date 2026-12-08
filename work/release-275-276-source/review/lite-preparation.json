@@ -1,0 +1,89 @@
+{
+  "status": "host-only Lite source/control candidate; not buildable/installable until rebuilt and resealed",
+  "version": "unset; version-independent transform",
+  "sourceInput": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src",
+  "sourceInputTreeSha256": "88b0c002f5724413346ef1c39f90df702f61f5b2447c7140f3dab528598e7d9f",
+  "sourceOutput": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-prep-final/lite-src",
+  "sourceOutputTreeSha256": "9bfb8a58d525a625a11f4d21d2a7f8044b9175aa8707b4d903ee78c42f8c9851",
+  "moduleInput": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module",
+  "moduleOutput": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-prep-final/lite-controls-candidate",
+  "moduleInputRuntimeIndexSha256": "266f2f573c07d1db67c0b7d182d1f2a7410fb8414ff5dffacbdf36a1c47d0ec6",
+  "moduleInputGuardProofSha256": "3a9831f183142e9a6a094765078b386f1657093356e43fc6cb6047d72ff76add",
+  "moduleSealStatus": "unchanged baseline seals are intentionally stale; no runtime/index/signature refresh performed",
+  "legacySafetyGuard": "P retains only stock-editor.sha256 signature validation and the existing camera-update uninstall gate; Lite packages no editor APK or policy asset",
+  "liteScope": [
+    "com.android.camera"
+  ],
+  "scopeTransition": {
+    "authorizedTarget": "remove only com.kobbin.leicaflavor -> com.miui.mediaeditor; leave every other module/package scope unchanged",
+    "automaticDatabaseMutation": false,
+    "existingSupportedDeleteApiInP": false,
+    "formerModernRead": "SELECT COUNT(*) FROM scope WHERE module_pkg_name=? AND app_pkg_name=? AND user_id=0",
+    "formerLegacyRead": "SELECT COUNT(*) FROM scope WHERE mid IN (SELECT mid FROM modules WHERE module_pkg_name=?) AND app_pkg_name=? AND user_id=0",
+    "formerWriteMethod": "restoreEditorScope used INSERT OR IGNORE only; no deletion method was present",
+    "requiredDeviceFollowup": "Root must complete a full device reboot, then verify old Full holder release and only the authorized module scope; do not claim cleanup from host metadata"
+  },
+  "removedSourceFiles": [
+    "GalleryMomentEntry.java",
+    "GalleryDiagnostics.java",
+    "MomentActivation.java",
+    "MomentTrial.java",
+    "MomentLicense.java",
+    "EditorLeicaIdentity.java",
+    "M9NeutralPostprocess.java",
+    "M9NeutralCorrection.java",
+    "PortraitCompatibility.java",
+    "local_only_variant.py"
+  ],
+  "removedModuleFiles": [
+    "editor-install.sh",
+    "original-editor.apk",
+    "Leica-camera-0.275-build275.apk"
+  ],
+  "changedFiles": {
+    "LeicaFlavor.java": {
+      "inputSha256": "b41e578bc9929a4a775373d0c76b4b5e0d5428f4f64e3caaa45421400057be05",
+      "outputSha256": "2b48e0ad44114d25f7a280c188a5f76fa726c6d0feac607dc5491e5ac39acf56"
+    },
+    "compat/Bridge.java": {
+      "inputSha256": "ab68606e4f6097527ddb97a44f4c48272f69c83c2ae56d1c31de606378d47863",
+      "outputSha256": "a6a1efff4e9766db1a4d0bdd2edfd924476a391d3741ee589a5f765922c18a33"
+    },
+    "P.java": {
+      "inputSha256": "aa74521b76100595a141ccf965be2fb1f7162e57c0ccfbedb218a3ef94bbbaa1",
+      "outputSha256": "90e872a7a65acb30268d3a18fe4f56e200d0c7afe714553ea8c1d6e0b3a89003"
+    },
+    "module/customize.sh": {
+      "inputSha256": "4552623043645de062c373b7e55b4ae10370bf0fa845d7052a5f6c911953c2ab",
+      "outputSha256": "036fd2435e217d356bceaefd586bc6ee9b2f05e9d9bfe73a83fcf95a5651cd2d"
+    },
+    "module/action.sh": {
+      "inputSha256": "d75a25683243cfa3a24687819745e18544cc9256aaf5140209795bf0f79305d8",
+      "outputSha256": "6395a0c98354f71f8e9f78fa9e7863d9044da4bd628430ed687a7c53f069c058"
+    },
+    "module/service.sh": {
+      "inputSha256": "ce85677fc9b13940e6585c1c4492e60fd505b81a2a67027e889a06daf001456c",
+      "outputSha256": "7851b1297448f072e36a4669bcb2ef37442e05ce79e7da3bdb25cce63ef5c74b"
+    },
+    "module/diagnostics.sh": {
+      "inputSha256": "ad3ecd7b6c9c86f85fb022e15bfb051e01e9545257496c3e8e06306f5028f03f",
+      "outputSha256": "b64c256a52a49199f5ac7a5222d39d2b31253f44cc22d9571b714fb4cc7671a5"
+    },
+    "module/controls.zip": {
+      "inputSha256": "d06ed55b391a22b9a368feee03e8f968277499c41f2ef0aa4f4ed6119abc4fe6",
+      "outputSha256": "f0df6fd4ab2e87ccdcd25593676d8a0a406b64d5ce15ca5d58bd77cbda61940d"
+    }
+  },
+  "liteJavaSourceRoster": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-prep-final/lite-java-roster.txt",
+  "generatedBuildInputStillRequired": "MomentLicenseKey.java must be generated from the existing public signing key; this script does not build",
+  "fullToLiteTransition": "no editor APK/data/LSPosed DB mutation; Root must complete a full device reboot and verify old provider holder release and module-only scope before acceptance",
+  "validation": {
+    "hardlinkBaselinePreservation": "passed for all unchanged source/module files",
+    "shellSyntax": "passed: sh -n on transformed controls",
+    "controlsZipMembershipAndBytes": "passed",
+    "cameraProfilesAndPayloads": "passed by hardlink identity for listed camera assets",
+    "apkOrZipBuild": false,
+    "deviceOrADB": false,
+    "targetRepositoryWrite": false
+  }
+}

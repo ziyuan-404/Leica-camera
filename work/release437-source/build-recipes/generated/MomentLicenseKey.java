@@ -1,0 +1,1 @@
+package com.kobbin.leicaflavor; final class MomentLicenseKey { static final String VALUE="MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi6NMhO6JS8euCWifPgFRFnSMJdVv9n1/JGLvfluihpqSMyCKuLNHLN3s7Hl5jK/zxwr/dgWL3N/kVh9qsej5pA=="; }

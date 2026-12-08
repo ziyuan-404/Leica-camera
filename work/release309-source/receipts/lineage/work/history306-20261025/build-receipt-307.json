@@ -1,0 +1,85 @@
+{
+  "versionCode": 307,
+  "versionName": "0.307",
+  "variant": "full",
+  "apk": "/Volumes/d/18pm_camera/work/history306-20261025/build-output-307/307/leica-camera-0.307-build307.apk",
+  "apkSHA256": "91b227939b7aaeca4f1730bf24ce0faf555611b34d6b130b2a84a4c4ffa3746b",
+  "apkBytes": 164759,
+  "sourceDir": "/Volumes/d/18pm_camera/work/history306-20261025/app-src307",
+  "sourceTreeSHA256": "0ef0be6bc6dcdb36aa59cd1ce445b52433b7e708ba7307d2d6d25087bb59af88",
+  "sourceFreezeManifest": "/Volumes/d/18pm_camera/work/history306-20261025/app-src307.SHA256SUMS",
+  "sourceFreezeManifestSHA256": "9c6880c2a2d362e401aa50b13da05f6d8ff434328a33327e32a1c3e2092b82cc",
+  "sourceFreeze": "/Volumes/d/18pm_camera/work/history306-20261025/source-freeze-307.json",
+  "sourceFreezeSHA256": "d72afb90051d94588337ac2957c833b1f7bcca1cf36c40241efcbec09a078ae9",
+  "frozen304dInputs": "/Volumes/d/18pm_camera/work/history306-20261025/frozen-inputs-304d-306.json",
+  "frozen304dInputsSHA256": "b963309dd74fda85c14da22f92212354f276b917da71b59320cc0c1c3cb33ee5",
+  "sourceDelta": {
+    "added": [
+      "EditorTaskHistory.java"
+    ],
+    "changed": [
+      "GalleryMomentEntry.java"
+    ]
+  },
+  "sourceDeltaVs306": {
+    "changedFilesVs306": [
+      "EditorTaskHistory.java"
+    ],
+    "source306TreeSHA256": "a4b307fe6b89b14979a0aaae6ee1ac213f95c828c01a61d6ffa0841ed3da468d",
+    "source306BuildReceiptSHA256": "1605db1af141d4e49038ccc29c54a80b3f3a6a183bfd8a36e8ac912bd8ead104",
+    "source307TreeSHA256": "0ef0be6bc6dcdb36aa59cd1ce445b52433b7e708ba7307d2d6d25087bb59af88"
+  },
+  "preR8ClassDeltaVs304": {
+    "addedClasses": [
+      "com/kobbin/leicaflavor/EditorTaskHistory$1.class",
+      "com/kobbin/leicaflavor/EditorTaskHistory$2.class",
+      "com/kobbin/leicaflavor/EditorTaskHistory$RegistrationContext.class",
+      "com/kobbin/leicaflavor/EditorTaskHistory.class"
+    ],
+    "changedClasses": [
+      "com/kobbin/leicaflavor/GalleryMomentEntry$1.class",
+      "com/kobbin/leicaflavor/GalleryMomentEntry$2.class",
+      "com/kobbin/leicaflavor/GalleryMomentEntry.class",
+      "com/kobbin/leicaflavor/LeicaFlavor.class"
+    ],
+    "removedClasses": [],
+    "versionMarkerCount": 2,
+    "onlyExpectedClassesChanged": true,
+    "classes304TreeSHA256": "5dd96488386d665a28d6f5968468e1d790423c14d380bf773073cb65f4f7706b",
+    "classes307TreeSHA256": "99e5850ad5d40920200f08e04138ac0db4975face70b2dc0782b124ba908b35f"
+  },
+  "apkMemberDeltaVs304": {
+    "sameMemberInventory": true,
+    "changedMembers": [
+      "AndroidManifest.xml",
+      "META-INF/ANDROIDD.RSA",
+      "META-INF/ANDROIDD.SF",
+      "META-INF/MANIFEST.MF",
+      "classes.dex"
+    ],
+    "iconResourceSHA256": {
+      "res/mipmap-anydpi-v26/ic_launcher.xml": "016690dcceaba85850c270aae1c10090518a5c5acafef0460998b1dd40fcb388"
+    },
+    "launcherIconsByteIdentical": true,
+    "versionMarkerCount": 2,
+    "noUnexpectedAPKMembersChanged": true
+  },
+  "editorTaskHistoryMainSelfCheck": {
+    "status": "PASS",
+    "stdout": "PASS: editor task history scope, nested context, gate consumption and thread isolation checks",
+    "returnCode": 0,
+    "checks": [
+      "EditorTaskHistory.main source self-check"
+    ]
+  },
+  "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+  "signingPublicKeySHA256": "93e0a6dea6fcf461c8fd3255198d7179b47cc64a9565a4a0235291fb2c2b318e",
+  "applicationLabel": "Leica camera",
+  "launcherLabel": "Leica camera",
+  "scope": [
+    "com.android.camera",
+    "com.miui.mediaeditor"
+  ],
+  "phoneVerified": false,
+  "zipBuilt": false
+}

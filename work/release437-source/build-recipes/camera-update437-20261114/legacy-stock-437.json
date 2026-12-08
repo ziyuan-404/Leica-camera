@@ -1,0 +1,14 @@
+{
+  "profile": "pandora",
+  "native": 15,
+  "config": 582,
+  "result": "compatible",
+  "firmware": "OS4.0.0.41.XBLCNXM",
+  "odmFirmware": "OS4.0.0.40.XBLCN",
+  "coreSha256": "07578081d35ae6e038e2accf85f52cb6eac788a2c1b188791db28b64a9f64f0a",
+  "nativeManifestSha256": "a1b9d70ca947fe0dcea80278aed037bd1f8b81a843d63c2e8910d18629cb87cd",
+  "configManifestSha256": "ac6fbcf6feef7727c75eafe1eca77b281d1acd05a6211e0644e5cd0b8c89569e",
+  "configSource": "18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261010/ksu110/module/payload.tar",
+  "configArchivePrefix": "data/vendor/camera/leica-moment-nezha28/isolated-config-v84/",
+  "historicalCompatibilityLog": "boot-crash-0201-20261015/compatibility.log"
+}

@@ -1,0 +1,27 @@
+{
+  "versionCode": 276,
+  "versionName": "0.276",
+  "apk": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/leica-camera-0.276-build276.apk",
+  "sha256": "7ab1a91d2a271d26676056fe27fe120507ca3a402103b4260e930bae3f077260",
+  "apiCompileOnlySha256": "f48c635f1c7469fdec0e00ad2ea0b7a6b2f5b55065784a35b7ca3a84615e8e25",
+  "label": "Leica camera",
+  "launcherLabel": "Leica camera",
+  "scope": [
+    "com.android.camera"
+  ],
+  "originalCameraApkModified": false,
+  "hostCheck": "PASS: mode167-only Original; private M3/M9 identity and index; sorted idempotent session keys; original inputs preserved\nPASS: mode167 startup preference migration; strict mode/face/key/source/marker and list guards; slot3 changed once; tail preserved",
+  "phoneVerified": false,
+  "obfuscated": true,
+  "signingPublicKeySha256": "93e0a6dea6fcf461c8fd3255198d7179b47cc64a9565a4a0235291fb2c2b318e",
+  "variant": "lite",
+  "features": {
+    "gallerySecondEnhancement": false,
+    "trialActivation": false
+  },
+  "modernApiCompileOnlySha256": "a515dd7a53cd7a47c05e101dff77d61acb3091a97b20a885b9ea3494412db985",
+  "legacyApi": 82,
+  "modernMinApi": 102,
+  "modernTargetApi": 102,
+  "frameworkRuntimeVerified": false
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS_EXPERIMENTAL_ZIP",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.391-build391-MultiDevice-Startup-Fix-Experimental-KernelSU.zip",
+  "sha256": "a037ae2ea7d8f74f1fc1d0ab5238e935df37e6fe85d42a199dd58b7696108033",
+  "bytes": 995567160,
+  "entries": 348,
+  "version": 391,
+  "moduleTree": "a8ed853195b04ec8ca8a2f5685b683baa69b9198608944600326a164f4fbb1d1",
+  "warnings": [
+    "391 M9 bokeh RAW attachments missing",
+    "Other three devices offline only",
+    "M10R derived from M9"
+  ],
+  "phoneVerifiedComplete": false
+}

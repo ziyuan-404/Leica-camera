@@ -1,0 +1,122 @@
+{
+  "passed": true,
+  "deviceTouched": false,
+  "packageBuilt": false,
+  "source": "work/perf274-20261022/package274-candidate/module/service.sh",
+  "sourceSha256": "8db5ee269441e2a654647aa89039661af196faff078b2a24e671041b0922b126",
+  "candidate": "work/ai-sdsr274-20261022/sr-service-candidate/service.sh",
+  "candidateSha256": "03fe0c9dac1d42bd05baccba054a868ef401ad71e1c961b8040a790da8dcb779",
+  "selectedProfile": "pandora-os4020",
+  "otherProfilesRetainGlobalP1JsonCopy": true,
+  "profileRouteSelfCheck": {
+    "myron-os4040": "global-P1-JSON-copy",
+    "pandora": "global-P1-JSON-copy",
+    "pandora-os4020": "stock-global-fallthrough",
+    "popsicle": "global-P1-JSON-copy",
+    "popsicle-os4020": "global-P1-JSON-copy",
+    "pudding": "global-P1-JSON-copy",
+    "pudding-os4020": "global-P1-JSON-copy",
+    "pudding-os4040": "global-P1-JSON-copy"
+  },
+  "privateJsonPath": "/data/vendor/lc/harbo.json",
+  "privateJsonSha256": "a2be1f124b95c3af028f353d53557c669b64123e26eee828ef8b73de4a44e85f",
+  "privateJsonChecks": [
+    "runtime state_check and runtime.sha256 remain",
+    "source SHA",
+    "temporary copy SHA",
+    "destination readback SHA",
+    "vendor_file SELinux label"
+  ],
+  "p1ModelsAndToneCopyUnchanged": true,
+  "profilePayloadArchivesChecked": [
+    {
+      "archive": "work/perf274-20261022/package274-candidate/module/payload.tar",
+      "memberCount": 174,
+      "harboSrConfigOverrides": [],
+      "configDeltaMembers": [
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_filter_param_m9_preview.bin",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/mialgo_monopan_cl.bin",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/styletrans_params.json",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/xiaomi/legendmonopansnapshot.json",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/xiaomi/legendsnapshot.json",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/xiaomi/legendpreview.json",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_sr_config.json",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/styletrans/styletrans_low.minn",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/styletrans/compressed/styletrans_low.minn",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/styletrans/compressed/styletrans_high.minn",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/styletrans/compressed/styletrans_colorfix.minn",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/styletrans/styletrans_high.minn",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/styletrans/styletrans_colorfix.minn",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_filter_param_m9_snapshot.bin",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_filter_param_m3.bin",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/human_segmentation_768/lm_human_segmentation_768_pipeline",
+        "data/vendor/camera/leica-moment-nezha28/config-delta/human_segmentation_768/lm_human_segmentation_768_model"
+      ]
+    },
+    {
+      "archive": "work/perf274-20261022/package274-candidate/module/profiles/myron-os4040/payload-extra.tar",
+      "memberCount": 36,
+      "harboSrConfigOverrides": [],
+      "configDeltaMembers": [
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_sr_config.json"
+      ]
+    },
+    {
+      "archive": "work/perf274-20261022/package274-candidate/module/profiles/pandora-os4020/payload-extra.tar",
+      "memberCount": 36,
+      "harboSrConfigOverrides": [],
+      "configDeltaMembers": [
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_sr_config.json"
+      ]
+    },
+    {
+      "archive": "work/perf274-20261022/package274-candidate/module/profiles/popsicle/payload-extra.tar",
+      "memberCount": 36,
+      "harboSrConfigOverrides": [],
+      "configDeltaMembers": [
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_sr_config.json"
+      ]
+    },
+    {
+      "archive": "work/perf274-20261022/package274-candidate/module/profiles/popsicle-os4020/payload-extra.tar",
+      "memberCount": 36,
+      "harboSrConfigOverrides": [],
+      "configDeltaMembers": [
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_sr_config.json"
+      ]
+    },
+    {
+      "archive": "work/perf274-20261022/package274-candidate/module/profiles/pudding/payload-extra.tar",
+      "memberCount": 40,
+      "harboSrConfigOverrides": [],
+      "configDeltaMembers": [
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_sr_config.json"
+      ]
+    },
+    {
+      "archive": "work/perf274-20261022/package274-candidate/module/profiles/pudding-os4020/payload-extra.tar",
+      "memberCount": 40,
+      "harboSrConfigOverrides": [],
+      "configDeltaMembers": [
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_sr_config.json"
+      ]
+    },
+    {
+      "archive": "work/perf274-20261022/package274-candidate/module/profiles/pudding-os4040/payload-extra.tar",
+      "memberCount": 40,
+      "harboSrConfigOverrides": [],
+      "configDeltaMembers": [
+        "data/vendor/camera/leica-moment-nezha28/config-delta/leica_sr_config.json"
+      ]
+    }
+  ],
+  "shellSyntax": "passed: sh -n",
+  "hostAssertions": [
+    "exact source SHA",
+    "unique copy and restart anchors",
+    "shell-tested profile guard across every profile directory",
+    "updated Harbo route comment",
+    "P1 model/tone line unchanged",
+    "no Harbo JSON override in module/profile payload TAR member paths"
+  ]
+}

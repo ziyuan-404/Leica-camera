@@ -1,0 +1,12 @@
+{
+  "time": "2026-10-23T00:17:44.301922",
+  "device": "16a133e",
+  "installedVersion": 274,
+  "newCandidatesInstalled": false,
+  "temporaryJsonRestored": true,
+  "result": {
+    "exit": 1,
+    "stdout": "Fri Oct 23 00:17:43 CST 2026\nready:28910:0.274\nEnforcing\n120000\n\n340431303eae10bbf392304254bd088ee6774dac402a168538e89f3df59947ac  /data/user/0/com.miui.gallery/shared_prefs/media_editor_capabilities.xml\n      showing=true\n      screenState=SCREEN_STATE_OFF\n      interactiveState=INTERACTIVE_STATE_SLEEP\n  mWakefulness=Dozing\nDisplay Power: com.android.server.power.PowerManagerService$3@7d8edd8\nmWakefulness=3\nmWakefulness=3\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,2480 @@
+{
+  "release": "Leica camera 0.309 full source snapshot",
+  "frozenAppSource": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309",
+  "frozenAppTreeSHA256": "0ef0be6bc6dcdb36aa59cd1ce445b52433b7e708ba7307d2d6d25087bb59af88",
+  "frozenModuleSource": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module",
+  "frozenModuleTreeSHA256": "459949ba8047dddf30c642cae4e4869370a6f8c234202dccc73268ae0731c1ff",
+  "profileNames": [
+    "myron-os4040",
+    "myron-os4050",
+    "pandora",
+    "pandora-os4020",
+    "pandora-os4050",
+    "popsicle",
+    "popsicle-os4020",
+    "popsicle-os4050",
+    "pudding",
+    "pudding-os4020",
+    "pudding-os4040",
+    "pudding-os4050"
+  ],
+  "files": [
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/CameraStartup.java",
+      "target": "app-src309/CameraStartup.java",
+      "category": "frozen-app-source",
+      "size": 6737,
+      "sha256": "63f3e495c5d36ee4d980f859d2f4c8e0dfb17f39781be0db188ca34487cdd8b3"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/EditorLeicaIdentity.java",
+      "target": "app-src309/EditorLeicaIdentity.java",
+      "category": "frozen-app-source",
+      "size": 1791,
+      "sha256": "a0314eb15eafa73246bec10bbe3f967efab328bba937d326218afcc7aa6609e6"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/EditorTaskHistory.java",
+      "target": "app-src309/EditorTaskHistory.java",
+      "category": "frozen-app-source",
+      "size": 11058,
+      "sha256": "137e104530fbf879e0649785dbe26e807097ab6d94940c9a683f8644569614b6"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/GalleryDiagnostics.java",
+      "target": "app-src309/GalleryDiagnostics.java",
+      "category": "frozen-app-source",
+      "size": 4545,
+      "sha256": "dbfeb78a3eea38b1af5015507ccdf0a7e546640e9a763782056c22c52fd9be60"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/GalleryMomentEntry.java",
+      "target": "app-src309/GalleryMomentEntry.java",
+      "category": "frozen-app-source",
+      "size": 5870,
+      "sha256": "2a20e326f93a071c937217ea103a1abfeea0c405aab17554a58d8b8ccb097516"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/LegacyEntry.java",
+      "target": "app-src309/LegacyEntry.java",
+      "category": "frozen-app-source",
+      "size": 1117,
+      "sha256": "df45dae84677dfbb8c74126ef1e248b326bbaa9efd13276691eb467e19dfe902"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/LeicaFlavor.java",
+      "target": "app-src309/LeicaFlavor.java",
+      "category": "frozen-app-source",
+      "size": 83148,
+      "sha256": "de8bc87712302c94432514b594288e271ca82ccacc7995739b7b88869ee5ee5e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/M9NeutralCorrection.java",
+      "target": "app-src309/M9NeutralCorrection.java",
+      "category": "frozen-app-source",
+      "size": 25188,
+      "sha256": "71c3e0468a93791c5f63d00479a849ecfdcdcfb7cd9115781411b7a5649b9689"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/M9NeutralPostprocess.java",
+      "target": "app-src309/M9NeutralPostprocess.java",
+      "category": "frozen-app-source",
+      "size": 9889,
+      "sha256": "2385caba3c66074450964010ee464fa410d1dc4a2eafd9c6c8cb6f6c4335355f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/ModernEntry.java",
+      "target": "app-src309/ModernEntry.java",
+      "category": "frozen-app-source",
+      "size": 1774,
+      "sha256": "ee40b2526eb9c5171fde0cb12cea3c40fd492788e9e9d0bf999be1e27f173e2f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/MomentActivation.java",
+      "target": "app-src309/MomentActivation.java",
+      "category": "frozen-app-source",
+      "size": 20639,
+      "sha256": "889c31d34013f61a898eaf43282461ae3e8b2d9f84e3478f9cdf18ff5d7841d6"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/MomentLicense.java",
+      "target": "app-src309/MomentLicense.java",
+      "category": "frozen-app-source",
+      "size": 3195,
+      "sha256": "8ff7ae8ccea653046147394cad7e70038811835f3262c60b0f182043cca2a717"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/MomentTrial.java",
+      "target": "app-src309/MomentTrial.java",
+      "category": "frozen-app-source",
+      "size": 3835,
+      "sha256": "0bab48278bccb4cec374a65b58762b1d2de3e9be540cdd49685b7f834176d3ef"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/NativeControls.java",
+      "target": "app-src309/NativeControls.java",
+      "category": "frozen-app-source",
+      "size": 2384,
+      "sha256": "389dd89fee852b6b87d0b17ef8e6c1b9763cd6f968ead999b9fbae545b4c4301"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/P.java",
+      "target": "app-src309/P.java",
+      "category": "frozen-app-source",
+      "size": 25040,
+      "sha256": "aa74521b76100595a141ccf965be2fb1f7162e57c0ccfbedb218a3ef94bbbaa1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/PortraitCompatibility.java",
+      "target": "app-src309/PortraitCompatibility.java",
+      "category": "frozen-app-source",
+      "size": 6533,
+      "sha256": "c58c7c68bec30a653693fed5440b6f9087fc0a818f5e45e7e4685e748241b860"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/RearDevice.java",
+      "target": "app-src309/RearDevice.java",
+      "category": "frozen-app-source",
+      "size": 1120,
+      "sha256": "0753b90fc33f3dfbb17cb4e88579d4f82b78e4f2689baeb2ceddf6ba7960314a"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/RearMenu.java",
+      "target": "app-src309/RearMenu.java",
+      "category": "frozen-app-source",
+      "size": 15272,
+      "sha256": "ca2caeba5c4c8c6af3cadc9e4e480123fae1a668d1283d2d4a36b56e7163066f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/branding/generate.swift",
+      "target": "app-src309/branding/generate.swift",
+      "category": "frozen-app-source",
+      "size": 4327,
+      "sha256": "3d5fb98a53aadc21c81f049d743fcb5bac15ba947116b18e6d4e7ec65ccdc185"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/branding/leica-camera-icon.png",
+      "target": "app-src309/branding/leica-camera-icon.png",
+      "category": "frozen-app-source",
+      "size": 24849,
+      "sha256": "c0d3b32a732706a5e4d591a3e164be6da87afa70ef2bd8736741d9d076386bc7"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/branding/leica-camera-icon.svg",
+      "target": "app-src309/branding/leica-camera-icon.svg",
+      "category": "frozen-app-source",
+      "size": 4633,
+      "sha256": "2c730bda2b297746d119b83d92f2f5ac4c4c102f4ab767c7b6726da30fdb96da"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/branding/res/drawable/leica_legacy.xml",
+      "target": "app-src309/branding/res/drawable/leica_legacy.xml",
+      "category": "frozen-app-source",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/branding/res/drawable/leica_mark.xml",
+      "target": "app-src309/branding/res/drawable/leica_mark.xml",
+      "category": "frozen-app-source",
+      "size": 4693,
+      "sha256": "72c2d1e735ea01e516ae49becd9f2fc0325057bb912fd31883bc74523f77e853"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/branding/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "target": "app-src309/branding/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "category": "frozen-app-source",
+      "size": 246,
+      "sha256": "ed36ed0483295fedbda348ceb88e5fa35a35445a92860781386f85ad291e47d2"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/branding/res/mipmap-anydpi/ic_launcher.xml",
+      "target": "app-src309/branding/res/mipmap-anydpi/ic_launcher.xml",
+      "category": "frozen-app-source",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/branding/res/values/branding.xml",
+      "target": "app-src309/branding/res/values/branding.xml",
+      "category": "frozen-app-source",
+      "size": 63,
+      "sha256": "f0e2523017e0be9447412c5f83a13f1a27188a9ee003af599b69f1fd6cd8354f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/compat/Bridge.java",
+      "target": "app-src309/compat/Bridge.java",
+      "category": "frozen-app-source",
+      "size": 3030,
+      "sha256": "ab68606e4f6097527ddb97a44f4c48272f69c83c2ae56d1c31de606378d47863"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/compat/HookBackend.java",
+      "target": "app-src309/compat/HookBackend.java",
+      "category": "frozen-app-source",
+      "size": 393,
+      "sha256": "1895f10a9c57dc29a7899728480c2bc0eaec46fe321e10138e36901088fa31e0"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/compat/IXposedHookLoadPackage.java",
+      "target": "app-src309/compat/IXposedHookLoadPackage.java",
+      "category": "frozen-app-source",
+      "size": 234,
+      "sha256": "1b9034b45352a726be65a29b94e5e80ce522e2fffafa8bac4368a38b6159fa84"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/compat/LegacyBackend.java",
+      "target": "app-src309/compat/LegacyBackend.java",
+      "category": "frozen-app-source",
+      "size": 4381,
+      "sha256": "a58168f6f66cc87f4691ab0b368b99e4117ed74307dab156d689c39edf33d4ab"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/compat/ModernBackend.java",
+      "target": "app-src309/compat/ModernBackend.java",
+      "category": "frozen-app-source",
+      "size": 6839,
+      "sha256": "fc56a45d50b3ade4aa1dc6d3d2768c18e94c5e5e2cba8e2f832ff89815576711"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/compat/XC_MethodHook.java",
+      "target": "app-src309/compat/XC_MethodHook.java",
+      "category": "frozen-app-source",
+      "size": 4040,
+      "sha256": "67799f3212ba82ae57c9d8ed5e7217a5c3f185cb6ec7678af64f6fe3aa00c361"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/compat/XC_MethodReplacement.java",
+      "target": "app-src309/compat/XC_MethodReplacement.java",
+      "category": "frozen-app-source",
+      "size": 756,
+      "sha256": "c8799542d809f6f5e62296f09de4bfb87dcbdcf7edff4467f3c22f80e7000964"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/compat/XposedBridge.java",
+      "target": "app-src309/compat/XposedBridge.java",
+      "category": "frozen-app-source",
+      "size": 2862,
+      "sha256": "b268af171f8a12969a62520f73f67d5bd3536129de83295f5ee0a7ff7ca35408"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/compat/XposedHelpers.java",
+      "target": "app-src309/compat/XposedHelpers.java",
+      "category": "frozen-app-source",
+      "size": 26578,
+      "sha256": "72b7a134df032caf24d02b8a0a0fb301fafd58da08212fe5903dd120f05c7553"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/compat/callbacks/XC_LoadPackage.java",
+      "target": "app-src309/compat/callbacks/XC_LoadPackage.java",
+      "category": "frozen-app-source",
+      "size": 503,
+      "sha256": "73d7202da7c909f16c958522ad96834596e13350010eca1fdda5828321b35b84"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/app-src309/local_only_variant.py",
+      "target": "app-src309/local_only_variant.py",
+      "category": "frozen-app-source",
+      "size": 6392,
+      "sha256": "7e08b02b0e86328a1853a564a03e6c87ec7958ee177a53c9c82bc8ea8886050b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/sh/.leica-signing/public.der",
+      "target": "build-recipes/sh/.leica-signing/public.der",
+      "category": "public-verification-key",
+      "size": 91,
+      "sha256": "93e0a6dea6fcf461c8fd3255198d7179b47cc64a9565a4a0235291fb2c2b318e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/sh/generate_activation_key.sh",
+      "target": "build-recipes/sh/generate_activation_key.sh",
+      "category": "signing-source",
+      "size": 1328,
+      "sha256": "b0ff59b79175b184e4dab7317e8e8db135320938181e5d96e19ab33c5e2f387f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/finalize_candidate_package.py",
+      "target": "build-recipes/work/ai-sdsr274-20261022/finalize_candidate_package.py",
+      "category": "inherited-303-source",
+      "size": 26640,
+      "sha256": "db9f929b5b15b90a112afd839a7b08f44946f285d1cf209b4e6a38f1f4ec2024"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/build_302.py",
+      "target": "build-recipes/work/callerfix302-20261025/build_302.py",
+      "category": "inherited-303-source",
+      "size": 12584,
+      "sha256": "5c0981608fe8e0ba93a3f1efc33c5905279146cba9fc81a322a2dae319792dae"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/host_dispatch_302.c",
+      "target": "build-recipes/work/callerfix302-20261025/host_dispatch_302.c",
+      "category": "inherited-303-source",
+      "size": 1728,
+      "sha256": "0247687a7f0a27da8c02e346d35deb8d094f8d18e659418c452bbd35e98ee28e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/overlay/profiles/popsicle-os4050/scripts/native.js",
+      "target": "build-recipes/work/callerfix302-20261025/overlay/profiles/popsicle-os4050/scripts/native.js",
+      "category": "inherited-303-source",
+      "size": 274903,
+      "sha256": "aef23a0adfad45a822328b83d222010d4d2adbd7b8951bfec0c412ccf939a672"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/overlay/profiles/pudding-os4050/scripts/native.js",
+      "target": "build-recipes/work/callerfix302-20261025/overlay/profiles/pudding-os4050/scripts/native.js",
+      "category": "inherited-303-source",
+      "size": 275348,
+      "sha256": "67120a352f877d8316f4e1c57ea1defab635747c2b37aad2ee25a88705d88d56"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/package_302.py",
+      "target": "build-recipes/work/callerfix302-20261025/package_302.py",
+      "category": "inherited-303-source",
+      "size": 8738,
+      "sha256": "5f2778e5c7d7be8793699a077700c7483d5aaeb3c12ba4385f5cb38690d310c9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/prepare_overlays302.py",
+      "target": "build-recipes/work/callerfix302-20261025/prepare_overlays302.py",
+      "category": "inherited-303-source",
+      "size": 11572,
+      "sha256": "c00b9dacaa0fb0573b05a9b74a0a9754af2eed9f62ecb57a9442c5e3a8523eb4"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/run_host_dispatch_302.py",
+      "target": "build-recipes/work/callerfix302-20261025/run_host_dispatch_302.py",
+      "category": "inherited-303-source",
+      "size": 2708,
+      "sha256": "1eef6f96ff4c7fd7aedddcaa6df39c3a2e9d6a69173ceca8de897b93911d0931"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/color304-20261025/assemble304.py",
+      "target": "build-recipes/work/color304-20261025/assemble304.py",
+      "category": "304-build-chain",
+      "size": 36641,
+      "sha256": "afb0a01f9942e1ea94c8eb5b3092c5af0a15f17dfa5ba444a88c41863b5366c2"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/color304-20261025/assemble304b.py",
+      "target": "build-recipes/work/color304-20261025/assemble304b.py",
+      "category": "304-build-chain",
+      "size": 31843,
+      "sha256": "14c0ec4beef3b40a9e5a56e013dd46406fa4fbe463acf4f39bc5e18ee74d15ac"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/color304-20261025/assemble304c.py",
+      "target": "build-recipes/work/color304-20261025/assemble304c.py",
+      "category": "304-build-chain",
+      "size": 30397,
+      "sha256": "236065fb9ad46eca463620b9f07a42b77ac8aa62db5b866be1fd6eeb1c40cea2"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/color304-20261025/assemble304d.py",
+      "target": "build-recipes/work/color304-20261025/assemble304d.py",
+      "category": "304-build-chain",
+      "size": 38135,
+      "sha256": "4831f71edc44684eb5d8d75b2ddb1bdb49ad0c01c383d6ef3e740948b30a8aae"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/color304-20261025/build_304.py",
+      "target": "build-recipes/work/color304-20261025/build_304.py",
+      "category": "304-build-chain",
+      "size": 15342,
+      "sha256": "3716c04f6fb28f1e5f3892020d52ab1a7b5ce590dc7a319d8bf92696c2651046"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/color304-20261025/package304.py",
+      "target": "build-recipes/work/color304-20261025/package304.py",
+      "category": "304-build-chain",
+      "size": 2730,
+      "sha256": "9d809aa38572c71561bbe00156e52cc72a03604dbdeefbff93e937849e7c7715"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/color304-20261025/prepare_color304.py",
+      "target": "build-recipes/work/color304-20261025/prepare_color304.py",
+      "category": "304-build-chain",
+      "size": 21649,
+      "sha256": "734df0845d09727a502450a8a5d29e33f9939111b7c6ff63233fc8188b012d4c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/color304-20261025/prepare_color304b.py",
+      "target": "build-recipes/work/color304-20261025/prepare_color304b.py",
+      "category": "304-build-chain",
+      "size": 30089,
+      "sha256": "359e570894f92ac130c63ee02af60b69a9f5df29dee26f22035c74959c6e1967"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/color304-20261025/prepare_color_all304.py",
+      "target": "build-recipes/work/color304-20261025/prepare_color_all304.py",
+      "category": "304-build-chain",
+      "size": 39421,
+      "sha256": "2002348e52c364236d000c3b55247802fb754d7ad7ceeff92aa65bd4956a85aa"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/color304-20261025/prepare_pm304.py",
+      "target": "build-recipes/work/color304-20261025/prepare_pm304.py",
+      "category": "304-build-chain",
+      "size": 9472,
+      "sha256": "4ddde06318845b369a27cb7e5b24308df854ec99a2ddb93fb0276c83a81875d2"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/compat234-20261019/build237.py",
+      "target": "build-recipes/work/compat234-20261019/build237.py",
+      "category": "inherited-303-source",
+      "size": 13306,
+      "sha256": "23053145fd3dd64331399b1024d8b069ce72165c04662a1eca44ebbc4338bb16"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/compat234-20261019/local_only_variant.py",
+      "target": "build-recipes/work/compat234-20261019/local_only_variant.py",
+      "category": "inherited-303-source",
+      "size": 6392,
+      "sha256": "7e08b02b0e86328a1853a564a03e6c87ec7958ee177a53c9c82bc8ea8886050b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/diagnostics301-20261025/build_301.py",
+      "target": "build-recipes/work/diagnostics301-20261025/build_301.py",
+      "category": "inherited-303-source",
+      "size": 15879,
+      "sha256": "78dd18eb7a5ce77cd0e4a560f934b9d19332a7c1cc0852e335c2f940f966fdcd"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/diagnostics301-20261025/package_301.py",
+      "target": "build-recipes/work/diagnostics301-20261025/package_301.py",
+      "category": "inherited-303-source",
+      "size": 9065,
+      "sha256": "645b14b69f689aca6b0828d10f1cecaf1add624160a7c604f2dfd22f62a50c3d"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/diagnostics301-20261025/test_process_log_state.py",
+      "target": "build-recipes/work/diagnostics301-20261025/test_process_log_state.py",
+      "category": "inherited-303-source",
+      "size": 2454,
+      "sha256": "b965d0e7391cdcf1b68136207033edc9b546b23a25f0734be7e6e237b01aa86a"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/diagnostics308-20261026/prepare_raw_guard_fix.py",
+      "target": "build-recipes/work/diagnostics308-20261026/prepare_raw_guard_fix.py",
+      "category": "309-build-chain",
+      "size": 5813,
+      "sha256": "feafb067f0c802672f7ac323b601002e3b5a100e6013bb357e3ef78dc921113f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/diagnostics308-20261026/test_raw_core_guard.js",
+      "target": "build-recipes/work/diagnostics308-20261026/test_raw_core_guard.js",
+      "category": "309-build-chain",
+      "size": 4166,
+      "sha256": "92330c6a57c77148add3a009c5ee8d000a42d6a2be90a2188e2b9d8c55c3d988"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/assemble_306.py",
+      "target": "build-recipes/work/history306-20261025/assemble_306.py",
+      "category": "307-build-chain",
+      "size": 19831,
+      "sha256": "3146999c2a60615d5e2166fc76e03344d040cbb20bffd809e1d7251b5e801039"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/assemble_307.py",
+      "target": "build-recipes/work/history306-20261025/assemble_307.py",
+      "category": "307-build-chain",
+      "size": 20222,
+      "sha256": "11f61b8b49b5b8d8c952491c3ff182bb4e99ca9762fa2d13928b124dece50553"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/build_306.py",
+      "target": "build-recipes/work/history306-20261025/build_306.py",
+      "category": "307-build-chain",
+      "size": 22019,
+      "sha256": "e886ef2c17301bece09dd75818a159efcf071d2c97bec7e83f4f10fd963ce5c4"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/build_306b.py",
+      "target": "build-recipes/work/history306-20261025/build_306b.py",
+      "category": "307-build-chain",
+      "size": 25713,
+      "sha256": "5625222c3bf100e8af08d84d482fea85a89392f1a6e3b86a90200c0bf4fd8a50"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/build_307.py",
+      "target": "build-recipes/work/history306-20261025/build_307.py",
+      "category": "307-build-chain",
+      "size": 27082,
+      "sha256": "1bb9dcebb06cce1308d232197e102369547f302318db9267471f5097d5d18b6b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/package_306.py",
+      "target": "build-recipes/work/history306-20261025/package_306.py",
+      "category": "307-build-chain",
+      "size": 11865,
+      "sha256": "d8cd2e006f14a25b82b607b71a66ff27b4fccbffc4f60f31b576e8f79f2acbc2"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/package_307.py",
+      "target": "build-recipes/work/history306-20261025/package_307.py",
+      "category": "307-build-chain",
+      "size": 11904,
+      "sha256": "a76d7bbc3c707370db4a714c0b89a41da7346d5b4a107f4457b4b6830430c5be"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/legacy300-20261024/assemble_module300.py",
+      "target": "build-recipes/work/legacy300-20261024/assemble_module300.py",
+      "category": "inherited-303-source",
+      "size": 38710,
+      "sha256": "942d46c904246c1914f1a2682327b18bea6aa0facd444a998aa153f21a3bcb57"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/legacy300-20261024/build_300.py",
+      "target": "build-recipes/work/legacy300-20261024/build_300.py",
+      "category": "inherited-303-source",
+      "size": 28113,
+      "sha256": "ad8ddb0cb55cdb0e7ef3f89bd82de1b2499059797f054b769560f09713cd5f9b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/legacy301-debug-20261024/diagnostics301-candidate.sh",
+      "target": "build-recipes/work/legacy301-debug-20261024/diagnostics301-candidate.sh",
+      "category": "inherited-303-source",
+      "size": 13492,
+      "sha256": "24b6c3242b5762bbfff07c450f0a8df26a0bd4ae58a5733aa4e50a6b481b8562"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/migrate303-20261025/migrate_full303.py",
+      "target": "build-recipes/work/migrate303-20261025/migrate_full303.py",
+      "category": "inherited-303-source",
+      "size": 26629,
+      "sha256": "bee9229abff6e4cfb11c29129a716fe882a4a3d9a6dace837c4276c66576eded"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/migrate309-20261028/migrate_full309.py",
+      "target": "build-recipes/work/migrate309-20261028/migrate_full309.py",
+      "category": "migration-recipe",
+      "size": 6388,
+      "sha256": "6c13cec6f29679eb12fbc63f356f232d7c2fafdcb9bd09dbfcb07903a51299ab"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/assemble_package_308.py",
+      "target": "build-recipes/work/myron4050-20261026/assemble_package_308.py",
+      "category": "309-build-chain",
+      "size": 12901,
+      "sha256": "57b820c128fdf6040cb4ede881d0807c03fb7627bb3c23d82ff3fc77058cc6ca"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/audit_core.py",
+      "target": "build-recipes/work/myron4050-20261026/audit_core.py",
+      "category": "309-build-chain",
+      "size": 49783,
+      "sha256": "6b747b58568837f28ed729a1d7451719ff534f9edf3f9906653497dba643e80d"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/audit_engine.py",
+      "target": "build-recipes/work/myron4050-20261026/audit_engine.py",
+      "category": "309-build-chain",
+      "size": 1423,
+      "sha256": "cbd678c5f1f797e9ed6302238a14cb7666bb2aa300fa3a10eb6e7f77acd16c3c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/audit_engine_bodies.py",
+      "target": "build-recipes/work/myron4050-20261026/audit_engine_bodies.py",
+      "category": "309-build-chain",
+      "size": 59475,
+      "sha256": "f113470951b4df0068e4e9286c5fcbb844c6d6238495279e78928181d7088dbb"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/audit_libraries.py",
+      "target": "build-recipes/work/myron4050-20261026/audit_libraries.py",
+      "category": "309-build-chain",
+      "size": 20248,
+      "sha256": "9272ff9feb724db6558a7457d822e504627c480991f2b713dc480c2351bf6154"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/build_308.py",
+      "target": "build-recipes/work/myron4050-20261026/build_308.py",
+      "category": "309-build-chain",
+      "size": 12860,
+      "sha256": "1127b7a61a2afc0f051374ff6abe1384a0f91b86017c55b0d8f2f9061c64af26"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/compare_stock.py",
+      "target": "build-recipes/work/myron4050-20261026/compare_stock.py",
+      "category": "309-build-chain",
+      "size": 13854,
+      "sha256": "0831080caa1c81c0f28adf9c02313a4841583f217d248e8fe3250241317f4073"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/integrate_profile.py",
+      "target": "build-recipes/work/myron4050-20261026/integrate_profile.py",
+      "category": "309-build-chain",
+      "size": 4484,
+      "sha256": "4d006899a99bd211b74046db1a90e382fe5c29bd3ab79f1f5781054f47dd123b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/prepare_payload.py",
+      "target": "build-recipes/work/myron4050-20261026/prepare_payload.py",
+      "category": "309-build-chain",
+      "size": 12709,
+      "sha256": "ac9d4e6cd89eff59c9b3c41c01d86ce6173f201c1adaa2035a56f64685a30e62"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/prepare_profile.py",
+      "target": "build-recipes/work/myron4050-20261026/prepare_profile.py",
+      "category": "309-build-chain",
+      "size": 5335,
+      "sha256": "75a4ad6868fb958aef1723c787263ffd147dcb9fd17ea4c7624e499a7781118f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/test_prepare_payload.py",
+      "target": "build-recipes/work/myron4050-20261026/test_prepare_payload.py",
+      "category": "309-build-chain",
+      "size": 626,
+      "sha256": "3fa37e5370530c2bb9d6b648819d9128f5a00934f8142a86b96199cc76385387"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/test_profile_selection.py",
+      "target": "build-recipes/work/myron4050-20261026/test_profile_selection.py",
+      "category": "309-build-chain",
+      "size": 10019,
+      "sha256": "1186467b224e526e1b973883d4f43ba1b9642fdf8caacd91a31b6fde0be4159c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/build_303.py",
+      "target": "build-recipes/work/pmfix303-20261025/build_303.py",
+      "category": "inherited-303-source",
+      "size": 12903,
+      "sha256": "09a659757707a64bc12d2470ef00746fe5478671b707a33eb71e0459c353d3fb"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/diagnostics303.sh",
+      "target": "build-recipes/work/pmfix303-20261025/diagnostics303.sh",
+      "category": "inherited-303-source",
+      "size": 14546,
+      "sha256": "22344468657c97763072114675eb57609d726731539036b2e028c369a446f3e2"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/package_303.py",
+      "target": "build-recipes/work/pmfix303-20261025/package_303.py",
+      "category": "inherited-303-source",
+      "size": 7427,
+      "sha256": "59912133a367f7a38eaf0149a91620db65272ebcddd97e5f3b4440fc6924c10c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/prepare_diagnostics303.py",
+      "target": "build-recipes/work/pmfix303-20261025/prepare_diagnostics303.py",
+      "category": "inherited-303-source",
+      "size": 3399,
+      "sha256": "4d04ceb0855c3c9dd04f366f76aee0d742d1e551e0088404924c0f5aada25c80"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/test_diagnostics303.py",
+      "target": "build-recipes/work/pmfix303-20261025/test_diagnostics303.py",
+      "category": "inherited-303-source",
+      "size": 4285,
+      "sha256": "b9c882c37e9a050e02c317e5074ddb259fde6ff5255c960e979d59d6b215413c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/build_309.py",
+      "target": "build-recipes/work/rawguard309-20261026/build_309.py",
+      "category": "309-build-chain",
+      "size": 5104,
+      "sha256": "28029a57159f420b4abc375a864e22d20da8b04320225a68deaa71a6f32921f8"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/package_309.py",
+      "target": "build-recipes/work/rawguard309-20261026/package_309.py",
+      "category": "309-build-chain",
+      "size": 11358,
+      "sha256": "221bc2b81fc9de9d34d562847bc667dfa64c4179859f35b28ab1b09f3aa565f2"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/startup279-20261023/build_release_279.py",
+      "target": "build-recipes/work/startup279-20261023/build_release_279.py",
+      "category": "inherited-303-source",
+      "size": 27504,
+      "sha256": "9b181ca6c3f7904de2b31878484745d3f7e59f67aad830df256f29133bb7d3fb"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/ADAPT_MYRON_OS4050_20261026.md",
+      "target": "docs/ADAPT_MYRON_OS4050_20261026.md",
+      "category": "release-notes",
+      "size": 8330,
+      "sha256": "e360ab413372ac982c8444f51e32c45523ac586aa663bb22ae9c687c0e7144b0"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/DIAGNOSIS_0308_MYRON_RAW_GUARD_20261026.md",
+      "target": "docs/DIAGNOSIS_0308_MYRON_RAW_GUARD_20261026.md",
+      "category": "release-notes",
+      "size": 6530,
+      "sha256": "3fcdf0e071d6feed40e626306cabd401604e9b0c869c02708c1d96636a02a33b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/RELEASE_0304_COLOR_PM_CFA_20261025.md",
+      "target": "docs/RELEASE_0304_COLOR_PM_CFA_20261025.md",
+      "category": "release-notes",
+      "size": 10320,
+      "sha256": "215fec95a4b0b7264ff45d013ef33007b80a9570a61a9d46d289fe55bb1743cc"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/RELEASE_0307_TASK_HISTORY_20261025.md",
+      "target": "docs/RELEASE_0307_TASK_HISTORY_20261025.md",
+      "category": "release-notes",
+      "size": 5590,
+      "sha256": "b9db0192b80e5480723f05e0da0267576a62802404db0829a99e6cbc30aec196"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/RELEASE_0308_K90PM_OS4050_TEST_20261026.md",
+      "target": "docs/RELEASE_0308_K90PM_OS4050_TEST_20261026.md",
+      "category": "release-notes",
+      "size": 4562,
+      "sha256": "d32438c3f1f5d68dc6f721b85b1382a2604fc2291d1d07341f42ee07ceaa456f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/RELEASE_0309_RAW_CORE_GUARD_TEST_20261026.md",
+      "target": "docs/RELEASE_0309_RAW_CORE_GUARD_TEST_20261026.md",
+      "category": "release-notes",
+      "size": 4153,
+      "sha256": "1b7c48ee86ae50f74a7cecb64f75c974c00effa821f1f0775d1f4a27ad33c813"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/README.md",
+      "target": "module-source/full309/README.md",
+      "category": "frozen-module-source",
+      "size": 1680,
+      "sha256": "54f318ccb1713d8b2e9abab5f2450c13da31386a94a4bf5be4d4f44a4b4d84af"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/action.sh",
+      "target": "module-source/full309/action.sh",
+      "category": "frozen-module-source",
+      "size": 1140,
+      "sha256": "d75a25683243cfa3a24687819745e18544cc9256aaf5140209795bf0f79305d8"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/camera-install.sh",
+      "target": "module-source/full309/camera-install.sh",
+      "category": "frozen-module-source",
+      "size": 5391,
+      "sha256": "4f3c55a05705c666b1ba95609f83e7d1cb2035c3e2f902b76e0a9e6708dda2d1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/customize.sh",
+      "target": "module-source/full309/customize.sh",
+      "category": "frozen-module-source",
+      "size": 5501,
+      "sha256": "146632d0ef5e93358e582a033396184c9e14ce72a70d6c3e01ddcadd6411cb61"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/diagnostics.sh",
+      "target": "module-source/full309/diagnostics.sh",
+      "category": "frozen-module-source",
+      "size": 14546,
+      "sha256": "22344468657c97763072114675eb57609d726731539036b2e028c369a446f3e2"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/editor-install.sh",
+      "target": "module-source/full309/editor-install.sh",
+      "category": "frozen-module-source",
+      "size": 7360,
+      "sha256": "31e2ec1798495657b3f54885907a3be0b21d94268af6760370c6ad31e7b7153c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/harbo/harbo_sr_config.json",
+      "target": "module-source/full309/harbo/harbo_sr_config.json",
+      "category": "frozen-module-source",
+      "size": 72325,
+      "sha256": "a2be1f124b95c3af028f353d53557c669b64123e26eee828ef8b73de4a44e85f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/install.sha256",
+      "target": "module-source/full309/install.sha256",
+      "category": "frozen-module-source",
+      "size": 155,
+      "sha256": "fc9241b9dc5f0a1307733fd92da063273bf3d58f2b245b42d027df2097425ccb"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/module.prop",
+      "target": "module-source/full309/module.prop",
+      "category": "frozen-module-source",
+      "size": 253,
+      "sha256": "052fd92beca3515154cc4df41b664772eb6fac9f964701366cf870a098eb2f0a"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/payload.sha256",
+      "target": "module-source/full309/payload.sha256",
+      "category": "frozen-module-source",
+      "size": 78,
+      "sha256": "4778833a611dd2fde9537ff4ffab2ec9232f06e3e7e5bad371711c543ae1e2dc"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/platform.sh",
+      "target": "module-source/full309/platform.sh",
+      "category": "frozen-module-source",
+      "size": 3057,
+      "sha256": "933581e83d98fae2ff836ae42b67a15af6670e7b51309e25a65051d9c85b22a8"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/post-fs-data.sh",
+      "target": "module-source/full309/post-fs-data.sh",
+      "category": "frozen-module-source",
+      "size": 1165,
+      "sha256": "2f7b77217a4ae51eaecdec4c2b4098dc7ec0ab80f0664b065f055b1b95e98e92"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/cfa-coverage.json",
+      "target": "module-source/full309/profiles/myron-os4040/cfa-coverage.json",
+      "category": "frozen-module-source",
+      "size": 12460,
+      "sha256": "aa0a506e866a11f3538299fd7e80a9048f7f6804418359d109ea088a49a69c30"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/core.sha256",
+      "target": "module-source/full309/profiles/myron-os4040/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "dfc7fb4dd0070ac2c8e70d414299468cccb2331bcce5c8343e24405b0ad7ee12"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/profile.json",
+      "target": "module-source/full309/profiles/myron-os4040/profile.json",
+      "category": "frozen-module-source",
+      "size": 1046,
+      "sha256": "5534881c025e5e3202d83f933baa668e2532953b8af70a0df5236e898f39b755"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "a59e0b5c31212d6959e2aa8a6ec39f2fffe1c2bc7db545ddea323fa64e041c81"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45369,
+      "sha256": "9111d7d1054eca36b4815b36c97dcdab93aebdd07054929dc19cc9eab15c6a4f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/awb-ready.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/color-diagnostics.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/field.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53832,
+      "sha256": "f00b064e84abcffca38ffc656a6f80a1b8197afc9568b3e13155c44921a1c825"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/native.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 273373,
+      "sha256": "99f3b96ef51ecb3a3774bfe84deb18017cc610dab191c137459f9b4549468a0c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/prime.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 27629,
+      "sha256": "8db155e2150a5c6d5990f7d81dd98281cb68e29fc45b51782950288a1effcd70"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/readonly.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/myron-os4040/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/stock-config.sha256",
+      "target": "module-source/full309/profiles/myron-os4040/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 53786,
+      "sha256": "2a29bdf96ebd41d47f926678013ac7d4d347765d1bf65664c0af31548733893c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4040/stock-native.sha256",
+      "target": "module-source/full309/profiles/myron-os4040/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 87999,
+      "sha256": "ca7d6c27f3f6c13e85d357c478fd1a34904714a73f9303fd714cd2e6192e2bd7"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/cfa-coverage.json",
+      "target": "module-source/full309/profiles/myron-os4050/cfa-coverage.json",
+      "category": "frozen-module-source",
+      "size": 12460,
+      "sha256": "0adcfcf5e7f4368f65c6dcc8fe5e79f3fbf44f64d328f3e333504f773e866063"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/core.sha256",
+      "target": "module-source/full309/profiles/myron-os4050/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "7401e10e2128b51de196809e2b6e8fa404d5dc396e9409baefc952cfb800e51d"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/profile.json",
+      "target": "module-source/full309/profiles/myron-os4050/profile.json",
+      "category": "frozen-module-source",
+      "size": 1281,
+      "sha256": "165b075a116d8c157382e695702881b603b5b8b90640f69e840664b593128b51"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "a59e0b5c31212d6959e2aa8a6ec39f2fffe1c2bc7db545ddea323fa64e041c81"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45369,
+      "sha256": "525e5917d02036635d32ea5c4a77ff0ca2804d5e75c4ffe5b439bf56cada1ae9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/awb-ready.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/color-diagnostics.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/field.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53832,
+      "sha256": "130acb8bab7c5782b5ad33dfbd68dad1c697617b91242738d5cbf9c4224357b0"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/native.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 273383,
+      "sha256": "20f1b86ce43f7a124be5f63c9641597a71a070df7648761723aef3e69d3a4fb4"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/prime.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 27629,
+      "sha256": "33ff4f5ff3af1ce05101195df64d85535b83168ca5ae1d80d21572f4e03dd33d"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/readonly.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/myron-os4050/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/stock-config.sha256",
+      "target": "module-source/full309/profiles/myron-os4050/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 53786,
+      "sha256": "20e8d7173e53d0fa6ca3e966faee275bda6f5febccd43d06607c26cb29f962a2"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/myron-os4050/stock-native.sha256",
+      "target": "module-source/full309/profiles/myron-os4050/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 87999,
+      "sha256": "bbb2761706f9995db57a8888352fdad84b1c934122ee592c6ab5fc2063457d24"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/core.sha256",
+      "target": "module-source/full309/profiles/pandora-os4020/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "5bd379f212b28a7fc2b87e28b7887a159565be68ee5f5079cb008af99924df6c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/profile.json",
+      "target": "module-source/full309/profiles/pandora-os4020/profile.json",
+      "category": "frozen-module-source",
+      "size": 214,
+      "sha256": "521838e39fd5249487e4ec677e5fc2732e63b934c021074d25f5d7793a6920b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45405,
+      "sha256": "e89535b584916e9385f9be0dc54b201cbda4c1e1f0dc049f247acc7708fb76d6"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/awb-ready.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/color-diagnostics.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/field.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53850,
+      "sha256": "2288b235a292b6b770f4004b25ed0790cee577916d341e2422aa550377887d64"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/native.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 257972,
+      "sha256": "39154c373ad6d1b6f495d096a1b832f996aa12f0ed6f4aeac5e9b8b6d8c7c13f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/prime.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 17432,
+      "sha256": "ad18552c8c9ce3e816895fecf06865b9d53ea2998c6dd12823f9728a1a32c9fa"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/readonly.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/pandora-os4020/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/stock-config.sha256",
+      "target": "module-source/full309/profiles/pandora-os4020/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 55611,
+      "sha256": "cbd4777e10c83f4ec58f05af0f5a629ebc5dfd8052e9c30cf22754941390a655"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4020/stock-native.sha256",
+      "target": "module-source/full309/profiles/pandora-os4020/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 34206,
+      "sha256": "7a1ccfa1b93578b4cc033a9cbd606393b25480e879cb53b448c8822b43f237e4"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/core.sha256",
+      "target": "module-source/full309/profiles/pandora-os4050/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "25a9c0a05afa48b74ff00f013944b15a063eb8e0d01e4358f45996f2e6458ff0"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/profile.json",
+      "target": "module-source/full309/profiles/pandora-os4050/profile.json",
+      "category": "frozen-module-source",
+      "size": 931,
+      "sha256": "e2e201433c76e9fc319d96a5a5e7f9201092294c0f5c75a54c5f13f32120c5c2"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45405,
+      "sha256": "d73d5568d729ffd262055f14374ad8eb296706613951ebbccf28216d7db71eaf"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/awb-ready.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/color-diagnostics.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/field.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53850,
+      "sha256": "19985e201c296e5f470b1008a6fe05bfad49fb985af2aec077d3b84efc060424"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/native.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 257950,
+      "sha256": "7fdbbceb77847d105df3e7a08a1ce56376be7150b8354f9e08542a5ee15f6c83"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/prime.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 17455,
+      "sha256": "0295ff6309e09ef2226f454df3cdd7825128e047ba25f9b85a79500d0188bf13"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/readonly.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/pandora-os4050/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/stock-config.sha256",
+      "target": "module-source/full309/profiles/pandora-os4050/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 55611,
+      "sha256": "bc6fb0c3abfc3d34627ef49f3aa9ed3158fcfd17997884685f35b8aecbedd1b5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora-os4050/stock-native.sha256",
+      "target": "module-source/full309/profiles/pandora-os4050/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 34206,
+      "sha256": "63632be0f198e541096b69309e1086c885d511a6cd9ff47d2615a13424afae4d"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/core.sha256",
+      "target": "module-source/full309/profiles/pandora/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "484e6660ea1713b6c3887a2c63669984587ffc9791ad2392e32e13353f28a6b7"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/pandora/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/pandora/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 44825,
+      "sha256": "6cae3c4184113e06691121a32bb5aef19277a20920ec6da43324235963649a31"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/pandora/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/awb-ready.js",
+      "target": "module-source/full309/profiles/pandora/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/color-diagnostics.js",
+      "target": "module-source/full309/profiles/pandora/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/field.js",
+      "target": "module-source/full309/profiles/pandora/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53356,
+      "sha256": "a2b79f371267ed020b3aa422bd9879e2600719622a20697362d6f95568b335ce"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/native.js",
+      "target": "module-source/full309/profiles/pandora/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 273646,
+      "sha256": "ebed10ed217204d0ec51405229aaad0fce5b4c9be87c26dde6cc4927c31c4f0d"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/prime.js",
+      "target": "module-source/full309/profiles/pandora/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/pandora/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 13158,
+      "sha256": "6afb883163aef67365c1e356e5bc2655d52b862fb33c1b36fabe4973f52c1373"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/readonly.js",
+      "target": "module-source/full309/profiles/pandora/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/pandora/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/stock-config.sha256",
+      "target": "module-source/full309/profiles/pandora/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 55611,
+      "sha256": "ac6fbcf6feef7727c75eafe1eca77b281d1acd05a6211e0644e5cd0b8c89569e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pandora/stock-native.sha256",
+      "target": "module-source/full309/profiles/pandora/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 1511,
+      "sha256": "a1b9d70ca947fe0dcea80278aed037bd1f8b81a843d63c2e8910d18629cb87cd"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/cfa-coverage.json",
+      "target": "module-source/full309/profiles/popsicle-os4020/cfa-coverage.json",
+      "category": "frozen-module-source",
+      "size": 15570,
+      "sha256": "34fdff67e621d19e987de6fa5ab161fdd784e00c83cf4c767bc218ce8db5c130"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/core.sha256",
+      "target": "module-source/full309/profiles/popsicle-os4020/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "f27f5954c8031afee228933c8454813117e0332a9f4bfd6011c618a0e6163e0a"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/profile.json",
+      "target": "module-source/full309/profiles/popsicle-os4020/profile.json",
+      "category": "frozen-module-source",
+      "size": 215,
+      "sha256": "1143eee8a267cbe8064b0c384b5cb9d0a4c048105d22bd28aa95cd98467bbdb5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45415,
+      "sha256": "8004762844440970bcdba4d531eb72f5eeca911d8866112bb23fb81de4844b78"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/awb-ready.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/color-diagnostics.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/field.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53855,
+      "sha256": "a33f971c139d53708224b2d4427b4b833c3b12557a2730678d1d7e028d6f45be"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/native.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 274804,
+      "sha256": "caa4fa6445ac1662d990f86765015058d76a464fa9cc85768ba041cba9790c5c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/prime.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 28821,
+      "sha256": "a154748deae16e0b3b07fb452faa6e5955e06ef50a5fc820ee6db7001442dd28"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/readonly.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/popsicle-os4020/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/stock-config.sha256",
+      "target": "module-source/full309/profiles/popsicle-os4020/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 55799,
+      "sha256": "890b73fcb6ce214841b023cb898efed65ddff2f8f541ee7b9f73c29e8ebf9343"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4020/stock-native.sha256",
+      "target": "module-source/full309/profiles/popsicle-os4020/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 34234,
+      "sha256": "3c382dbc4a937bfa3ebd3760632f2e7187edebddc212a963f49d87a0fd1b6f95"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/cfa-coverage.json",
+      "target": "module-source/full309/profiles/popsicle-os4050/cfa-coverage.json",
+      "category": "frozen-module-source",
+      "size": 15754,
+      "sha256": "d3f68a36ed2c25faca0d03e041fd0f22d1d2082f06f3ba7c00a4bf9a1b83327e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/core.sha256",
+      "target": "module-source/full309/profiles/popsicle-os4050/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "b893f8d96e84e7e962c8597297b01873f23ea18d9436cc2d6f023437c3c95e2c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/profile.json",
+      "target": "module-source/full309/profiles/popsicle-os4050/profile.json",
+      "category": "frozen-module-source",
+      "size": 1030,
+      "sha256": "32d4eeb4ec781d20944f1591c2601065f02c04d1ab5d5d4241d7ea0b57a7b2f0"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45415,
+      "sha256": "5a9db55be59760636343b26887823f30ade4ce032b535a05b0ad06089e1dac1c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/awb-ready.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/color-diagnostics.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/field.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53855,
+      "sha256": "56840ac313f75daed8e88532574ade4261dce2f796f90023c30374cfbabeb352"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/native.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 274890,
+      "sha256": "6941321d76e90a0f25c47d79494821879b5d788978ba8c0c49d61b49ba1211d8"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/prime.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 28931,
+      "sha256": "500b5eff247ffd412ed3f3a003d8254f9fb6e04e6e52deb6b0523cf003b10d40"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/readonly.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/popsicle-os4050/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/stock-config.sha256",
+      "target": "module-source/full309/profiles/popsicle-os4050/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 55799,
+      "sha256": "950fe895ff605130fdc9159d9182784fd69f0fc7f53bc2119ce7282e8de941a7"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle-os4050/stock-native.sha256",
+      "target": "module-source/full309/profiles/popsicle-os4050/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 34234,
+      "sha256": "128fdc0b7bc2eeb7294e68f36f783cf3659bf07454cd7ff905c330470d737b34"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/core.sha256",
+      "target": "module-source/full309/profiles/popsicle/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "61bb35005679882a5758321165f5a895debaef2b8b1a85ab5bc8d7823a5af960"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/profile.json",
+      "target": "module-source/full309/profiles/popsicle/profile.json",
+      "category": "frozen-module-source",
+      "size": 242,
+      "sha256": "c147621cf2388e35a3b4aab24979384961ec5899574402cbceb9b8fe0a7013f7"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/popsicle/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/popsicle/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45415,
+      "sha256": "1b417e55d886847d1c8a966e8c4c0001075ee3987eefd67a1734342589b6cb00"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/popsicle/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/scripts/field.js",
+      "target": "module-source/full309/profiles/popsicle/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53855,
+      "sha256": "d6833a1c4aa22f7bc728aba2d46ea43e59d14126ba735cc85dd447c2ea791a1b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/scripts/native.js",
+      "target": "module-source/full309/profiles/popsicle/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 273715,
+      "sha256": "7109182ef85d977aa07664e0e4c800a5a0aa25a36ef25c5eed8444d28ab84b6e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/scripts/prime.js",
+      "target": "module-source/full309/profiles/popsicle/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/popsicle/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 13846,
+      "sha256": "77c4df2c03760a2716c99fd5c05f63399b66124c498966426128c170e0cb94a9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/scripts/readonly.js",
+      "target": "module-source/full309/profiles/popsicle/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/popsicle/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/stock-config.sha256",
+      "target": "module-source/full309/profiles/popsicle/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 55799,
+      "sha256": "f83bd8b3419a3641c6e63a524095eb4ef12db46a05037515f33880ff9ba33c3b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/popsicle/stock-native.sha256",
+      "target": "module-source/full309/profiles/popsicle/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 34234,
+      "sha256": "9f24651a3c43132e13a974d756a9252ffb0324f722db1a781b5d0a03bd9b6888"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/cfa-coverage.json",
+      "target": "module-source/full309/profiles/pudding-os4020/cfa-coverage.json",
+      "category": "frozen-module-source",
+      "size": 12512,
+      "sha256": "954b9362718dbb167af169aa9c048194c642ec4f3fa233454554f61df9b92b8e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/core.sha256",
+      "target": "module-source/full309/profiles/pudding-os4020/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "3a135df3cfe2e361dcfa6090c35fc8c1ab47829473194856ccdcaf392334cb0c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/profile.json",
+      "target": "module-source/full309/profiles/pudding-os4020/profile.json",
+      "category": "frozen-module-source",
+      "size": 214,
+      "sha256": "ce0dba2993b7b294ac27e63fa2f47868ac8e5e4b23e7e9b93c3ece46e687b258"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45462,
+      "sha256": "f08014a41ede222dc2a722da3b8e699405175f8d887e61237d60dda6d6a96673"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/awb-ready.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/color-diagnostics.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/field.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53879,
+      "sha256": "a63efbd45cc51e88e6cc93c886b9cd18209ec1240f41871b13205b742e4c8b3b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/native.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 273452,
+      "sha256": "ffd5c4129c797c6d20d1d4902f2b8b5d44f6c5c82bafc3712f117b8b0f4492ab"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/prime.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 23599,
+      "sha256": "315127e2073c9b2701b41e10696c577a7230f023895823ced1877d5a08a179c3"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/readonly.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/pudding-os4020/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/stock-config.sha256",
+      "target": "module-source/full309/profiles/pudding-os4020/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 54224,
+      "sha256": "dcb24ebb8c54a2861388784ac55214b4582678ee70050e262ec48c25cc217fde"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4020/stock-native.sha256",
+      "target": "module-source/full309/profiles/pudding-os4020/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 35047,
+      "sha256": "4955ad78775b4dea423244b3b3b452a9ac787c6010a806c876e73b4c04bd83bd"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/cfa-coverage.json",
+      "target": "module-source/full309/profiles/pudding-os4040/cfa-coverage.json",
+      "category": "frozen-module-source",
+      "size": 12778,
+      "sha256": "2dc82af24923af3ee8c2e13b00614067c91e941809706179edde6a4ea63500c9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/core.sha256",
+      "target": "module-source/full309/profiles/pudding-os4040/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "58b8b74d63de2677fcbcbcf465cd1407cf4a75dc83dc6d049de7ea4c2154498e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/profile.json",
+      "target": "module-source/full309/profiles/pudding-os4040/profile.json",
+      "category": "frozen-module-source",
+      "size": 214,
+      "sha256": "88dd61b75b088339c94f71e92559b92a0698af2d2055b1fd9fc14383c298a018"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45462,
+      "sha256": "e8fc0bf60b80dd5da748189605b0c38791f479cd7248a550f248b67235f62f66"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/awb-ready.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/color-diagnostics.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/field.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53879,
+      "sha256": "ce67f7c054582a54e7c9e7cfe24733015e68639c86a92fa0a3ca3f296b0dbc4f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/native.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 275272,
+      "sha256": "3ad1842e46ed170e4eee0bd5b223825a76442f842c6b42bb064e18446e6d4c2a"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/prime.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 23846,
+      "sha256": "9025f5ba708bb105d74130fe685fd9a02103a5fdaa4456f0640fe3ddfdbd8995"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/readonly.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/pudding-os4040/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/stock-config.sha256",
+      "target": "module-source/full309/profiles/pudding-os4040/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 54224,
+      "sha256": "608460963fa2b22d466b8106cca804e8fdd81c8d76d2930c10502262bae1ec3a"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4040/stock-native.sha256",
+      "target": "module-source/full309/profiles/pudding-os4040/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 88769,
+      "sha256": "e30e957d9b5a064e8f3df08fda1bbe270a3c9c9fdaa1e5c5f644956654e480b7"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/cfa-coverage.json",
+      "target": "module-source/full309/profiles/pudding-os4050/cfa-coverage.json",
+      "category": "frozen-module-source",
+      "size": 12778,
+      "sha256": "01407bcc824a64fc5b77ee860f2414c2f2c7a7639478afd71a73f90540e5a476"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/core.sha256",
+      "target": "module-source/full309/profiles/pudding-os4050/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "e5fbe2f12a5e4dc082b5c3e61aec3b7f9b431c6d2330a2fe1de312fa2cb8d852"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/profile.json",
+      "target": "module-source/full309/profiles/pudding-os4050/profile.json",
+      "category": "frozen-module-source",
+      "size": 1028,
+      "sha256": "fd96c3ec308a7c20556cf52fa9c8839695c12d5805d247d74371c1dc5b841a4e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45462,
+      "sha256": "5c69df3d12a9b4e2d5428b843b85c9df6682e942f54b331ee4728c8d1c50ba02"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/awb-ready.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/color-diagnostics.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/field.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53879,
+      "sha256": "7dc7b12ade2797d106d9a4948877544445175fa64af01736a355b1b8d41d514e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/native.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 275335,
+      "sha256": "c768a94aa3485e5969c7ac43c1ea0283855be82f7d8482a55bded842feb58958"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/prime.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/raw-cfa.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 23838,
+      "sha256": "7965bbdc3c4cf39c245f640699fce535a318728290d6a86d6786357814a529f5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/readonly.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/pudding-os4050/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/stock-config.sha256",
+      "target": "module-source/full309/profiles/pudding-os4050/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 54224,
+      "sha256": "c330cdb4b63335c2a85d116ca1a1b25e98d6bacdeb978874db05b85d2137a152"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding-os4050/stock-native.sha256",
+      "target": "module-source/full309/profiles/pudding-os4050/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 88769,
+      "sha256": "48b93020aaaebc60cc282fa7758d7e9247e58678d894fb7e538e71c045046ed3"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/core.sha256",
+      "target": "module-source/full309/profiles/pudding/core.sha256",
+      "category": "frozen-module-source",
+      "size": 65,
+      "sha256": "ebda8e8d14e1df92fc3440298465f6f0a544813b352a5bb829eebf4c8c7417ac"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/profile.json",
+      "target": "module-source/full309/profiles/pudding/profile.json",
+      "category": "frozen-module-source",
+      "size": 241,
+      "sha256": "c581d928bf141ba50651991cd2a51c2592f5156fbbf9e4f8a95d45c80341e907"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/scripts/aec-loader.js",
+      "target": "module-source/full309/profiles/pudding/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/scripts/awb-live.js",
+      "target": "module-source/full309/profiles/pudding/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 45462,
+      "sha256": "8e54d0eabc9136b47ee1da3d76fda48e106cb89833f9548335aeb6666a34f767"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/scripts/awb-loader.js",
+      "target": "module-source/full309/profiles/pudding/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/scripts/field.js",
+      "target": "module-source/full309/profiles/pudding/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53879,
+      "sha256": "f8f2a559b9feb39bc3c746576d49cdee5f13e84c6b008603545d176dd4c5f309"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/scripts/native.js",
+      "target": "module-source/full309/profiles/pudding/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 273774,
+      "sha256": "493e50ecdb6344e5b3a48a1c144d2bdbf42a0763a570dd07e7ab46f51221bd6a"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/scripts/prime.js",
+      "target": "module-source/full309/profiles/pudding/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/scripts/readonly.js",
+      "target": "module-source/full309/profiles/pudding/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/scripts/tele-awb.js",
+      "target": "module-source/full309/profiles/pudding/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/stock-config.sha256",
+      "target": "module-source/full309/profiles/pudding/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 54224,
+      "sha256": "ad49023f9e7bc11232e4663244c4ed7489a499c5616e661d8d8e5609b91902e5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/profiles/pudding/stock-native.sha256",
+      "target": "module-source/full309/profiles/pudding/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 35047,
+      "sha256": "b52afb9a0e88b5de492f972883e1b725bda76ca6265c8734d7c97a6eff559fc0"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/root-runtime.sh",
+      "target": "module-source/full309/root-runtime.sh",
+      "category": "frozen-module-source",
+      "size": 1730,
+      "sha256": "c0930477b1878711e8daf1b59b44d9db7a63022190a4f4fd31bf7f0163bd6b0b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/runtime.sha256",
+      "target": "module-source/full309/runtime.sha256",
+      "category": "frozen-module-source",
+      "size": 26793,
+      "sha256": "1e09dc40d40408379d7f9966977c0e938455a60af19ee3a0cf1903001655b82a"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/aec-loader.js",
+      "target": "module-source/full309/scripts/aec-loader.js",
+      "category": "frozen-module-source",
+      "size": 7910,
+      "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/awb-live.js",
+      "target": "module-source/full309/scripts/awb-live.js",
+      "category": "frozen-module-source",
+      "size": 44825,
+      "sha256": "6cae3c4184113e06691121a32bb5aef19277a20920ec6da43324235963649a31"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/awb-loader.js",
+      "target": "module-source/full309/scripts/awb-loader.js",
+      "category": "frozen-module-source",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/awb-ready.js",
+      "target": "module-source/full309/scripts/awb-ready.js",
+      "category": "frozen-module-source",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/color-diagnostics.js",
+      "target": "module-source/full309/scripts/color-diagnostics.js",
+      "category": "frozen-module-source",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/field.js",
+      "target": "module-source/full309/scripts/field.js",
+      "category": "frozen-module-source",
+      "size": 53356,
+      "sha256": "a2b79f371267ed020b3aa422bd9879e2600719622a20697362d6f95568b335ce"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/native.js",
+      "target": "module-source/full309/scripts/native.js",
+      "category": "frozen-module-source",
+      "size": 271136,
+      "sha256": "a07fdcf1281d2f3d1a5748b00445e748891a7b27130e253b82cec02387a61296"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/prime.js",
+      "target": "module-source/full309/scripts/prime.js",
+      "category": "frozen-module-source",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/raw-cfa.js",
+      "target": "module-source/full309/scripts/raw-cfa.js",
+      "category": "frozen-module-source",
+      "size": 13158,
+      "sha256": "6afb883163aef67365c1e356e5bc2655d52b862fb33c1b36fabe4973f52c1373"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/readonly.js",
+      "target": "module-source/full309/scripts/readonly.js",
+      "category": "frozen-module-source",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/scripts/tele-awb.js",
+      "target": "module-source/full309/scripts/tele-awb.js",
+      "category": "frozen-module-source",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/service.sh",
+      "target": "module-source/full309/service.sh",
+      "category": "frozen-module-source",
+      "size": 20617,
+      "sha256": "4063241a7b94715ccbca5e13548e35b5dc9effac9c0fa019be5f42c976d08571"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/session.sh",
+      "target": "module-source/full309/session.sh",
+      "category": "frozen-module-source",
+      "size": 11427,
+      "sha256": "f48b64cacd03e09fe79d2646c16db226bd965041f4d384541d49eadb07cdd050"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/skip_mount",
+      "target": "module-source/full309/skip_mount",
+      "category": "frozen-module-source",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/source-scripts.json",
+      "target": "module-source/full309/source-scripts.json",
+      "category": "frozen-module-source",
+      "size": 52566,
+      "sha256": "0f1ebf22e7feee8335f566f959750b44b3daf851394eb83c9e6142d82b612259"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/stock-config.sha256",
+      "target": "module-source/full309/stock-config.sha256",
+      "category": "frozen-module-source",
+      "size": 55611,
+      "sha256": "ac6fbcf6feef7727c75eafe1eca77b281d1acd05a6211e0644e5cd0b8c89569e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/stock-native.sha256",
+      "target": "module-source/full309/stock-native.sha256",
+      "category": "frozen-module-source",
+      "size": 1511,
+      "sha256": "a1b9d70ca947fe0dcea80278aed037bd1f8b81a843d63c2e8910d18629cb87cd"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/candidate309/module/uninstall.sh",
+      "target": "module-source/full309/uninstall.sh",
+      "category": "frozen-module-source",
+      "size": 4497,
+      "sha256": "ba2070b8c56c73a64ccb775000f3271bd30adae007cbbb574d8e440c156ec663"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/build_ksu_loader.py",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/build_ksu_loader.py",
+      "category": "inherited-303-source",
+      "size": 1020,
+      "sha256": "a13555413c266059dcc1d3b612cc0f48d5d92eeab70a13754c4978bedbb2bc4e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/build_legend_final_selector.py",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/build_legend_final_selector.py",
+      "category": "inherited-303-source",
+      "size": 6633,
+      "sha256": "1dca37c4696e71b436eee28f9a3dede2d10d9ca9497eaadfa12afc3cfa3e4736"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/build_m9_dlopen_shim.py",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/build_m9_dlopen_shim.py",
+      "category": "inherited-303-source",
+      "size": 8187,
+      "sha256": "208d4c5800aa3e4c8b14aa0fd088529ebaf93be3b265921b8625332b6f9417fa"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/check_customizer_abi.py",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/check_customizer_abi.py",
+      "category": "inherited-303-source",
+      "size": 9015,
+      "sha256": "fb9e07ef182e6a6236de8e5bde6593a29c93265410810f35a81325e06a40d05d"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/check_loader_wait.py",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/check_loader_wait.py",
+      "category": "inherited-303-source",
+      "size": 1798,
+      "sha256": "997a918f6f894ff4d33c815822772404421c33ef2897146a6b1e6d3eb07cd2b4"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/check_snapshot_request_abi.py",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/check_snapshot_request_abi.py",
+      "category": "inherited-303-source",
+      "size": 6752,
+      "sha256": "d99ec2e19af75e38aabc63162af744575b4ca4c01cfbbdac757e982c0e4ca88e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/check_trace_summary.py",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/check_trace_summary.py",
+      "category": "inherited-303-source",
+      "size": 3250,
+      "sha256": "bfb91ebd741b90b0774625ea54d72b9b022b63d61afa6f9d24cfa62c95aa2926"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/ksu_loader.c",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/ksu_loader.c",
+      "category": "inherited-303-source",
+      "size": 7195,
+      "sha256": "f4704b8e2472cc9e983d57012c232584e6fc7f49efbf7c24d87964c3d42d373b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/ksu_socket_label.c",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/ksu_socket_label.c",
+      "category": "inherited-303-source",
+      "size": 2067,
+      "sha256": "d497e52b784ce2de925086bc09d1cb8fbdec58ef27ba73fd13d2efdb01e88209"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/legend_final_selector.c",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/legend_final_selector.c",
+      "category": "inherited-303-source",
+      "size": 3324,
+      "sha256": "47e44c3d1f628b77a83e632a3e3e41b7b904782775a9176623156db7a15adbac"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/legend_pruner_custom_trial.js",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/legend_pruner_custom_trial.js",
+      "category": "inherited-303-source",
+      "size": 16413,
+      "sha256": "471b5f1b421c4eace15d4a971314e80d3ba5c17d82c4c857a430777cef816329"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/m9_dlopen_shim.c",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/m9_dlopen_shim.c",
+      "category": "inherited-303-source",
+      "size": 3542,
+      "sha256": "42638c51a971d5aea5e2cd3a539c6dbc4d90a66913a36157e850173e78cdc079"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/nezha28_m9_namespace_load.js",
+      "target": "native-source/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/nezha28_m9_namespace_load.js",
+      "category": "inherited-303-source",
+      "size": 24815,
+      "sha256": "34505d1d76f82946166ee7a594c02c50f32496f838f505757506d0020d957b03"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/records/enhancement/CAMERA_RAW_CONTRACTS.md",
+      "target": "raw-contracts/CAMERA_RAW_CONTRACTS.md",
+      "category": "raw-contracts",
+      "size": 28940,
+      "sha256": "bd6f5d4bdcabee07e429cac52dc579095844860604125b7b98e910a023ab2f4d"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/309-package-receipt.json",
+      "target": "receipts/309-package-receipt.json",
+      "category": "309-host-receipt",
+      "size": 876,
+      "sha256": "c45512a83c549c9a81cdc66600028f38e357787213eeaf2c377ce5957dba6067"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/assembly-receipt-309.json",
+      "target": "receipts/assembly-receipt-309.json",
+      "category": "309-host-receipt",
+      "size": 46369,
+      "sha256": "da6614b48cbc1965a7af79866638b61ae725321280c3db011b5843b3192aea95"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/build-receipt-309.json",
+      "target": "receipts/build-receipt-309.json",
+      "category": "309-host-receipt",
+      "size": 2131,
+      "sha256": "2192bde8cf406b673044be0dfa86352788926ed32b8e28264775d3227ba23394"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/guard-regression-309.json",
+      "target": "receipts/guard-regression-309.json",
+      "category": "309-host-receipt",
+      "size": 1370,
+      "sha256": "dc07325fb672c6588824c349a385b42073839c9946fc4e94c565987c269aeed8"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/host-validation-309.json",
+      "target": "receipts/host-validation-309.json",
+      "category": "309-host-receipt",
+      "size": 401,
+      "sha256": "9c6f4d083b74f101a5f1f203b3c3ea10ec8af5d1e0f893dc8a0566feb6587527"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/diagnostics308-20261026/fix-receipt.json",
+      "target": "receipts/lineage/work/diagnostics308-20261026/fix-receipt.json",
+      "category": "lineage-receipt",
+      "size": 3416,
+      "sha256": "3ddc8dce17d67858a0dcab71158b780be8fafeedd05bbc9788e9f1b896a1b197"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/diagnostics308-20261026/guard-regression.json",
+      "target": "receipts/lineage/work/diagnostics308-20261026/guard-regression.json",
+      "category": "lineage-receipt",
+      "size": 1370,
+      "sha256": "dc07325fb672c6588824c349a385b42073839c9946fc4e94c565987c269aeed8"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/diagnostics308-20261026/root-review.json",
+      "target": "receipts/lineage/work/diagnostics308-20261026/root-review.json",
+      "category": "lineage-receipt",
+      "size": 502,
+      "sha256": "386ecada7863fbe4ab508a2d2930d7d2b4318f8f0a86439bf31ec92dac04885f"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/307-package-receipt.json",
+      "target": "receipts/lineage/work/history306-20261025/307-package-receipt.json",
+      "category": "lineage-receipt",
+      "size": 1022,
+      "sha256": "9a3778550fdb852be845144c7a8236fb89ff9ebd1a9af25126b615699167db9e"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/assembly-receipt-307.json",
+      "target": "receipts/lineage/work/history306-20261025/assembly-receipt-307.json",
+      "category": "lineage-receipt",
+      "size": 4620,
+      "sha256": "c3c00a1e080bcb80defdf11c615ab54d4a808e3c8667e651d4e0f7e04f1dcb40"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/build-receipt-307.json",
+      "target": "receipts/lineage/work/history306-20261025/build-receipt-307.json",
+      "category": "lineage-receipt",
+      "size": 3553,
+      "sha256": "9057afcbe8c34d5ac914225e7b45a09b20a397fd4e46dc482fb7cf10de2904db"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/frozen-inputs-304d-306.json",
+      "target": "receipts/lineage/work/history306-20261025/frozen-inputs-304d-306.json",
+      "category": "lineage-receipt",
+      "size": 52469,
+      "sha256": "b963309dd74fda85c14da22f92212354f276b917da71b59320cc0c1c3cb33ee5"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/host-validation-307.json",
+      "target": "receipts/lineage/work/history306-20261025/host-validation-307.json",
+      "category": "lineage-receipt",
+      "size": 1232,
+      "sha256": "cab1a90cf514e7a7c6e59f5452d040d91e123793baf81cce141ae9a169a3fe4b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/history306-20261025/source-freeze-307.json",
+      "target": "receipts/lineage/work/history306-20261025/source-freeze-307.json",
+      "category": "lineage-receipt",
+      "size": 7332,
+      "sha256": "d72afb90051d94588337ac2957c833b1f7bcca1cf36c40241efcbec09a078ae9"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/308-package-receipt.json",
+      "target": "receipts/lineage/work/myron4050-20261026/308-package-receipt.json",
+      "category": "lineage-receipt",
+      "size": 937,
+      "sha256": "ddff2c3aaf064230350ec313baf5e9ec17f3d7f43f6b0a3c714dae1262fa83ca"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/assembly-receipt-308.json",
+      "target": "receipts/lineage/work/myron4050-20261026/assembly-receipt-308.json",
+      "category": "lineage-receipt",
+      "size": 46318,
+      "sha256": "7be58971e2a6971a4541b3a7d3af3cee72d48a813e4d00a2628efbe45fc6137b"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/build-receipt-308.json",
+      "target": "receipts/lineage/work/myron4050-20261026/build-receipt-308.json",
+      "category": "lineage-receipt",
+      "size": 2877,
+      "sha256": "aa6f94cbd0c8cd4575d0e7303ebe42c1d99d5b3cb6c74d37a7960b829f3c0760"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/host-validation-308.json",
+      "target": "receipts/lineage/work/myron4050-20261026/host-validation-308.json",
+      "category": "lineage-receipt",
+      "size": 2932,
+      "sha256": "07d5463b3b37a1a7a3db4d5b345f2508c173778ba23667af33bf4eaeebf71b15"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/integration-receipt.json",
+      "target": "receipts/lineage/work/myron4050-20261026/integration-receipt.json",
+      "category": "lineage-receipt",
+      "size": 2007,
+      "sha256": "2327e01325084c7a2dee9d70a9470c8884d8530db83b30812de4a98382ef8262"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/root-review.json",
+      "target": "receipts/lineage/work/myron4050-20261026/root-review.json",
+      "category": "lineage-receipt",
+      "size": 3022,
+      "sha256": "2e883eac964c2cb053071ccd6a3fba88cb625d7a61e4a736c9e57864b500a067"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/myron4050-20261026/source-freeze-308.json",
+      "target": "receipts/lineage/work/myron4050-20261026/source-freeze-308.json",
+      "category": "lineage-receipt",
+      "size": 6752,
+      "sha256": "3d60028a04b5c0153cfae0914f3aae3d803dbc42e0da8de8a9f4647c98b68df6"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/rawguard309-20261026/source-freeze-309.json",
+      "target": "receipts/source-freeze-309.json",
+      "category": "309-host-receipt",
+      "size": 6273,
+      "sha256": "4a31140658ae2a730cb8f7586a70b7814b0e60dd452f7221686c874c572df75d"
+    }
+  ]
+}

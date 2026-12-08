@@ -1,0 +1,8 @@
+{
+  "device": "pandora-os4080",
+  "firmware": "OS4.0.8.0.XBLCNXM",
+  "firmwareBuildIncremental": "OS4.0.7.1.XBLCN",
+  "inheritedProfile": "pandora-os4060",
+  "deviceTested": false,
+  "experimental": true
+}

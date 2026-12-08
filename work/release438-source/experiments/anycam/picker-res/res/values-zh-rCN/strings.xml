@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="m10r_name">当代经典</string>
+    <string name="m240_name">经典旁轴</string>
+    <string name="fuji_name">胶片模拟</string>
+    <string name="m240_desc">复刻徕卡全画幅 CMOS 旁轴 M (Typ 240) / M-P 的经典显影曲线，提供标准、鲜艳、自然三种胶片模式，兼顾温润的暗部层次与沉稳耐看的纪实影调</string>
+    <string name="fuji_desc">提供富士 X100VI 的二十种胶片模拟，支持高光与阴影色调曲线、动态范围、彩色效果、白平衡偏移及胶片颗粒精细调节</string>
+    <string name="oppo_name">大师模式</string>
+    <string name="arri_name">电影 Log</string>
+    <string name="x2d_name">哈苏色彩</string>
+    <string name="film_name">光谱胶片</string>
+    <string name="oppo_desc">还原 OPPO Find X9 Ultra 大师模式色彩管线，融合 23mm 主摄色彩矩阵、场景自适应 6 槽 LMT 与影调、饱和度及冷暖青品调节</string>
+    <string name="arri_desc">通过单 DCP 校正将画面送入 ALEXA Wide Gamut 3 与 LogC3 空间，接入 ARRI Look Library 风格与 K1S1 电影显示变换</string>
+    <string name="x2d_desc">以哈苏 X2D II 100C 的 HNCS 自然色彩解决方案还原色彩与胶片曲线，提供六种 HNCS 预设及色温、色调微调</string>
+    <string name="film_desc">基于 FotuFilm 光谱胶片模型，模拟 44 种彩色负片、反转片与黑白胶卷的染料光谱、相纸印放、晕光与颗粒</string>
+</resources>

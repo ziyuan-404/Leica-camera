@@ -1,0 +1,63 @@
+{
+  "status": "PASS_STATIC_ELF_GUARDS",
+  "source": {
+    "sha256": "f44f000df10b3dd881ea2cdf3b9f4a8fa49501d990babb110ea49574dda6e18c",
+    "buildId": "8085dd2a77246b371f2c457983fb2fcc",
+    "entry": "0x82808"
+  },
+  "rows": [
+    {
+      "profile": "pudding-os4050",
+      "target": {
+        "sha256": "c02a277bcf2e9352834fc63b6f9ab3f9e6dc69c8b0290e6ef2e0a22798ee89b3",
+        "buildId": "7e6049f6f830fca6e2b46eaa62360bcf",
+        "entry": "0x7e134"
+      },
+      "adapter": {
+        "sha256": "28d24d23d20668eba9cff380ccd197f894c409ce5bd89a883440ce950b3988cf",
+        "buildId": "d93718a2902f26da56e12c9f8b7c81d3",
+        "entry": "0x7c1e8"
+      }
+    },
+    {
+      "profile": "pudding-os4060",
+      "target": {
+        "sha256": "c02a277bcf2e9352834fc63b6f9ab3f9e6dc69c8b0290e6ef2e0a22798ee89b3",
+        "buildId": "7e6049f6f830fca6e2b46eaa62360bcf",
+        "entry": "0x7e134"
+      },
+      "adapter": {
+        "sha256": "28d24d23d20668eba9cff380ccd197f894c409ce5bd89a883440ce950b3988cf",
+        "buildId": "d93718a2902f26da56e12c9f8b7c81d3",
+        "entry": "0x7c1e8"
+      }
+    },
+    {
+      "profile": "popsicle-os4060",
+      "target": {
+        "sha256": "b8156b57d4eed099db459610e0d3f2a80cd68ca941180c6ed90fc87ca85a45ee",
+        "buildId": "1d0b729668e064940cb7397baaacd440",
+        "entry": "0x7e144"
+      },
+      "adapter": {
+        "sha256": "28d24d23d20668eba9cff380ccd197f894c409ce5bd89a883440ce950b3988cf",
+        "buildId": "d93718a2902f26da56e12c9f8b7c81d3",
+        "entry": "0x7c1e8"
+      }
+    },
+    {
+      "profile": "myron-os4060",
+      "target": {
+        "sha256": "adde97d5d776e7668672bdd0b8fd6c9e7b056d80f3f44f496915de966f6646a6",
+        "buildId": "a91bf334b9ac487c82fadeb7737d02a5",
+        "entry": "0x7e130"
+      },
+      "adapter": {
+        "sha256": "28d24d23d20668eba9cff380ccd197f894c409ce5bd89a883440ce950b3988cf",
+        "buildId": "d93718a2902f26da56e12c9f8b7c81d3",
+        "entry": "0x7c1e8"
+      }
+    }
+  ],
+  "runtimeTested": false
+}

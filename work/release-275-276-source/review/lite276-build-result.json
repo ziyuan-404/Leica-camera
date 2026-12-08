@@ -1,0 +1,36 @@
+{
+  "versionCode": 276,
+  "versionName": "0.276",
+  "variant": "lite",
+  "apk": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/leica-camera-0.276-build276.apk",
+  "apkSHA256": "7ab1a91d2a271d26676056fe27fe120507ca3a402103b4260e930bae3f077260",
+  "apkBytes": 111511,
+  "sourceDir": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src",
+  "sourceTreeSHA256": "9bfb8a58d525a625a11f4d21d2a7f8044b9175aa8707b4d903ee78c42f8c9851",
+  "sourceFreeze": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-source-freeze.json",
+  "previousVersion": 275,
+  "previousApkSHA256": "fa4f3a5b01c7db5b2b1f38c4c8e5a6add8a723a85d737b755ab1897ca83eafe7",
+  "changedFiles": [
+    "LeicaFlavor.java",
+    "P.java",
+    "compat/Bridge.java",
+    "module/action.sh",
+    "module/controls.zip",
+    "module/customize.sh",
+    "module/diagnostics.sh",
+    "module/service.sh"
+  ],
+  "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+  "signingPublicKeySHA256": "93e0a6dea6fcf461c8fd3255198d7179b47cc64a9565a4a0235291fb2c2b318e",
+  "applicationLabel": "Leica camera",
+  "launcherLabel": "Leica camera",
+  "iconResourceSHA256": {
+    "res/mipmap-anydpi-v26/ic_launcher.xml": "016690dcceaba85850c270aae1c10090518a5c5acafef0460998b1dd40fcb388"
+  },
+  "scope": [
+    "com.android.camera"
+  ],
+  "phoneVerified": false,
+  "formalZipBuilt": false,
+  "originalCameraApkModified": false
+}

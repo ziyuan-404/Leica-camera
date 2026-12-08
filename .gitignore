@@ -1,0 +1,6 @@
+/build/
+/dist/
+/local-signing/
+__pycache__/
+/tools/
+/work/release438-source/experiments/packages/*.zip

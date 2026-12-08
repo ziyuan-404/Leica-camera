@@ -1,0 +1,3332 @@
+{
+  "schemaVersion": 1,
+  "release": "275 Full / 276 Lite source snapshot",
+  "status": "source snapshot with host-built Full 275 and Lite 276 candidates; neither candidate is device-verified",
+  "createdLocal": "2026-10-23 00:26 Asia/Shanghai",
+  "sourceTrees": {
+    "full": {
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src",
+      "treeSha256": "88b0c002f5724413346ef1c39f90df702f61f5b2447c7140f3dab528598e7d9f",
+      "files": 36,
+      "bytes": 315383
+    },
+    "lite": {
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src",
+      "treeSha256": "9bfb8a58d525a625a11f4d21d2a7f8044b9175aa8707b4d903ee78c42f8c9851",
+      "files": 26,
+      "bytes": 209550
+    }
+  },
+  "moduleSourceSnapshots": {
+    "status": "Final text-only module source/config snapshots synced from finalized 275 Full and 276 Lite package outputs; every listed file byte-verified against its source.",
+    "full275": {
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module",
+      "includedFiles": 147,
+      "includedBytes": 4759265,
+      "zipSHA256": "cf6fb3d191eaf33022eee3f5d53b6eb0926341ec3cb7d665131d45af7e2de1cb",
+      "zipBytes": 879287123,
+      "zipEntries": 192
+    },
+    "lite276": {
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module",
+      "includedFiles": 146,
+      "includedBytes": 4739297,
+      "zipSHA256": "c1b8b900f133f4fcf70014836972061eec7596260bc7c6c11072fb920b7be57d",
+      "zipBytes": 703298070,
+      "zipEntries": 190
+    },
+    "binaryAndSealExclusions": [
+      "APK",
+      "ZIP including controls.zip",
+      "SO",
+      "payload.tar",
+      "profile payload-extra.tar",
+      "MINN",
+      "bin/* loader binaries",
+      "class/DEX/JAR",
+      "runtime.sha256",
+      "install.sha256",
+      "payload.sha256",
+      ".guard-proof",
+      "private signing keys"
+    ]
+  },
+  "deviceEvidence": {
+    "receipt": "review/final-phone-state-20261023.json",
+    "installedVersion": 274,
+    "275And276InstalledOrTested": false,
+    "observedState": "274 ready; Enforcing; keyguard showing; screen off; temporary JSON restored; Gallery capability XML restored to recorded original SHA"
+  },
+  "buildLimitations": "The scripts are provenance/reproduction inputs, not a self-contained build environment. Android SDK/build-tools, JDK, Xposed API, proprietary camera/profile payloads and model assets, signing material and build host paths remain external; no private keys or generated binaries are included.",
+  "fileCount": 461,
+  "fileRows": [
+    {
+      "path": "README.md",
+      "source": "written for this snapshot",
+      "category": "snapshot-documentation",
+      "size": 2052,
+      "sha256": "cb173dee4e89d8dd2b63c01b456c124ee359a6347997705e61bd4f1317d4b9d4"
+    },
+    {
+      "path": "build-inputs/full/AndroidManifest.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/AndroidManifest.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1182,
+      "sha256": "acdfbb26c2dae6dc22bf0922af8889eccbc166bd15b8962ff9d8f22d4d50db92"
+    },
+    {
+      "path": "build-inputs/full/CameraStartup.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/CameraStartup.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 6744,
+      "sha256": "88d1cc21139d482b161339cb2325899f670766e83bf1f1cb18346ad665d61c45"
+    },
+    {
+      "path": "build-inputs/full/EditorLeicaIdentity.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/EditorLeicaIdentity.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1791,
+      "sha256": "a0314eb15eafa73246bec10bbe3f967efab328bba937d326218afcc7aa6609e6"
+    },
+    {
+      "path": "build-inputs/full/GalleryDiagnostics.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/GalleryDiagnostics.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4545,
+      "sha256": "dbfeb78a3eea38b1af5015507ccdf0a7e546640e9a763782056c22c52fd9be60"
+    },
+    {
+      "path": "build-inputs/full/GalleryMomentEntry.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/GalleryMomentEntry.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 5834,
+      "sha256": "37773db7638ba9ee900a518b6a600846b71eda6d938e8b6ba35996d85b7cd61a"
+    },
+    {
+      "path": "build-inputs/full/LegacyEntry.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/LegacyEntry.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1117,
+      "sha256": "df45dae84677dfbb8c74126ef1e248b326bbaa9efd13276691eb467e19dfe902"
+    },
+    {
+      "path": "build-inputs/full/LeicaFlavor.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/LeicaFlavor.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 77396,
+      "sha256": "11217382109d3dc8d3a27bd1cf28b98009b2ab7d63c61f9f55833500d98a63cf"
+    },
+    {
+      "path": "build-inputs/full/M9NeutralCorrection.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/M9NeutralCorrection.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 25188,
+      "sha256": "71c3e0468a93791c5f63d00479a849ecfdcdcfb7cd9115781411b7a5649b9689"
+    },
+    {
+      "path": "build-inputs/full/M9NeutralPostprocess.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/M9NeutralPostprocess.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 9910,
+      "sha256": "dedafaddf0ef7660ab170a13d295bf056485f79f308e674a528d72d20b9c87b4"
+    },
+    {
+      "path": "build-inputs/full/ModernEntry.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/ModernEntry.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1774,
+      "sha256": "ee40b2526eb9c5171fde0cb12cea3c40fd492788e9e9d0bf999be1e27f173e2f"
+    },
+    {
+      "path": "build-inputs/full/MomentActivation.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/MomentActivation.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 20646,
+      "sha256": "58cee449835745439014e03503177ce57df4d4770cc0810b6f76782c1a00cf8a"
+    },
+    {
+      "path": "build-inputs/full/MomentLicense.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/MomentLicense.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 3195,
+      "sha256": "8ff7ae8ccea653046147394cad7e70038811835f3262c60b0f182043cca2a717"
+    },
+    {
+      "path": "build-inputs/full/MomentLicenseKey.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/MomentLicenseKey.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 218,
+      "sha256": "8ce00a314bcf3a7e239a638948aa02eb5c577ee9fc4a50108529eee6b09e24ec"
+    },
+    {
+      "path": "build-inputs/full/MomentTrial.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/MomentTrial.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 3835,
+      "sha256": "0bab48278bccb4cec374a65b58762b1d2de3e9be540cdd49685b7f834176d3ef"
+    },
+    {
+      "path": "build-inputs/full/NativeControls.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/NativeControls.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 2384,
+      "sha256": "389dd89fee852b6b87d0b17ef8e6c1b9763cd6f968ead999b9fbae545b4c4301"
+    },
+    {
+      "path": "build-inputs/full/P.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/P.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 25040,
+      "sha256": "aa74521b76100595a141ccf965be2fb1f7162e57c0ccfbedb218a3ef94bbbaa1"
+    },
+    {
+      "path": "build-inputs/full/PortraitCompatibility.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/PortraitCompatibility.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 6533,
+      "sha256": "c58c7c68bec30a653693fed5440b6f9087fc0a818f5e45e7e4685e748241b860"
+    },
+    {
+      "path": "build-inputs/full/RearDevice.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/RearDevice.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1120,
+      "sha256": "0753b90fc33f3dfbb17cb4e88579d4f82b78e4f2689baeb2ceddf6ba7960314a"
+    },
+    {
+      "path": "build-inputs/full/RearMenu.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/RearMenu.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 15272,
+      "sha256": "ca2caeba5c4c8c6af3cadc9e4e480123fae1a668d1283d2d4a36b56e7163066f"
+    },
+    {
+      "path": "build-inputs/full/build-state.json",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/build-state.json",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1418,
+      "sha256": "31c3be3e5a82d43c4d6e55aac53e8c9be0393dff7e1bc39526f241180008c466"
+    },
+    {
+      "path": "build-inputs/full/compat/Bridge.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/compat/Bridge.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 3030,
+      "sha256": "ab68606e4f6097527ddb97a44f4c48272f69c83c2ae56d1c31de606378d47863"
+    },
+    {
+      "path": "build-inputs/full/compat/HookBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/compat/HookBackend.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 393,
+      "sha256": "1895f10a9c57dc29a7899728480c2bc0eaec46fe321e10138e36901088fa31e0"
+    },
+    {
+      "path": "build-inputs/full/compat/IXposedHookLoadPackage.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/compat/IXposedHookLoadPackage.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 234,
+      "sha256": "1b9034b45352a726be65a29b94e5e80ce522e2fffafa8bac4368a38b6159fa84"
+    },
+    {
+      "path": "build-inputs/full/compat/LegacyBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/compat/LegacyBackend.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4381,
+      "sha256": "a58168f6f66cc87f4691ab0b368b99e4117ed74307dab156d689c39edf33d4ab"
+    },
+    {
+      "path": "build-inputs/full/compat/ModernBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/compat/ModernBackend.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 6839,
+      "sha256": "fc56a45d50b3ade4aa1dc6d3d2768c18e94c5e5e2cba8e2f832ff89815576711"
+    },
+    {
+      "path": "build-inputs/full/compat/XC_MethodHook.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/compat/XC_MethodHook.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4040,
+      "sha256": "67799f3212ba82ae57c9d8ed5e7217a5c3f185cb6ec7678af64f6fe3aa00c361"
+    },
+    {
+      "path": "build-inputs/full/compat/XC_MethodReplacement.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/compat/XC_MethodReplacement.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 756,
+      "sha256": "c8799542d809f6f5e62296f09de4bfb87dcbdcf7edff4467f3c22f80e7000964"
+    },
+    {
+      "path": "build-inputs/full/compat/XposedBridge.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/compat/XposedBridge.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 2862,
+      "sha256": "b268af171f8a12969a62520f73f67d5bd3536129de83295f5ee0a7ff7ca35408"
+    },
+    {
+      "path": "build-inputs/full/compat/XposedHelpers.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/compat/XposedHelpers.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 25342,
+      "sha256": "1d5ba942de887f1302f30389a78271ceae24f948aa835d4f07f9c08806c1c498"
+    },
+    {
+      "path": "build-inputs/full/compat/callbacks/XC_LoadPackage.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/compat/callbacks/XC_LoadPackage.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 503,
+      "sha256": "73d7202da7c909f16c958522ad96834596e13350010eca1fdda5828321b35b84"
+    },
+    {
+      "path": "build-inputs/full/r8.pro",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/r8.pro",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 482,
+      "sha256": "9c2cc7e5934c67c30329b4f2d366a54191809092a4fdf6e6722bec8dc4e67599"
+    },
+    {
+      "path": "build-inputs/full/report.json",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/report.json",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1418,
+      "sha256": "31c3be3e5a82d43c4d6e55aac53e8c9be0393dff7e1bc39526f241180008c466"
+    },
+    {
+      "path": "build-inputs/full/res/drawable/leica_legacy.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/res/drawable/leica_legacy.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "path": "build-inputs/full/res/drawable/leica_mark.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/res/drawable/leica_mark.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4693,
+      "sha256": "72c2d1e735ea01e516ae49becd9f2fc0325057bb912fd31883bc74523f77e853"
+    },
+    {
+      "path": "build-inputs/full/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 246,
+      "sha256": "ed36ed0483295fedbda348ceb88e5fa35a35445a92860781386f85ad291e47d2"
+    },
+    {
+      "path": "build-inputs/full/res/mipmap-anydpi/ic_launcher.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/res/mipmap-anydpi/ic_launcher.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "path": "build-inputs/full/res/values/branding.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/res/values/branding.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 63,
+      "sha256": "f0e2523017e0be9447412c5f83a13f1a27188a9ee003af599b69f1fd6cd8354f"
+    },
+    {
+      "path": "build-inputs/full/res/values/scope.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/res/values/scope.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 136,
+      "sha256": "e608eac7cdb97b5ca71ea2d565be820743e3cfb711a775cca68cc94382d1b8f8"
+    },
+    {
+      "path": "build-inputs/full/res/values/strings.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275/res/values/strings.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 114,
+      "sha256": "9a0a519a2b96c9787d0d400fcfc3f5fc2ca88dafb9258032405ffa995d779201"
+    },
+    {
+      "path": "build-inputs/lite/AndroidManifest.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/AndroidManifest.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1182,
+      "sha256": "fa8611c74ab300ea77440a0e1ab9656e436b8e8c51938d1604d0997730b01ef3"
+    },
+    {
+      "path": "build-inputs/lite/CameraStartup.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/CameraStartup.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 6744,
+      "sha256": "88d1cc21139d482b161339cb2325899f670766e83bf1f1cb18346ad665d61c45"
+    },
+    {
+      "path": "build-inputs/lite/LegacyEntry.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/LegacyEntry.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1117,
+      "sha256": "df45dae84677dfbb8c74126ef1e248b326bbaa9efd13276691eb467e19dfe902"
+    },
+    {
+      "path": "build-inputs/lite/LeicaFlavor.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/LeicaFlavor.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 75680,
+      "sha256": "0881e8c3b94ebbcd707d90b1705eb6c399a41d0471a29190db063fa1fb27b466"
+    },
+    {
+      "path": "build-inputs/lite/ModernEntry.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/ModernEntry.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1774,
+      "sha256": "ee40b2526eb9c5171fde0cb12cea3c40fd492788e9e9d0bf999be1e27f173e2f"
+    },
+    {
+      "path": "build-inputs/lite/MomentLicenseKey.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/MomentLicenseKey.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 218,
+      "sha256": "8ce00a314bcf3a7e239a638948aa02eb5c577ee9fc4a50108529eee6b09e24ec"
+    },
+    {
+      "path": "build-inputs/lite/NativeControls.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/NativeControls.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 2384,
+      "sha256": "389dd89fee852b6b87d0b17ef8e6c1b9763cd6f968ead999b9fbae545b4c4301"
+    },
+    {
+      "path": "build-inputs/lite/P.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/P.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 8867,
+      "sha256": "90e872a7a65acb30268d3a18fe4f56e200d0c7afe714553ea8c1d6e0b3a89003"
+    },
+    {
+      "path": "build-inputs/lite/RearDevice.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/RearDevice.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1120,
+      "sha256": "0753b90fc33f3dfbb17cb4e88579d4f82b78e4f2689baeb2ceddf6ba7960314a"
+    },
+    {
+      "path": "build-inputs/lite/RearMenu.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/RearMenu.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 15272,
+      "sha256": "ca2caeba5c4c8c6af3cadc9e4e480123fae1a668d1283d2d4a36b56e7163066f"
+    },
+    {
+      "path": "build-inputs/lite/build-state.json",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/build-state.json",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1247,
+      "sha256": "b84b0c4db4d305356bf19ec91453c82f4066604cac055c8bd03355fc82a0e9a7"
+    },
+    {
+      "path": "build-inputs/lite/compat/Bridge.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/compat/Bridge.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 2920,
+      "sha256": "a6a1efff4e9766db1a4d0bdd2edfd924476a391d3741ee589a5f765922c18a33"
+    },
+    {
+      "path": "build-inputs/lite/compat/HookBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/compat/HookBackend.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 393,
+      "sha256": "1895f10a9c57dc29a7899728480c2bc0eaec46fe321e10138e36901088fa31e0"
+    },
+    {
+      "path": "build-inputs/lite/compat/IXposedHookLoadPackage.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/compat/IXposedHookLoadPackage.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 234,
+      "sha256": "1b9034b45352a726be65a29b94e5e80ce522e2fffafa8bac4368a38b6159fa84"
+    },
+    {
+      "path": "build-inputs/lite/compat/LegacyBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/compat/LegacyBackend.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4381,
+      "sha256": "a58168f6f66cc87f4691ab0b368b99e4117ed74307dab156d689c39edf33d4ab"
+    },
+    {
+      "path": "build-inputs/lite/compat/ModernBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/compat/ModernBackend.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 6839,
+      "sha256": "fc56a45d50b3ade4aa1dc6d3d2768c18e94c5e5e2cba8e2f832ff89815576711"
+    },
+    {
+      "path": "build-inputs/lite/compat/XC_MethodHook.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/compat/XC_MethodHook.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4040,
+      "sha256": "67799f3212ba82ae57c9d8ed5e7217a5c3f185cb6ec7678af64f6fe3aa00c361"
+    },
+    {
+      "path": "build-inputs/lite/compat/XC_MethodReplacement.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/compat/XC_MethodReplacement.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 756,
+      "sha256": "c8799542d809f6f5e62296f09de4bfb87dcbdcf7edff4467f3c22f80e7000964"
+    },
+    {
+      "path": "build-inputs/lite/compat/XposedBridge.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/compat/XposedBridge.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 2862,
+      "sha256": "b268af171f8a12969a62520f73f67d5bd3536129de83295f5ee0a7ff7ca35408"
+    },
+    {
+      "path": "build-inputs/lite/compat/XposedHelpers.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/compat/XposedHelpers.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 25342,
+      "sha256": "1d5ba942de887f1302f30389a78271ceae24f948aa835d4f07f9c08806c1c498"
+    },
+    {
+      "path": "build-inputs/lite/compat/callbacks/XC_LoadPackage.java",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/compat/callbacks/XC_LoadPackage.java",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 503,
+      "sha256": "73d7202da7c909f16c958522ad96834596e13350010eca1fdda5828321b35b84"
+    },
+    {
+      "path": "build-inputs/lite/r8.pro",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/r8.pro",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 482,
+      "sha256": "9c2cc7e5934c67c30329b4f2d366a54191809092a4fdf6e6722bec8dc4e67599"
+    },
+    {
+      "path": "build-inputs/lite/report.json",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/report.json",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 1247,
+      "sha256": "b84b0c4db4d305356bf19ec91453c82f4066604cac055c8bd03355fc82a0e9a7"
+    },
+    {
+      "path": "build-inputs/lite/res/drawable/leica_legacy.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/res/drawable/leica_legacy.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "path": "build-inputs/lite/res/drawable/leica_mark.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/res/drawable/leica_mark.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4693,
+      "sha256": "72c2d1e735ea01e516ae49becd9f2fc0325057bb912fd31883bc74523f77e853"
+    },
+    {
+      "path": "build-inputs/lite/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 246,
+      "sha256": "ed36ed0483295fedbda348ceb88e5fa35a35445a92860781386f85ad291e47d2"
+    },
+    {
+      "path": "build-inputs/lite/res/mipmap-anydpi/ic_launcher.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/res/mipmap-anydpi/ic_launcher.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "path": "build-inputs/lite/res/values/branding.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/res/values/branding.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 63,
+      "sha256": "f0e2523017e0be9447412c5f83a13f1a27188a9ee003af599b69f1fd6cd8354f"
+    },
+    {
+      "path": "build-inputs/lite/res/values/scope.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/res/values/scope.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 103,
+      "sha256": "9cf50766341513fcaf49ddcb6fd9dd34b4ca3a35b328db0685c21509b52ec0c0"
+    },
+    {
+      "path": "build-inputs/lite/res/values/strings.xml",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276/res/values/strings.xml",
+      "category": "generated-java-manifest-r8-scope-or-build-receipt",
+      "size": 114,
+      "sha256": "9a0a519a2b96c9787d0d400fcfc3f5fc2ca88dafb9258032405ffa995d779201"
+    },
+    {
+      "path": "full/app-src/CameraStartup.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/CameraStartup.java",
+      "category": "isolated-app-source",
+      "size": 6737,
+      "sha256": "63f3e495c5d36ee4d980f859d2f4c8e0dfb17f39781be0db188ca34487cdd8b3"
+    },
+    {
+      "path": "full/app-src/EditorLeicaIdentity.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/EditorLeicaIdentity.java",
+      "category": "isolated-app-source",
+      "size": 1791,
+      "sha256": "a0314eb15eafa73246bec10bbe3f967efab328bba937d326218afcc7aa6609e6"
+    },
+    {
+      "path": "full/app-src/GalleryDiagnostics.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/GalleryDiagnostics.java",
+      "category": "isolated-app-source",
+      "size": 4545,
+      "sha256": "dbfeb78a3eea38b1af5015507ccdf0a7e546640e9a763782056c22c52fd9be60"
+    },
+    {
+      "path": "full/app-src/GalleryMomentEntry.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/GalleryMomentEntry.java",
+      "category": "isolated-app-source",
+      "size": 5827,
+      "sha256": "6c108ad187f3a91f3e37b8935fb6d408c9412be171eca72928dd7bce5f4d969d"
+    },
+    {
+      "path": "full/app-src/LegacyEntry.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/LegacyEntry.java",
+      "category": "isolated-app-source",
+      "size": 1117,
+      "sha256": "df45dae84677dfbb8c74126ef1e248b326bbaa9efd13276691eb467e19dfe902"
+    },
+    {
+      "path": "full/app-src/LeicaFlavor.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/LeicaFlavor.java",
+      "category": "isolated-app-source",
+      "size": 77380,
+      "sha256": "b41e578bc9929a4a775373d0c76b4b5e0d5428f4f64e3caaa45421400057be05"
+    },
+    {
+      "path": "full/app-src/M9NeutralCorrection.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/M9NeutralCorrection.java",
+      "category": "isolated-app-source",
+      "size": 25188,
+      "sha256": "71c3e0468a93791c5f63d00479a849ecfdcdcfb7cd9115781411b7a5649b9689"
+    },
+    {
+      "path": "full/app-src/M9NeutralPostprocess.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/M9NeutralPostprocess.java",
+      "category": "isolated-app-source",
+      "size": 9889,
+      "sha256": "2385caba3c66074450964010ee464fa410d1dc4a2eafd9c6c8cb6f6c4335355f"
+    },
+    {
+      "path": "full/app-src/ModernEntry.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/ModernEntry.java",
+      "category": "isolated-app-source",
+      "size": 1774,
+      "sha256": "ee40b2526eb9c5171fde0cb12cea3c40fd492788e9e9d0bf999be1e27f173e2f"
+    },
+    {
+      "path": "full/app-src/MomentActivation.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/MomentActivation.java",
+      "category": "isolated-app-source",
+      "size": 20639,
+      "sha256": "889c31d34013f61a898eaf43282461ae3e8b2d9f84e3478f9cdf18ff5d7841d6"
+    },
+    {
+      "path": "full/app-src/MomentLicense.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/MomentLicense.java",
+      "category": "isolated-app-source",
+      "size": 3195,
+      "sha256": "8ff7ae8ccea653046147394cad7e70038811835f3262c60b0f182043cca2a717"
+    },
+    {
+      "path": "full/app-src/MomentTrial.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/MomentTrial.java",
+      "category": "isolated-app-source",
+      "size": 3835,
+      "sha256": "0bab48278bccb4cec374a65b58762b1d2de3e9be540cdd49685b7f834176d3ef"
+    },
+    {
+      "path": "full/app-src/NativeControls.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/NativeControls.java",
+      "category": "isolated-app-source",
+      "size": 2384,
+      "sha256": "389dd89fee852b6b87d0b17ef8e6c1b9763cd6f968ead999b9fbae545b4c4301"
+    },
+    {
+      "path": "full/app-src/P.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/P.java",
+      "category": "isolated-app-source",
+      "size": 25040,
+      "sha256": "aa74521b76100595a141ccf965be2fb1f7162e57c0ccfbedb218a3ef94bbbaa1"
+    },
+    {
+      "path": "full/app-src/PortraitCompatibility.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/PortraitCompatibility.java",
+      "category": "isolated-app-source",
+      "size": 6533,
+      "sha256": "c58c7c68bec30a653693fed5440b6f9087fc0a818f5e45e7e4685e748241b860"
+    },
+    {
+      "path": "full/app-src/RearDevice.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/RearDevice.java",
+      "category": "isolated-app-source",
+      "size": 1120,
+      "sha256": "0753b90fc33f3dfbb17cb4e88579d4f82b78e4f2689baeb2ceddf6ba7960314a"
+    },
+    {
+      "path": "full/app-src/RearMenu.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/RearMenu.java",
+      "category": "isolated-app-source",
+      "size": 15272,
+      "sha256": "ca2caeba5c4c8c6af3cadc9e4e480123fae1a668d1283d2d4a36b56e7163066f"
+    },
+    {
+      "path": "full/app-src/branding/generate.swift",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/branding/generate.swift",
+      "category": "isolated-app-source",
+      "size": 4327,
+      "sha256": "3d5fb98a53aadc21c81f049d743fcb5bac15ba947116b18e6d4e7ec65ccdc185"
+    },
+    {
+      "path": "full/app-src/branding/leica-camera-icon.png",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/branding/leica-camera-icon.png",
+      "category": "isolated-app-source",
+      "size": 24849,
+      "sha256": "c0d3b32a732706a5e4d591a3e164be6da87afa70ef2bd8736741d9d076386bc7"
+    },
+    {
+      "path": "full/app-src/branding/leica-camera-icon.svg",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/branding/leica-camera-icon.svg",
+      "category": "isolated-app-source",
+      "size": 4633,
+      "sha256": "2c730bda2b297746d119b83d92f2f5ac4c4c102f4ab767c7b6726da30fdb96da"
+    },
+    {
+      "path": "full/app-src/branding/res/drawable/leica_legacy.xml",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/branding/res/drawable/leica_legacy.xml",
+      "category": "isolated-app-source",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "path": "full/app-src/branding/res/drawable/leica_mark.xml",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/branding/res/drawable/leica_mark.xml",
+      "category": "isolated-app-source",
+      "size": 4693,
+      "sha256": "72c2d1e735ea01e516ae49becd9f2fc0325057bb912fd31883bc74523f77e853"
+    },
+    {
+      "path": "full/app-src/branding/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/branding/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "category": "isolated-app-source",
+      "size": 246,
+      "sha256": "ed36ed0483295fedbda348ceb88e5fa35a35445a92860781386f85ad291e47d2"
+    },
+    {
+      "path": "full/app-src/branding/res/mipmap-anydpi/ic_launcher.xml",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/branding/res/mipmap-anydpi/ic_launcher.xml",
+      "category": "isolated-app-source",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "path": "full/app-src/branding/res/values/branding.xml",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/branding/res/values/branding.xml",
+      "category": "isolated-app-source",
+      "size": 63,
+      "sha256": "f0e2523017e0be9447412c5f83a13f1a27188a9ee003af599b69f1fd6cd8354f"
+    },
+    {
+      "path": "full/app-src/compat/Bridge.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/compat/Bridge.java",
+      "category": "isolated-app-source",
+      "size": 3030,
+      "sha256": "ab68606e4f6097527ddb97a44f4c48272f69c83c2ae56d1c31de606378d47863"
+    },
+    {
+      "path": "full/app-src/compat/HookBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/compat/HookBackend.java",
+      "category": "isolated-app-source",
+      "size": 393,
+      "sha256": "1895f10a9c57dc29a7899728480c2bc0eaec46fe321e10138e36901088fa31e0"
+    },
+    {
+      "path": "full/app-src/compat/IXposedHookLoadPackage.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/compat/IXposedHookLoadPackage.java",
+      "category": "isolated-app-source",
+      "size": 234,
+      "sha256": "1b9034b45352a726be65a29b94e5e80ce522e2fffafa8bac4368a38b6159fa84"
+    },
+    {
+      "path": "full/app-src/compat/LegacyBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/compat/LegacyBackend.java",
+      "category": "isolated-app-source",
+      "size": 4381,
+      "sha256": "a58168f6f66cc87f4691ab0b368b99e4117ed74307dab156d689c39edf33d4ab"
+    },
+    {
+      "path": "full/app-src/compat/ModernBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/compat/ModernBackend.java",
+      "category": "isolated-app-source",
+      "size": 6839,
+      "sha256": "fc56a45d50b3ade4aa1dc6d3d2768c18e94c5e5e2cba8e2f832ff89815576711"
+    },
+    {
+      "path": "full/app-src/compat/XC_MethodHook.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/compat/XC_MethodHook.java",
+      "category": "isolated-app-source",
+      "size": 4040,
+      "sha256": "67799f3212ba82ae57c9d8ed5e7217a5c3f185cb6ec7678af64f6fe3aa00c361"
+    },
+    {
+      "path": "full/app-src/compat/XC_MethodReplacement.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/compat/XC_MethodReplacement.java",
+      "category": "isolated-app-source",
+      "size": 756,
+      "sha256": "c8799542d809f6f5e62296f09de4bfb87dcbdcf7edff4467f3c22f80e7000964"
+    },
+    {
+      "path": "full/app-src/compat/XposedBridge.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/compat/XposedBridge.java",
+      "category": "isolated-app-source",
+      "size": 2862,
+      "sha256": "b268af171f8a12969a62520f73f67d5bd3536129de83295f5ee0a7ff7ca35408"
+    },
+    {
+      "path": "full/app-src/compat/XposedHelpers.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/compat/XposedHelpers.java",
+      "category": "isolated-app-source",
+      "size": 25342,
+      "sha256": "1d5ba942de887f1302f30389a78271ceae24f948aa835d4f07f9c08806c1c498"
+    },
+    {
+      "path": "full/app-src/compat/callbacks/XC_LoadPackage.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/compat/callbacks/XC_LoadPackage.java",
+      "category": "isolated-app-source",
+      "size": 503,
+      "sha256": "73d7202da7c909f16c958522ad96834596e13350010eca1fdda5828321b35b84"
+    },
+    {
+      "path": "full/app-src/local_only_variant.py",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-src/local_only_variant.py",
+      "category": "isolated-app-source",
+      "size": 6392,
+      "sha256": "7e08b02b0e86328a1853a564a03e6c87ec7958ee177a53c9c82bc8ea8886050b"
+    },
+    {
+      "path": "lite/app-src/CameraStartup.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/CameraStartup.java",
+      "category": "isolated-app-source",
+      "size": 6737,
+      "sha256": "63f3e495c5d36ee4d980f859d2f4c8e0dfb17f39781be0db188ca34487cdd8b3"
+    },
+    {
+      "path": "lite/app-src/LegacyEntry.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/LegacyEntry.java",
+      "category": "isolated-app-source",
+      "size": 1117,
+      "sha256": "df45dae84677dfbb8c74126ef1e248b326bbaa9efd13276691eb467e19dfe902"
+    },
+    {
+      "path": "lite/app-src/LeicaFlavor.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/LeicaFlavor.java",
+      "category": "isolated-app-source",
+      "size": 75664,
+      "sha256": "2b48e0ad44114d25f7a280c188a5f76fa726c6d0feac607dc5491e5ac39acf56"
+    },
+    {
+      "path": "lite/app-src/ModernEntry.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/ModernEntry.java",
+      "category": "isolated-app-source",
+      "size": 1774,
+      "sha256": "ee40b2526eb9c5171fde0cb12cea3c40fd492788e9e9d0bf999be1e27f173e2f"
+    },
+    {
+      "path": "lite/app-src/NativeControls.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/NativeControls.java",
+      "category": "isolated-app-source",
+      "size": 2384,
+      "sha256": "389dd89fee852b6b87d0b17ef8e6c1b9763cd6f968ead999b9fbae545b4c4301"
+    },
+    {
+      "path": "lite/app-src/P.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/P.java",
+      "category": "isolated-app-source",
+      "size": 8867,
+      "sha256": "90e872a7a65acb30268d3a18fe4f56e200d0c7afe714553ea8c1d6e0b3a89003"
+    },
+    {
+      "path": "lite/app-src/RearDevice.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/RearDevice.java",
+      "category": "isolated-app-source",
+      "size": 1120,
+      "sha256": "0753b90fc33f3dfbb17cb4e88579d4f82b78e4f2689baeb2ceddf6ba7960314a"
+    },
+    {
+      "path": "lite/app-src/RearMenu.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/RearMenu.java",
+      "category": "isolated-app-source",
+      "size": 15272,
+      "sha256": "ca2caeba5c4c8c6af3cadc9e4e480123fae1a668d1283d2d4a36b56e7163066f"
+    },
+    {
+      "path": "lite/app-src/branding/generate.swift",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/branding/generate.swift",
+      "category": "isolated-app-source",
+      "size": 4327,
+      "sha256": "3d5fb98a53aadc21c81f049d743fcb5bac15ba947116b18e6d4e7ec65ccdc185"
+    },
+    {
+      "path": "lite/app-src/branding/leica-camera-icon.png",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/branding/leica-camera-icon.png",
+      "category": "isolated-app-source",
+      "size": 24849,
+      "sha256": "c0d3b32a732706a5e4d591a3e164be6da87afa70ef2bd8736741d9d076386bc7"
+    },
+    {
+      "path": "lite/app-src/branding/leica-camera-icon.svg",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/branding/leica-camera-icon.svg",
+      "category": "isolated-app-source",
+      "size": 4633,
+      "sha256": "2c730bda2b297746d119b83d92f2f5ac4c4c102f4ab767c7b6726da30fdb96da"
+    },
+    {
+      "path": "lite/app-src/branding/res/drawable/leica_legacy.xml",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/branding/res/drawable/leica_legacy.xml",
+      "category": "isolated-app-source",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "path": "lite/app-src/branding/res/drawable/leica_mark.xml",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/branding/res/drawable/leica_mark.xml",
+      "category": "isolated-app-source",
+      "size": 4693,
+      "sha256": "72c2d1e735ea01e516ae49becd9f2fc0325057bb912fd31883bc74523f77e853"
+    },
+    {
+      "path": "lite/app-src/branding/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/branding/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "category": "isolated-app-source",
+      "size": 246,
+      "sha256": "ed36ed0483295fedbda348ceb88e5fa35a35445a92860781386f85ad291e47d2"
+    },
+    {
+      "path": "lite/app-src/branding/res/mipmap-anydpi/ic_launcher.xml",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/branding/res/mipmap-anydpi/ic_launcher.xml",
+      "category": "isolated-app-source",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "path": "lite/app-src/branding/res/values/branding.xml",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/branding/res/values/branding.xml",
+      "category": "isolated-app-source",
+      "size": 63,
+      "sha256": "f0e2523017e0be9447412c5f83a13f1a27188a9ee003af599b69f1fd6cd8354f"
+    },
+    {
+      "path": "lite/app-src/compat/Bridge.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/compat/Bridge.java",
+      "category": "isolated-app-source",
+      "size": 2920,
+      "sha256": "a6a1efff4e9766db1a4d0bdd2edfd924476a391d3741ee589a5f765922c18a33"
+    },
+    {
+      "path": "lite/app-src/compat/HookBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/compat/HookBackend.java",
+      "category": "isolated-app-source",
+      "size": 393,
+      "sha256": "1895f10a9c57dc29a7899728480c2bc0eaec46fe321e10138e36901088fa31e0"
+    },
+    {
+      "path": "lite/app-src/compat/IXposedHookLoadPackage.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/compat/IXposedHookLoadPackage.java",
+      "category": "isolated-app-source",
+      "size": 234,
+      "sha256": "1b9034b45352a726be65a29b94e5e80ce522e2fffafa8bac4368a38b6159fa84"
+    },
+    {
+      "path": "lite/app-src/compat/LegacyBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/compat/LegacyBackend.java",
+      "category": "isolated-app-source",
+      "size": 4381,
+      "sha256": "a58168f6f66cc87f4691ab0b368b99e4117ed74307dab156d689c39edf33d4ab"
+    },
+    {
+      "path": "lite/app-src/compat/ModernBackend.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/compat/ModernBackend.java",
+      "category": "isolated-app-source",
+      "size": 6839,
+      "sha256": "fc56a45d50b3ade4aa1dc6d3d2768c18e94c5e5e2cba8e2f832ff89815576711"
+    },
+    {
+      "path": "lite/app-src/compat/XC_MethodHook.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/compat/XC_MethodHook.java",
+      "category": "isolated-app-source",
+      "size": 4040,
+      "sha256": "67799f3212ba82ae57c9d8ed5e7217a5c3f185cb6ec7678af64f6fe3aa00c361"
+    },
+    {
+      "path": "lite/app-src/compat/XC_MethodReplacement.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/compat/XC_MethodReplacement.java",
+      "category": "isolated-app-source",
+      "size": 756,
+      "sha256": "c8799542d809f6f5e62296f09de4bfb87dcbdcf7edff4467f3c22f80e7000964"
+    },
+    {
+      "path": "lite/app-src/compat/XposedBridge.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/compat/XposedBridge.java",
+      "category": "isolated-app-source",
+      "size": 2862,
+      "sha256": "b268af171f8a12969a62520f73f67d5bd3536129de83295f5ee0a7ff7ca35408"
+    },
+    {
+      "path": "lite/app-src/compat/XposedHelpers.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/compat/XposedHelpers.java",
+      "category": "isolated-app-source",
+      "size": 25342,
+      "sha256": "1d5ba942de887f1302f30389a78271ceae24f948aa835d4f07f9c08806c1c498"
+    },
+    {
+      "path": "lite/app-src/compat/callbacks/XC_LoadPackage.java",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite-src/compat/callbacks/XC_LoadPackage.java",
+      "category": "isolated-app-source",
+      "size": 503,
+      "sha256": "73d7202da7c909f16c958522ad96834596e13350010eca1fdda5828321b35b84"
+    },
+    {
+      "path": "module-source/full275/README.md",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/README.md",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 656,
+      "sha256": "abc9d7c559c1580be3f594627390203f61f4178c920293e404ec6c859da583b8"
+    },
+    {
+      "path": "module-source/full275/action.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/action.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 1140,
+      "sha256": "d75a25683243cfa3a24687819745e18544cc9256aaf5140209795bf0f79305d8"
+    },
+    {
+      "path": "module-source/full275/camera-install.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/camera-install.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 5391,
+      "sha256": "4f3c55a05705c666b1ba95609f83e7d1cb2035c3e2f902b76e0a9e6708dda2d1"
+    },
+    {
+      "path": "module-source/full275/customize.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/customize.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 5410,
+      "sha256": "4552623043645de062c373b7e55b4ae10370bf0fa845d7052a5f6c911953c2ab"
+    },
+    {
+      "path": "module-source/full275/diagnostics.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/diagnostics.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 9932,
+      "sha256": "ad3ecd7b6c9c86f85fb022e15bfb051e01e9545257496c3e8e06306f5028f03f"
+    },
+    {
+      "path": "module-source/full275/editor-install.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/editor-install.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7360,
+      "sha256": "31e2ec1798495657b3f54885907a3be0b21d94268af6760370c6ad31e7b7153c"
+    },
+    {
+      "path": "module-source/full275/harbo/harbo_sr_config.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/harbo/harbo_sr_config.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 72325,
+      "sha256": "a2be1f124b95c3af028f353d53557c669b64123e26eee828ef8b73de4a44e85f"
+    },
+    {
+      "path": "module-source/full275/module.prop",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/module.prop",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 201,
+      "sha256": "ebc76a94d062c1657a45448e7e55aa8cd8ef628c6b289bf4c98ed13624d6d72c"
+    },
+    {
+      "path": "module-source/full275/platform.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/platform.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3057,
+      "sha256": "933581e83d98fae2ff836ae42b67a15af6670e7b51309e25a65051d9c85b22a8"
+    },
+    {
+      "path": "module-source/full275/post-fs-data.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/post-fs-data.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 1165,
+      "sha256": "2f7b77217a4ae51eaecdec4c2b4098dc7ec0ab80f0664b065f055b1b95e98e92"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/cfa-coverage.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/cfa-coverage.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 12460,
+      "sha256": "aa0a506e866a11f3538299fd7e80a9048f7f6804418359d109ea088a49a69c30"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "dfc7fb4dd0070ac2c8e70d414299468cccb2331bcce5c8343e24405b0ad7ee12"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 533,
+      "sha256": "16a0492ddd100728ed154b130f564d15eefd6e9f6d9be72d651ad0c9fe99645a"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "a59e0b5c31212d6959e2aa8a6ec39f2fffe1c2bc7db545ddea323fa64e041c81"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45369,
+      "sha256": "9111d7d1054eca36b4815b36c97dcdab93aebdd07054929dc19cc9eab15c6a4f"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53832,
+      "sha256": "f00b064e84abcffca38ffc656a6f80a1b8197afc9568b3e13155c44921a1c825"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 270816,
+      "sha256": "03a06510f93696d84fbcd096bb08491d9082a30b86c9009e8b08f55ba6ed673c"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 27629,
+      "sha256": "8db155e2150a5c6d5990f7d81dd98281cb68e29fc45b51782950288a1effcd70"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53786,
+      "sha256": "2a29bdf96ebd41d47f926678013ac7d4d347765d1bf65664c0af31548733893c"
+    },
+    {
+      "path": "module-source/full275/profiles/myron-os4040/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/myron-os4040/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 87999,
+      "sha256": "ca7d6c27f3f6c13e85d357c478fd1a34904714a73f9303fd714cd2e6192e2bd7"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "5bd379f212b28a7fc2b87e28b7887a159565be68ee5f5079cb008af99924df6c"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 214,
+      "sha256": "521838e39fd5249487e4ec677e5fc2732e63b934c021074d25f5d7793a6920b9"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45405,
+      "sha256": "e89535b584916e9385f9be0dc54b201cbda4c1e1f0dc049f247acc7708fb76d6"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53850,
+      "sha256": "2288b235a292b6b770f4004b25ed0790cee577916d341e2422aa550377887d64"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 257874,
+      "sha256": "11e589070aba5d1da03e2e885bc88d1b2c86538ced24ef217a029134a9bff1e8"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 17432,
+      "sha256": "ad18552c8c9ce3e816895fecf06865b9d53ea2998c6dd12823f9728a1a32c9fa"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 55611,
+      "sha256": "cbd4777e10c83f4ec58f05af0f5a629ebc5dfd8052e9c30cf22754941390a655"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora-os4020/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora-os4020/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 34206,
+      "sha256": "7a1ccfa1b93578b4cc033a9cbd606393b25480e879cb53b448c8822b43f237e4"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "484e6660ea1713b6c3887a2c63669984587ffc9791ad2392e32e13353f28a6b7"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 44825,
+      "sha256": "6cae3c4184113e06691121a32bb5aef19277a20920ec6da43324235963649a31"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53356,
+      "sha256": "a2b79f371267ed020b3aa422bd9879e2600719622a20697362d6f95568b335ce"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 271136,
+      "sha256": "a07fdcf1281d2f3d1a5748b00445e748891a7b27130e253b82cec02387a61296"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 13158,
+      "sha256": "6afb883163aef67365c1e356e5bc2655d52b862fb33c1b36fabe4973f52c1373"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 55611,
+      "sha256": "ac6fbcf6feef7727c75eafe1eca77b281d1acd05a6211e0644e5cd0b8c89569e"
+    },
+    {
+      "path": "module-source/full275/profiles/pandora/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pandora/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 1511,
+      "sha256": "a1b9d70ca947fe0dcea80278aed037bd1f8b81a843d63c2e8910d18629cb87cd"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/cfa-coverage.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/cfa-coverage.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 15570,
+      "sha256": "34fdff67e621d19e987de6fa5ab161fdd784e00c83cf4c767bc218ce8db5c130"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "f27f5954c8031afee228933c8454813117e0332a9f4bfd6011c618a0e6163e0a"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 215,
+      "sha256": "1143eee8a267cbe8064b0c384b5cb9d0a4c048105d22bd28aa95cd98467bbdb5"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45415,
+      "sha256": "8004762844440970bcdba4d531eb72f5eeca911d8866112bb23fb81de4844b78"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53855,
+      "sha256": "a33f971c139d53708224b2d4427b4b833c3b12557a2730678d1d7e028d6f45be"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 270871,
+      "sha256": "a7e7c28fce5b8eb912c890c671413e45466cce084262584b4acecd77aafcc6d9"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 28821,
+      "sha256": "a154748deae16e0b3b07fb452faa6e5955e06ef50a5fc820ee6db7001442dd28"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 55799,
+      "sha256": "890b73fcb6ce214841b023cb898efed65ddff2f8f541ee7b9f73c29e8ebf9343"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle-os4020/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle-os4020/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 34234,
+      "sha256": "3c382dbc4a937bfa3ebd3760632f2e7187edebddc212a963f49d87a0fd1b6f95"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "61bb35005679882a5758321165f5a895debaef2b8b1a85ab5bc8d7823a5af960"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 242,
+      "sha256": "c147621cf2388e35a3b4aab24979384961ec5899574402cbceb9b8fe0a7013f7"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45415,
+      "sha256": "1b417e55d886847d1c8a966e8c4c0001075ee3987eefd67a1734342589b6cb00"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53855,
+      "sha256": "d6833a1c4aa22f7bc728aba2d46ea43e59d14126ba735cc85dd447c2ea791a1b"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 271205,
+      "sha256": "7ce9d8cfa32aea07f23cf83c1fa9ad77f6c9421f3bd0b662abd8802271f7c85c"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 13846,
+      "sha256": "77c4df2c03760a2716c99fd5c05f63399b66124c498966426128c170e0cb94a9"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 55799,
+      "sha256": "f83bd8b3419a3641c6e63a524095eb4ef12db46a05037515f33880ff9ba33c3b"
+    },
+    {
+      "path": "module-source/full275/profiles/popsicle/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/popsicle/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 34234,
+      "sha256": "9f24651a3c43132e13a974d756a9252ffb0324f722db1a781b5d0a03bd9b6888"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/cfa-coverage.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/cfa-coverage.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 12512,
+      "sha256": "954b9362718dbb167af169aa9c048194c642ec4f3fa233454554f61df9b92b8e"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "3a135df3cfe2e361dcfa6090c35fc8c1ab47829473194856ccdcaf392334cb0c"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 214,
+      "sha256": "ce0dba2993b7b294ac27e63fa2f47868ac8e5e4b23e7e9b93c3ece46e687b258"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45462,
+      "sha256": "f08014a41ede222dc2a722da3b8e699405175f8d887e61237d60dda6d6a96673"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53879,
+      "sha256": "a63efbd45cc51e88e6cc93c886b9cd18209ec1240f41871b13205b742e4c8b3b"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 270942,
+      "sha256": "74816b442e993bf15e47dac3bbcde09e72db2ced336d57507a6376de90d38819"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 23599,
+      "sha256": "315127e2073c9b2701b41e10696c577a7230f023895823ced1877d5a08a179c3"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 54224,
+      "sha256": "dcb24ebb8c54a2861388784ac55214b4582678ee70050e262ec48c25cc217fde"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4020/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4020/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 35047,
+      "sha256": "4955ad78775b4dea423244b3b3b452a9ac787c6010a806c876e73b4c04bd83bd"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/cfa-coverage.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/cfa-coverage.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 12778,
+      "sha256": "2dc82af24923af3ee8c2e13b00614067c91e941809706179edde6a4ea63500c9"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "58b8b74d63de2677fcbcbcf465cd1407cf4a75dc83dc6d049de7ea4c2154498e"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 214,
+      "sha256": "88dd61b75b088339c94f71e92559b92a0698af2d2055b1fd9fc14383c298a018"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45462,
+      "sha256": "e8fc0bf60b80dd5da748189605b0c38791f479cd7248a550f248b67235f62f66"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53879,
+      "sha256": "ce67f7c054582a54e7c9e7cfe24733015e68639c86a92fa0a3ca3f296b0dbc4f"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 271339,
+      "sha256": "e490c18218abb3b7187b6a9ac50ae12e810a9df345b6b9f527ebd88c2644e08a"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 23846,
+      "sha256": "9025f5ba708bb105d74130fe685fd9a02103a5fdaa4456f0640fe3ddfdbd8995"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 54224,
+      "sha256": "608460963fa2b22d466b8106cca804e8fdd81c8d76d2930c10502262bae1ec3a"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding-os4040/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding-os4040/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 88769,
+      "sha256": "e30e957d9b5a064e8f3df08fda1bbe270a3c9c9fdaa1e5c5f644956654e480b7"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "ebda8e8d14e1df92fc3440298465f6f0a544813b352a5bb829eebf4c8c7417ac"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 241,
+      "sha256": "c581d928bf141ba50651991cd2a51c2592f5156fbbf9e4f8a95d45c80341e907"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45462,
+      "sha256": "8e54d0eabc9136b47ee1da3d76fda48e106cb89833f9548335aeb6666a34f767"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53879,
+      "sha256": "f8f2a559b9feb39bc3c746576d49cdee5f13e84c6b008603545d176dd4c5f309"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 271264,
+      "sha256": "dd693b42f8c3e3482fdede4e87df1df18b5c2c8f143bcd2fb05cad359a95198a"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 54224,
+      "sha256": "ad49023f9e7bc11232e4663244c4ed7489a499c5616e661d8d8e5609b91902e5"
+    },
+    {
+      "path": "module-source/full275/profiles/pudding/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/profiles/pudding/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 35047,
+      "sha256": "b52afb9a0e88b5de492f972883e1b725bda76ca6265c8734d7c97a6eff559fc0"
+    },
+    {
+      "path": "module-source/full275/root-runtime.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/root-runtime.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 1730,
+      "sha256": "c0930477b1878711e8daf1b59b44d9db7a63022190a4f4fd31bf7f0163bd6b0b"
+    },
+    {
+      "path": "module-source/full275/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+    },
+    {
+      "path": "module-source/full275/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 44825,
+      "sha256": "6cae3c4184113e06691121a32bb5aef19277a20920ec6da43324235963649a31"
+    },
+    {
+      "path": "module-source/full275/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/full275/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/full275/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/full275/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53356,
+      "sha256": "a2b79f371267ed020b3aa422bd9879e2600719622a20697362d6f95568b335ce"
+    },
+    {
+      "path": "module-source/full275/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 271136,
+      "sha256": "a07fdcf1281d2f3d1a5748b00445e748891a7b27130e253b82cec02387a61296"
+    },
+    {
+      "path": "module-source/full275/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/full275/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 13158,
+      "sha256": "6afb883163aef67365c1e356e5bc2655d52b862fb33c1b36fabe4973f52c1373"
+    },
+    {
+      "path": "module-source/full275/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/full275/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/full275/service.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/service.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 20181,
+      "sha256": "ce85677fc9b13940e6585c1c4492e60fd505b81a2a67027e889a06daf001456c"
+    },
+    {
+      "path": "module-source/full275/session.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/session.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 11061,
+      "sha256": "aa2fb2c643e8fbc188e12e185b56f626518659239a3fcc319c09198268896668"
+    },
+    {
+      "path": "module-source/full275/skip_mount",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/skip_mount",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "module-source/full275/source-scripts.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/source-scripts.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 4914,
+      "sha256": "eb7121bb9e47940ab183a692152c54dda88d88f9aee168339b933002ea87d022"
+    },
+    {
+      "path": "module-source/full275/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 55611,
+      "sha256": "ac6fbcf6feef7727c75eafe1eca77b281d1acd05a6211e0644e5cd0b8c89569e"
+    },
+    {
+      "path": "module-source/full275/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 1511,
+      "sha256": "a1b9d70ca947fe0dcea80278aed037bd1f8b81a843d63c2e8910d18629cb87cd"
+    },
+    {
+      "path": "module-source/full275/uninstall.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package275-candidate/module/uninstall.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 4497,
+      "sha256": "ba2070b8c56c73a64ccb775000f3271bd30adae007cbbb574d8e440c156ec663"
+    },
+    {
+      "path": "module-source/lite276/README.md",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/README.md",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 536,
+      "sha256": "ca2d280bf7181ebc0aa5e5197b52aa5685fea3d59c4f38041d4951de245dea95"
+    },
+    {
+      "path": "module-source/lite276/action.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/action.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 765,
+      "sha256": "6395a0c98354f71f8e9f78fa9e7863d9044da4bd628430ed687a7c53f069c058"
+    },
+    {
+      "path": "module-source/lite276/camera-install.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/camera-install.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 5391,
+      "sha256": "4f3c55a05705c666b1ba95609f83e7d1cb2035c3e2f902b76e0a9e6708dda2d1"
+    },
+    {
+      "path": "module-source/lite276/customize.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/customize.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 5050,
+      "sha256": "3a15f61a59464ce889de9d5c0041e4d41e05215a1e294aafcffe940c88401ef6"
+    },
+    {
+      "path": "module-source/lite276/diagnostics.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/diagnostics.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7133,
+      "sha256": "b64c256a52a49199f5ac7a5222d39d2b31253f44cc22d9571b714fb4cc7671a5"
+    },
+    {
+      "path": "module-source/lite276/harbo/harbo_sr_config.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/harbo/harbo_sr_config.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 72325,
+      "sha256": "a2be1f124b95c3af028f353d53557c669b64123e26eee828ef8b73de4a44e85f"
+    },
+    {
+      "path": "module-source/lite276/module.prop",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/module.prop",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 196,
+      "sha256": "80e7073adac07c6c6fe9ab4bb83a18eaca1153e36582ce986e6349c86d26d0de"
+    },
+    {
+      "path": "module-source/lite276/platform.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/platform.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3057,
+      "sha256": "933581e83d98fae2ff836ae42b67a15af6670e7b51309e25a65051d9c85b22a8"
+    },
+    {
+      "path": "module-source/lite276/post-fs-data.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/post-fs-data.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 1165,
+      "sha256": "2f7b77217a4ae51eaecdec4c2b4098dc7ec0ab80f0664b065f055b1b95e98e92"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/cfa-coverage.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/cfa-coverage.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 12460,
+      "sha256": "aa0a506e866a11f3538299fd7e80a9048f7f6804418359d109ea088a49a69c30"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "dfc7fb4dd0070ac2c8e70d414299468cccb2331bcce5c8343e24405b0ad7ee12"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 533,
+      "sha256": "16a0492ddd100728ed154b130f564d15eefd6e9f6d9be72d651ad0c9fe99645a"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "a59e0b5c31212d6959e2aa8a6ec39f2fffe1c2bc7db545ddea323fa64e041c81"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45369,
+      "sha256": "9111d7d1054eca36b4815b36c97dcdab93aebdd07054929dc19cc9eab15c6a4f"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53832,
+      "sha256": "f00b064e84abcffca38ffc656a6f80a1b8197afc9568b3e13155c44921a1c825"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 270816,
+      "sha256": "03a06510f93696d84fbcd096bb08491d9082a30b86c9009e8b08f55ba6ed673c"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 27629,
+      "sha256": "8db155e2150a5c6d5990f7d81dd98281cb68e29fc45b51782950288a1effcd70"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53786,
+      "sha256": "2a29bdf96ebd41d47f926678013ac7d4d347765d1bf65664c0af31548733893c"
+    },
+    {
+      "path": "module-source/lite276/profiles/myron-os4040/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/myron-os4040/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 87999,
+      "sha256": "ca7d6c27f3f6c13e85d357c478fd1a34904714a73f9303fd714cd2e6192e2bd7"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "5bd379f212b28a7fc2b87e28b7887a159565be68ee5f5079cb008af99924df6c"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 214,
+      "sha256": "521838e39fd5249487e4ec677e5fc2732e63b934c021074d25f5d7793a6920b9"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45405,
+      "sha256": "e89535b584916e9385f9be0dc54b201cbda4c1e1f0dc049f247acc7708fb76d6"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53850,
+      "sha256": "2288b235a292b6b770f4004b25ed0790cee577916d341e2422aa550377887d64"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 257874,
+      "sha256": "11e589070aba5d1da03e2e885bc88d1b2c86538ced24ef217a029134a9bff1e8"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 17432,
+      "sha256": "ad18552c8c9ce3e816895fecf06865b9d53ea2998c6dd12823f9728a1a32c9fa"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 55611,
+      "sha256": "cbd4777e10c83f4ec58f05af0f5a629ebc5dfd8052e9c30cf22754941390a655"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora-os4020/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora-os4020/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 34206,
+      "sha256": "7a1ccfa1b93578b4cc033a9cbd606393b25480e879cb53b448c8822b43f237e4"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "484e6660ea1713b6c3887a2c63669984587ffc9791ad2392e32e13353f28a6b7"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 44825,
+      "sha256": "6cae3c4184113e06691121a32bb5aef19277a20920ec6da43324235963649a31"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53356,
+      "sha256": "a2b79f371267ed020b3aa422bd9879e2600719622a20697362d6f95568b335ce"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 271136,
+      "sha256": "a07fdcf1281d2f3d1a5748b00445e748891a7b27130e253b82cec02387a61296"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 13158,
+      "sha256": "6afb883163aef67365c1e356e5bc2655d52b862fb33c1b36fabe4973f52c1373"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 55611,
+      "sha256": "ac6fbcf6feef7727c75eafe1eca77b281d1acd05a6211e0644e5cd0b8c89569e"
+    },
+    {
+      "path": "module-source/lite276/profiles/pandora/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pandora/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 1511,
+      "sha256": "a1b9d70ca947fe0dcea80278aed037bd1f8b81a843d63c2e8910d18629cb87cd"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/cfa-coverage.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/cfa-coverage.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 15570,
+      "sha256": "34fdff67e621d19e987de6fa5ab161fdd784e00c83cf4c767bc218ce8db5c130"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "f27f5954c8031afee228933c8454813117e0332a9f4bfd6011c618a0e6163e0a"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 215,
+      "sha256": "1143eee8a267cbe8064b0c384b5cb9d0a4c048105d22bd28aa95cd98467bbdb5"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45415,
+      "sha256": "8004762844440970bcdba4d531eb72f5eeca911d8866112bb23fb81de4844b78"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53855,
+      "sha256": "a33f971c139d53708224b2d4427b4b833c3b12557a2730678d1d7e028d6f45be"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 270871,
+      "sha256": "a7e7c28fce5b8eb912c890c671413e45466cce084262584b4acecd77aafcc6d9"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 28821,
+      "sha256": "a154748deae16e0b3b07fb452faa6e5955e06ef50a5fc820ee6db7001442dd28"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 55799,
+      "sha256": "890b73fcb6ce214841b023cb898efed65ddff2f8f541ee7b9f73c29e8ebf9343"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle-os4020/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle-os4020/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 34234,
+      "sha256": "3c382dbc4a937bfa3ebd3760632f2e7187edebddc212a963f49d87a0fd1b6f95"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "61bb35005679882a5758321165f5a895debaef2b8b1a85ab5bc8d7823a5af960"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 242,
+      "sha256": "c147621cf2388e35a3b4aab24979384961ec5899574402cbceb9b8fe0a7013f7"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45415,
+      "sha256": "1b417e55d886847d1c8a966e8c4c0001075ee3987eefd67a1734342589b6cb00"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53855,
+      "sha256": "d6833a1c4aa22f7bc728aba2d46ea43e59d14126ba735cc85dd447c2ea791a1b"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 271205,
+      "sha256": "7ce9d8cfa32aea07f23cf83c1fa9ad77f6c9421f3bd0b662abd8802271f7c85c"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 13846,
+      "sha256": "77c4df2c03760a2716c99fd5c05f63399b66124c498966426128c170e0cb94a9"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 55799,
+      "sha256": "f83bd8b3419a3641c6e63a524095eb4ef12db46a05037515f33880ff9ba33c3b"
+    },
+    {
+      "path": "module-source/lite276/profiles/popsicle/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/popsicle/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 34234,
+      "sha256": "9f24651a3c43132e13a974d756a9252ffb0324f722db1a781b5d0a03bd9b6888"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/cfa-coverage.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/cfa-coverage.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 12512,
+      "sha256": "954b9362718dbb167af169aa9c048194c642ec4f3fa233454554f61df9b92b8e"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "3a135df3cfe2e361dcfa6090c35fc8c1ab47829473194856ccdcaf392334cb0c"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 214,
+      "sha256": "ce0dba2993b7b294ac27e63fa2f47868ac8e5e4b23e7e9b93c3ece46e687b258"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45462,
+      "sha256": "f08014a41ede222dc2a722da3b8e699405175f8d887e61237d60dda6d6a96673"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53879,
+      "sha256": "a63efbd45cc51e88e6cc93c886b9cd18209ec1240f41871b13205b742e4c8b3b"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 270942,
+      "sha256": "74816b442e993bf15e47dac3bbcde09e72db2ced336d57507a6376de90d38819"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 23599,
+      "sha256": "315127e2073c9b2701b41e10696c577a7230f023895823ced1877d5a08a179c3"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 54224,
+      "sha256": "dcb24ebb8c54a2861388784ac55214b4582678ee70050e262ec48c25cc217fde"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4020/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4020/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 35047,
+      "sha256": "4955ad78775b4dea423244b3b3b452a9ac787c6010a806c876e73b4c04bd83bd"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/cfa-coverage.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/cfa-coverage.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 12778,
+      "sha256": "2dc82af24923af3ee8c2e13b00614067c91e941809706179edde6a4ea63500c9"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "58b8b74d63de2677fcbcbcf465cd1407cf4a75dc83dc6d049de7ea4c2154498e"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 214,
+      "sha256": "88dd61b75b088339c94f71e92559b92a0698af2d2055b1fd9fc14383c298a018"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45462,
+      "sha256": "e8fc0bf60b80dd5da748189605b0c38791f479cd7248a550f248b67235f62f66"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53879,
+      "sha256": "ce67f7c054582a54e7c9e7cfe24733015e68639c86a92fa0a3ca3f296b0dbc4f"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 271339,
+      "sha256": "e490c18218abb3b7187b6a9ac50ae12e810a9df345b6b9f527ebd88c2644e08a"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 23846,
+      "sha256": "9025f5ba708bb105d74130fe685fd9a02103a5fdaa4456f0640fe3ddfdbd8995"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 54224,
+      "sha256": "608460963fa2b22d466b8106cca804e8fdd81c8d76d2930c10502262bae1ec3a"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding-os4040/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding-os4040/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 88769,
+      "sha256": "e30e957d9b5a064e8f3df08fda1bbe270a3c9c9fdaa1e5c5f644956654e480b7"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/core.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/core.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 65,
+      "sha256": "ebda8e8d14e1df92fc3440298465f6f0a544813b352a5bb829eebf4c8c7417ac"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/profile.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/profile.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 241,
+      "sha256": "c581d928bf141ba50651991cd2a51c2592f5156fbbf9e4f8a95d45c80341e907"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 45462,
+      "sha256": "8e54d0eabc9136b47ee1da3d76fda48e106cb89833f9548335aeb6666a34f767"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53879,
+      "sha256": "f8f2a559b9feb39bc3c746576d49cdee5f13e84c6b008603545d176dd4c5f309"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 271264,
+      "sha256": "dd693b42f8c3e3482fdede4e87df1df18b5c2c8f143bcd2fb05cad359a95198a"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 54224,
+      "sha256": "ad49023f9e7bc11232e4663244c4ed7489a499c5616e661d8d8e5609b91902e5"
+    },
+    {
+      "path": "module-source/lite276/profiles/pudding/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/profiles/pudding/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 35047,
+      "sha256": "b52afb9a0e88b5de492f972883e1b725bda76ca6265c8734d7c97a6eff559fc0"
+    },
+    {
+      "path": "module-source/lite276/root-runtime.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/root-runtime.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 1730,
+      "sha256": "c0930477b1878711e8daf1b59b44d9db7a63022190a4f4fd31bf7f0163bd6b0b"
+    },
+    {
+      "path": "module-source/lite276/scripts/aec-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/aec-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 7910,
+      "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+    },
+    {
+      "path": "module-source/lite276/scripts/awb-live.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/awb-live.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 44825,
+      "sha256": "6cae3c4184113e06691121a32bb5aef19277a20920ec6da43324235963649a31"
+    },
+    {
+      "path": "module-source/lite276/scripts/awb-loader.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/awb-loader.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 10125,
+      "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+    },
+    {
+      "path": "module-source/lite276/scripts/awb-ready.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/awb-ready.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 819,
+      "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+    },
+    {
+      "path": "module-source/lite276/scripts/color-diagnostics.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/color-diagnostics.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3526,
+      "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+    },
+    {
+      "path": "module-source/lite276/scripts/field.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/field.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 53356,
+      "sha256": "a2b79f371267ed020b3aa422bd9879e2600719622a20697362d6f95568b335ce"
+    },
+    {
+      "path": "module-source/lite276/scripts/native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/native.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 271136,
+      "sha256": "a07fdcf1281d2f3d1a5748b00445e748891a7b27130e253b82cec02387a61296"
+    },
+    {
+      "path": "module-source/lite276/scripts/prime.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/prime.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 48,
+      "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+    },
+    {
+      "path": "module-source/lite276/scripts/raw-cfa.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/raw-cfa.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 13158,
+      "sha256": "6afb883163aef67365c1e356e5bc2655d52b862fb33c1b36fabe4973f52c1373"
+    },
+    {
+      "path": "module-source/lite276/scripts/readonly.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/readonly.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 630,
+      "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+    },
+    {
+      "path": "module-source/lite276/scripts/tele-awb.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/scripts/tele-awb.js",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 3200,
+      "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+    },
+    {
+      "path": "module-source/lite276/service.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/service.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 11232,
+      "sha256": "5886ad1cd76070b9b7f701ecf4c47c7b8b07f13c4ea3e0f5dfbe998f5fa7c23d"
+    },
+    {
+      "path": "module-source/lite276/session.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/session.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 11061,
+      "sha256": "aa2fb2c643e8fbc188e12e185b56f626518659239a3fcc319c09198268896668"
+    },
+    {
+      "path": "module-source/lite276/skip_mount",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/skip_mount",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "module-source/lite276/source-scripts.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/source-scripts.json",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 4914,
+      "sha256": "eb7121bb9e47940ab183a692152c54dda88d88f9aee168339b933002ea87d022"
+    },
+    {
+      "path": "module-source/lite276/stock-config.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/stock-config.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 55611,
+      "sha256": "ac6fbcf6feef7727c75eafe1eca77b281d1acd05a6211e0644e5cd0b8c89569e"
+    },
+    {
+      "path": "module-source/lite276/stock-native.sha256",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/stock-native.sha256",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 1511,
+      "sha256": "a1b9d70ca947fe0dcea80278aed037bd1f8b81a843d63c2e8910d18629cb87cd"
+    },
+    {
+      "path": "module-source/lite276/uninstall.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/package276-candidate/module/uninstall.sh",
+      "category": "final-module-text-script-or-profile-config",
+      "size": 4497,
+      "sha256": "ba2070b8c56c73a64ccb775000f3271bd30adae007cbbb574d8e440c156ec663"
+    },
+    {
+      "path": "recipes/build_release.py",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/build_release.py",
+      "category": "host-build-or-transform-recipe",
+      "size": 27106,
+      "sha256": "80c44730a663b59e001bad1b2e1f8d7be191c4fb616b08b1965d96a0a1f0f438"
+    },
+    {
+      "path": "recipes/dependencies/build237.py",
+      "source": "/Volumes/d/18pm_camera/work/compat234-20261019/build237.py",
+      "category": "host-build-or-transform-recipe",
+      "size": 13306,
+      "sha256": "23053145fd3dd64331399b1024d8b069ce72165c04662a1eca44ebbc4338bb16"
+    },
+    {
+      "path": "recipes/dependencies/local_only_variant.py",
+      "source": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/app-src267/local_only_variant.py",
+      "category": "host-build-or-transform-recipe",
+      "size": 6392,
+      "sha256": "7e08b02b0e86328a1853a564a03e6c87ec7958ee177a53c9c82bc8ea8886050b"
+    },
+    {
+      "path": "recipes/finalize_candidate_package.py",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/finalize_candidate_package.py",
+      "category": "host-build-or-transform-recipe",
+      "size": 26640,
+      "sha256": "db9f929b5b15b90a112afd839a7b08f44946f285d1cf209b4e6a38f1f4ec2024"
+    },
+    {
+      "path": "recipes/native/harbo-relocation-candidate-receipt.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/native-split-candidate/harbo-relocation-candidate-receipt.json",
+      "category": "host-build-or-transform-recipe",
+      "size": 12315,
+      "sha256": "8c150663270c5b0e88c12d0db099d7d8fb48aa1486259cd4aa18a587e71d52f7"
+    },
+    {
+      "path": "recipes/native/harbo-relocation-candidate.md",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/native-split-candidate/harbo-relocation-candidate.md",
+      "category": "host-build-or-transform-recipe",
+      "size": 1948,
+      "sha256": "363bdf802235f687004d8eb6b0ff44130eabc63eb4994af797eb308b82169b66"
+    },
+    {
+      "path": "recipes/native/inspect_harbo_paths.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/native-split-candidate/inspect_harbo_paths.js",
+      "category": "host-build-or-transform-recipe",
+      "size": 6037,
+      "sha256": "582586ce896065b80d98e8d385a18b294337299873cf0fed9384ec1aeb54b1bd"
+    },
+    {
+      "path": "recipes/native/make_harbo_relocation_candidate.py",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/native-split-candidate/make_harbo_relocation_candidate.py",
+      "category": "host-build-or-transform-recipe",
+      "size": 13967,
+      "sha256": "6e66ea6cbcc2d2a98295eeefbe3cfe5db70b3cb85a66ee7ef614e30c3ea47489"
+    },
+    {
+      "path": "recipes/native/pandora-os4020-native.js",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/native-split-candidate/pandora-os4020-native.js",
+      "category": "host-build-or-transform-recipe",
+      "size": 257874,
+      "sha256": "11e589070aba5d1da03e2e885bc88d1b2c86538ced24ef217a029134a9bff1e8"
+    },
+    {
+      "path": "recipes/native/prepare_sr_service_candidate.py",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/sr-service-candidate/prepare_sr_service_candidate.py",
+      "category": "host-build-or-transform-recipe",
+      "size": 10078,
+      "sha256": "566cf21624f7d3ea67ad6ddc04d17adabd12eb09bb32761ce1f9b6125bdf580d"
+    },
+    {
+      "path": "recipes/native/sr-service-candidate-receipt.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/sr-service-candidate/receipt.json",
+      "category": "host-build-or-transform-recipe",
+      "size": 5623,
+      "sha256": "75edc690d1831118f1518e538358d484c5f2b27544c4c82cfb4e7c87460a09b5"
+    },
+    {
+      "path": "recipes/native/sr-service-candidate.diff",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/sr-service-candidate/service.diff",
+      "category": "host-build-or-transform-recipe",
+      "size": 3470,
+      "sha256": "89eca12377f6414bd9f8751b777c4896406e306b9e699db5982cb54ab1f2cf20"
+    },
+    {
+      "path": "recipes/native/sr-service-candidate.sh",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/sr-service-candidate/service.sh",
+      "category": "host-build-or-transform-recipe",
+      "size": 17974,
+      "sha256": "03fe0c9dac1d42bd05baccba054a868ef401ad71e1c961b8040a790da8dcb779"
+    },
+    {
+      "path": "recipes/prepare_full_readiness.py",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/prepare_full_readiness.py",
+      "category": "host-build-or-transform-recipe",
+      "size": 30187,
+      "sha256": "95a6f285d13d28e314b3eb31374c05e3420d1bea1a3615edcfa41aaa18be139b"
+    },
+    {
+      "path": "recipes/prepare_lite.py",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/prepare_lite.py",
+      "category": "host-build-or-transform-recipe",
+      "size": 30470,
+      "sha256": "3de4b0932f218ff3eced1e80b16b89d8986869edbcd892023d3a8f0548f3dbaa"
+    },
+    {
+      "path": "review/275-full-package-receipt.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/275-full-package-receipt.json",
+      "category": "final-build-or-review-receipt",
+      "size": 2318,
+      "sha256": "7072fd2e22f2c9a3daca091f7c51848696990bda719c9e9b9294bf9f92ba0d34"
+    },
+    {
+      "path": "review/276-lite-package-receipt.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/276-lite-package-receipt.json",
+      "category": "final-build-or-review-receipt",
+      "size": 2318,
+      "sha256": "c3d1472151b2d35eb473709a3d14dec8d8dd75e63e9e6080337f90a6386ae4dd"
+    },
+    {
+      "path": "review/FULL-LITE-READINESS-COMPATIBILITY.md",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/FULL-LITE-READINESS-COMPATIBILITY.md",
+      "category": "review-evidence",
+      "size": 1081,
+      "sha256": "35978c53d419ca45364a8962287603be6bf9acc5a04d92c587d834856cc553b4"
+    },
+    {
+      "path": "review/FULL-READINESS-CANDIDATE-NOT-INSTALLABLE.md",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/FULL-READINESS-CANDIDATE-NOT-INSTALLABLE.md",
+      "category": "review-evidence",
+      "size": 1849,
+      "sha256": "739d7332de707b7b69fc0f25be288a367a756fe9f6b15a9fae2c74e6f5aed47e"
+    },
+    {
+      "path": "review/LITE-CANDIDATE-NOT-INSTALLABLE.md",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-prep-final/LITE-CANDIDATE-NOT-INSTALLABLE.md",
+      "category": "review-evidence",
+      "size": 1576,
+      "sha256": "f8fd5f0c3240f8aca1bd1ffa242f7cbdfce617bade1856681d2e40f996da86da"
+    },
+    {
+      "path": "review/RELEASE_0275_0276_CANDIDATE_20261023.md",
+      "source": "/Volumes/d/18pm_camera/RELEASE_0275_0276_CANDIDATE_20261023.md",
+      "category": "release-summary",
+      "size": 3230,
+      "sha256": "92083f4f5552cee9fd9b1cc1f3ff4e3235f52cff4692430a624a770211b4c8fb"
+    },
+    {
+      "path": "review/REPAIR_AI_AND_ENHANCEMENT_20261022.md",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/REPAIR_AI_AND_ENHANCEMENT_20261022.md",
+      "category": "review-evidence",
+      "size": 12007,
+      "sha256": "b0b07aee8f7438b4d110a3c03d91ac82851cd301bec985323f3d0b70a71d6ad4"
+    },
+    {
+      "path": "review/final-phone-state-20261023.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/final-phone-state-20261023.json",
+      "category": "review-evidence",
+      "size": 670,
+      "sha256": "4e71cdf689cc138f9bd5ce1afc2bbc150e5c6bd7c6492a0aefcf506a90f5135e"
+    },
+    {
+      "path": "review/full-controls.diff",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-controls.diff",
+      "category": "review-evidence",
+      "size": 5615,
+      "sha256": "0f18444c45d1c08a4a9889f5d4eccbaab9c0485ce9b87fe8990678b2fa5f0be4"
+    },
+    {
+      "path": "review/full-readiness-preparation.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-readiness-preparation.json",
+      "category": "review-evidence",
+      "size": 4769,
+      "sha256": "4fc515125bda12a274f7f23bd164acdc263be8b737371f7dbafec55489d1e8be"
+    },
+    {
+      "path": "review/full-source.diff",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full-source.diff",
+      "category": "review-evidence",
+      "size": 2317,
+      "sha256": "e072053e5e3af28f26cd78d0d50b328f48f9cea7b57fcf4a8420ec27b981c774"
+    },
+    {
+      "path": "review/full275-build-result.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full275-build-result.json",
+      "category": "build-receipt",
+      "size": 1330,
+      "sha256": "0b155d9dfaf576029aaab30372ba675f188af1fba50541a090980cb44b3c4ba8"
+    },
+    {
+      "path": "review/full275-source-freeze.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/full275-source-freeze.json",
+      "category": "build-receipt",
+      "size": 6938,
+      "sha256": "5c1627b4f2ea64a85e14bb703cbdd3c22e12bbe2ee0a3dd8caa0c9f7df347aef"
+    },
+    {
+      "path": "review/gallery-startup-race-audit.md",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/gallery-startup-race-audit.md",
+      "category": "review-evidence",
+      "size": 9818,
+      "sha256": "d51ae69f03c68ba4c8c3fd1cb06d6cded077d9dbc0ea77eafa2713ed73e21fa1"
+    },
+    {
+      "path": "review/lite-controls.diff",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-prep-final/lite-controls.diff",
+      "category": "review-evidence",
+      "size": 19490,
+      "sha256": "ded4cb8164aac89fad5df0772ebd0fb1a49a39a18efea408d75467199ceffc88"
+    },
+    {
+      "path": "review/lite-preparation.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-prep-final/lite-preparation.json",
+      "category": "review-evidence",
+      "size": 5095,
+      "sha256": "d0d2ee432ca34bcdd5ff384f8a676d710962c6371da97391cb46b317ba48407f"
+    },
+    {
+      "path": "review/lite-source.diff",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-prep-final/lite-source.diff",
+      "category": "review-evidence",
+      "size": 25356,
+      "sha256": "6058cd9aa3d62e5e7d6b38689b3f720383ef4c099ea1e942929d6c010b6e0c92"
+    },
+    {
+      "path": "review/lite276-build-result.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-build-result.json",
+      "category": "build-receipt",
+      "size": 1467,
+      "sha256": "ddcfa11fed5a28cb92c50a663f0cad958a75e3d108029edd9cae339483ad4dfc"
+    },
+    {
+      "path": "review/lite276-java-roster.txt",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-prep-final/lite-java-roster.txt",
+      "category": "final-build-or-review-receipt",
+      "size": 404,
+      "sha256": "ffae8472384b84d4480112c8c54f99a1e93f52e238e7fde45d0259c027557e5f"
+    },
+    {
+      "path": "review/lite276-scope.list",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-prep-final/lite-scope.list",
+      "category": "final-build-or-review-receipt",
+      "size": 19,
+      "sha256": "f423288d1c788fcb06aa4f5dc887425e14766862881b86fb703ea6cc358b2575"
+    },
+    {
+      "path": "review/lite276-source-freeze.json",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/lite276-source-freeze.json",
+      "category": "build-receipt",
+      "size": 5511,
+      "sha256": "c1a4a8b5ea8e976d9a0e859a2cc91b787fd9d1e9f9b84ad36877131922ab571c"
+    }
+  ],
+  "copiedTreeSha256": "71fb9c471248b5afe9c09f6720a38709fd662244026e9c655d632e15daa1f607",
+  "generatedBuildInputs": {
+    "full275": {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/275",
+      "includedFiles": 39,
+      "scope": [
+        "com.android.camera",
+        "com.miui.mediaeditor"
+      ],
+      "excluded": [
+        "classes",
+        "dex",
+        "APK",
+        "idsig",
+        "mapping.txt",
+        "res.zip"
+      ]
+    },
+    "lite276": {
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/276",
+      "includedFiles": 30,
+      "scope": [
+        "com.android.camera"
+      ],
+      "excluded": [
+        "classes",
+        "dex",
+        "APK",
+        "idsig",
+        "mapping.txt",
+        "res.zip"
+      ]
+    },
+    "generatedPublicKeySource": "MomentLicenseKey.java is generated from public.der by the builder; no private signing key material is copied."
+  },
+  "manifestDigestAlgorithm": "SHA-256 over sorted UTF-8 lines: path<TAB>fileSHA256<TAB>size<LF>; SOURCE_MANIFEST.json excludes itself",
+  "packageReceipts": {
+    "full275": "review/275-full-package-receipt.json",
+    "lite276": "review/276-lite-package-receipt.json",
+    "releaseSummary": "review/RELEASE_0275_0276_CANDIDATE_20261023.md"
+  }
+}

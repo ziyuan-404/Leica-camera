@@ -1,0 +1,232 @@
+{
+  "status": "PASS_STATIC_IDENTITY_AND_CALLSITE",
+  "rows": [
+    {
+      "device": "pudding",
+      "buildID": "cb9cfcf815e5f986f7e27b2261edcf27",
+      "ELFSHA256": "8c6ce627d682d498419ea9e2d247259f1d3561ce96f27ad54a179e24dd595efd",
+      "guardedActualReturn": "0x1ba5d0",
+      "configuredPrepareReturn": "0x1bd9c0",
+      "mismatch": true,
+      "callWindow": [
+        {
+          "va": "0x1ba5ac",
+          "bytes": "3b0340f9",
+          "instruction": "ldr x27, [x25]"
+        },
+        {
+          "va": "0x1ba5b0",
+          "bytes": "761b40f9",
+          "instruction": "ldr x22, [x27, #0x30]"
+        },
+        {
+          "va": "0x1ba5b4",
+          "bytes": "e1430a91",
+          "instruction": "add x1, sp, #0x290"
+        },
+        {
+          "va": "0x1ba5b8",
+          "bytes": "e2430791",
+          "instruction": "add x2, sp, #0x1d0"
+        },
+        {
+          "va": "0x1ba5bc",
+          "bytes": "e3e30991",
+          "instruction": "add x3, sp, #0x278"
+        },
+        {
+          "va": "0x1ba5c0",
+          "bytes": "e4c30891",
+          "instruction": "add x4, sp, #0x230"
+        },
+        {
+          "va": "0x1ba5c4",
+          "bytes": "e5230991",
+          "instruction": "add x5, sp, #0x248"
+        },
+        {
+          "va": "0x1ba5c8",
+          "bytes": "e00319aa",
+          "instruction": "mov x0, x25"
+        },
+        {
+          "va": "0x1ba5cc",
+          "bytes": "c0023fd6",
+          "instruction": "blr x22"
+        },
+        {
+          "va": "0x1ba5d0",
+          "bytes": "fbef40f9",
+          "instruction": "ldr x27, [sp, #0x1d8]"
+        },
+        {
+          "va": "0x1ba5d4",
+          "bytes": "7b0100b4",
+          "instruction": "cbz x27, #0x1ba600"
+        },
+        {
+          "va": "0x1ba5d8",
+          "bytes": "61230091",
+          "instruction": "add x1, x27, #8"
+        },
+        {
+          "va": "0x1ba5dc",
+          "bytes": "00008092",
+          "instruction": "mov x0, #-1"
+        }
+      ]
+    },
+    {
+      "device": "popsicle",
+      "buildID": "6a2cbd2411115890cb59730eacaefb8a",
+      "ELFSHA256": "fe8bad33bbdf4074fc1d8f4858e0d199b3e71c537d7de5bb0f7418c72f05756e",
+      "guardedActualReturn": "0x14f130",
+      "configuredPrepareReturn": "0xc6430",
+      "mismatch": true,
+      "callWindow": [
+        {
+          "va": "0x14f10c",
+          "bytes": "3b0340f9",
+          "instruction": "ldr x27, [x25]"
+        },
+        {
+          "va": "0x14f110",
+          "bytes": "761b40f9",
+          "instruction": "ldr x22, [x27, #0x30]"
+        },
+        {
+          "va": "0x14f114",
+          "bytes": "e1430a91",
+          "instruction": "add x1, sp, #0x290"
+        },
+        {
+          "va": "0x14f118",
+          "bytes": "e2430791",
+          "instruction": "add x2, sp, #0x1d0"
+        },
+        {
+          "va": "0x14f11c",
+          "bytes": "e3e30991",
+          "instruction": "add x3, sp, #0x278"
+        },
+        {
+          "va": "0x14f120",
+          "bytes": "e4c30891",
+          "instruction": "add x4, sp, #0x230"
+        },
+        {
+          "va": "0x14f124",
+          "bytes": "e5230991",
+          "instruction": "add x5, sp, #0x248"
+        },
+        {
+          "va": "0x14f128",
+          "bytes": "e00319aa",
+          "instruction": "mov x0, x25"
+        },
+        {
+          "va": "0x14f12c",
+          "bytes": "c0023fd6",
+          "instruction": "blr x22"
+        },
+        {
+          "va": "0x14f130",
+          "bytes": "fbef40f9",
+          "instruction": "ldr x27, [sp, #0x1d8]"
+        },
+        {
+          "va": "0x14f134",
+          "bytes": "7b0100b4",
+          "instruction": "cbz x27, #0x14f160"
+        },
+        {
+          "va": "0x14f138",
+          "bytes": "61230091",
+          "instruction": "add x1, x27, #8"
+        },
+        {
+          "va": "0x14f13c",
+          "bytes": "00008092",
+          "instruction": "mov x0, #-1"
+        }
+      ]
+    },
+    {
+      "device": "pandora",
+      "buildID": "91569c01fd81f806ba5aa4d9738daeda",
+      "ELFSHA256": "e6d247d9cfdaa10cdf98bb4bdcbff7d9e4dce36c22aaa8a8da9226c8802695a6",
+      "guardedActualReturn": "0x1b6680",
+      "configuredPrepareReturn": "0x1b6680",
+      "mismatch": false,
+      "callWindow": [
+        {
+          "va": "0x1b665c",
+          "bytes": "3b0340f9",
+          "instruction": "ldr x27, [x25]"
+        },
+        {
+          "va": "0x1b6660",
+          "bytes": "761b40f9",
+          "instruction": "ldr x22, [x27, #0x30]"
+        },
+        {
+          "va": "0x1b6664",
+          "bytes": "e1430a91",
+          "instruction": "add x1, sp, #0x290"
+        },
+        {
+          "va": "0x1b6668",
+          "bytes": "e2430791",
+          "instruction": "add x2, sp, #0x1d0"
+        },
+        {
+          "va": "0x1b666c",
+          "bytes": "e3e30991",
+          "instruction": "add x3, sp, #0x278"
+        },
+        {
+          "va": "0x1b6670",
+          "bytes": "e4c30891",
+          "instruction": "add x4, sp, #0x230"
+        },
+        {
+          "va": "0x1b6674",
+          "bytes": "e5230991",
+          "instruction": "add x5, sp, #0x248"
+        },
+        {
+          "va": "0x1b6678",
+          "bytes": "e00319aa",
+          "instruction": "mov x0, x25"
+        },
+        {
+          "va": "0x1b667c",
+          "bytes": "c0023fd6",
+          "instruction": "blr x22"
+        },
+        {
+          "va": "0x1b6680",
+          "bytes": "fbef40f9",
+          "instruction": "ldr x27, [sp, #0x1d8]"
+        },
+        {
+          "va": "0x1b6684",
+          "bytes": "7b0100b4",
+          "instruction": "cbz x27, #0x1b66b0"
+        },
+        {
+          "va": "0x1b6688",
+          "bytes": "61230091",
+          "instruction": "add x1, x27, #8"
+        },
+        {
+          "va": "0x1b668c",
+          "bytes": "00008092",
+          "instruction": "mov x0, #-1"
+        }
+      ]
+    }
+  ],
+  "phoneAccessed": false,
+  "nativeCrashFixVerified": false
+}

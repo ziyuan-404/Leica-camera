@@ -1,0 +1,10 @@
+{
+  "status": "ROOT_APPROVED_FOR_TEST_PACKAGE",
+  "reviewedDiff": "exactly3expressions per profile,2profiles",
+  "overlayReceiptSHA256": "180b06be05be8d54964e04eceafb0293c2e9f4d673b9f7d7ab5b5de6eeea80d3",
+  "binaryCallsiteAndHelperIdentityVerified": true,
+  "dynamicCrashCausalityVerified": false,
+  "originalOEMFinalStrategyUnchanged": true,
+  "routeGuardsNotLoosened": true,
+  "phoneAccessed": false
+}

@@ -1,0 +1,19 @@
+{
+  "status": "DELIVERED_HOST_ONLY_TEST",
+  "versionCode": 309,
+  "versionName": "0.309",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.309-build309-K90PM-RAW-Guard-Test-KernelSU.zip",
+  "zipSHA256": "ed260ce002f278af5a3c3fe7cea2cd90ac00efddf2d5e4942393a291bbf6da56",
+  "zipBytes": 917836255,
+  "zipMemberCount": 263,
+  "allMembersShaCrcSizeAndModesVerified": true,
+  "zipHardlinkedToEvidence": true,
+  "profileCount": 12,
+  "runtimeIndexSHA256": "1e09dc40d40408379d7f9966977c0e938455a60af19ee3a0cf1903001655b82a",
+  "assemblyReceiptSHA256": "da6614b48cbc1965a7af79866638b61ae725321280c3db011b5843b3192aea95",
+  "buildReceiptSHA256": "2192bde8cf406b673044be0dfa86352788926ed32b8e28264775d3227ba23394",
+  "guardTestSHA256": "dc07325fb672c6588824c349a385b42073839c9946fc4e94c565987c269aeed8",
+  "deviceVerified": false,
+  "phoneAccessed": false,
+  "cloudSubmissions": 0
+}

@@ -1,0 +1,343 @@
+{
+  "status": "PASS_HOST_APK_CANDIDATE",
+  "versionCode": 423,
+  "versionName": "0.423",
+  "apk": "/Volumes/d/18pm_camera/work/m10r-editor-label423-20261111/build-output-423/423/leica-camera-0.423-build423-M10R-Editor-Label.apk",
+  "apkSHA256": "83204a48e72e743f9af22090b6a6318575014ae9a905fecac5b9977f45bfb715",
+  "apkBytes": 96732155,
+  "sourceDir": "/Volumes/d/18pm_camera/work/m10r-editor-label423-20261111/app-src",
+  "sourceRows": [
+    {
+      "path": "BottomControlResourcesContract.java",
+      "size": 3580,
+      "sha256": "67dc2115f040f1494c9079ee7a3ff7897c5f78a0bdc680a54f119e8b66170dd9"
+    },
+    {
+      "path": "CameraStartup.java",
+      "size": 6435,
+      "sha256": "7b424a59814cefdc2b218ee2fad0164dd4767bb636b311ddad25b123cff8f4b5"
+    },
+    {
+      "path": "DisplayIdentity.java",
+      "size": 10144,
+      "sha256": "97cc73296fc99d4da57895598c69c1b1369eeda22cf039bd94dc825115320fb6"
+    },
+    {
+      "path": "EditorLeicaIdentity.java",
+      "size": 1791,
+      "sha256": "a0314eb15eafa73246bec10bbe3f967efab328bba937d326218afcc7aa6609e6"
+    },
+    {
+      "path": "EditorTaskHistory.java",
+      "size": 11058,
+      "sha256": "137e104530fbf879e0649785dbe26e807097ab6d94940c9a683f8644569614b6"
+    },
+    {
+      "path": "ExactModuleContract.java",
+      "size": 1081,
+      "sha256": "981fd3753fd212c4d6e87d51056e1e636e82ff27887d0083cdd9a4e4836faee3"
+    },
+    {
+      "path": "GalleryDiagnostics.java",
+      "size": 4545,
+      "sha256": "dbfeb78a3eea38b1af5015507ccdf0a7e546640e9a763782056c22c52fd9be60"
+    },
+    {
+      "path": "GalleryMomentEntry.java",
+      "size": 5870,
+      "sha256": "2a20e326f93a071c937217ea103a1abfeea0c405aab17554a58d8b8ccb097516"
+    },
+    {
+      "path": "HookDrainGate.java",
+      "size": 1288,
+      "sha256": "8b9b690a94fe6c736818e26f5672f6f63864ac65b93655d951d717a6aaa087bb"
+    },
+    {
+      "path": "InplaceResourcesContract.java",
+      "size": 1997,
+      "sha256": "f882f0af563198942f2d61072f5f629eb7f311b06fabe0c950133c6a21792681"
+    },
+    {
+      "path": "LegacyEntry.java",
+      "size": 1522,
+      "sha256": "9bec119588832aba7f8fa12180013a6217c700a29c910d02a59c8b4754d77dfa"
+    },
+    {
+      "path": "LegendaryBottomControlCandidate.java",
+      "size": 35146,
+      "sha256": "f5d012a23d1e73e1b6ad3a709ffc8d4a9baf297a4822589fd010dea53d90f732"
+    },
+    {
+      "path": "LeicaFlavor.java",
+      "size": 88258,
+      "sha256": "e4ad62f02cb8eed1d573ef105387cbd11b1d12676903bf3afdd8e3d05a92785a"
+    },
+    {
+      "path": "M10RComponent256Byte3Producer.java",
+      "size": 22315,
+      "sha256": "d665f4db83f6551d83fcb8ebd6dd81b1a426ebf336343b04865d67cde933aa3f"
+    },
+    {
+      "path": "M10RDeviceSupport.java",
+      "size": 1085,
+      "sha256": "4cbd8f80221354a31fe56b5d0467bfc2a7155fa23032eece3b8c6908883c413f"
+    },
+    {
+      "path": "M10REditorLabel.java",
+      "size": 5161,
+      "sha256": "1cf7f16944acc187249f37139d331299eeb4d85bd665dbf15ef974f272f96da5"
+    },
+    {
+      "path": "M10RLegacyPickerPolicy.java",
+      "size": 851,
+      "sha256": "8016bd24689ea3be7f85b3484ce713a92c04fa4b008a9f3a811cd24edbd626ea"
+    },
+    {
+      "path": "M10RLegendStylePanel.java",
+      "size": 83536,
+      "sha256": "114a705745a703e63c3ea22b20af3c61d85c6403b5935db595dd7811c8c39a11"
+    },
+    {
+      "path": "M10RPickerBaselineRebind.java",
+      "size": 684,
+      "sha256": "a0d42aae1e7bf7272eee253c19869fdf70e9f803f030b09d0fb5363df310aa5f"
+    },
+    {
+      "path": "M10RPickerOpenRequests.java",
+      "size": 5600,
+      "sha256": "6c0a5dc8ad2a7165eec412b5465c14b69a3e57bd1f1443cc7746a6efc7e4c301"
+    },
+    {
+      "path": "M10RResourceArchiveBootstrap.java",
+      "size": 33554,
+      "sha256": "fb82c2b10755ae506607711cc9cfe6482b71fdc7c377c7c9f55c9864a45dd018"
+    },
+    {
+      "path": "M10RResourceCarrier.java",
+      "size": 61626,
+      "sha256": "0fd79ba2adb07b77d3ee287d3964eec472c4adcd395abd9f400ddb88ae2b75f5"
+    },
+    {
+      "path": "M10RSelectionState.java",
+      "size": 2948,
+      "sha256": "cf5220cfd517248bcd2ad6eae08e29ee8da96ca8aa799c57bbe62267d8ef0b06"
+    },
+    {
+      "path": "M3M9StyleTransaction.java",
+      "size": 2963,
+      "sha256": "dc099d28b26e204641b186564c64133d5640f2c66bdce3ff980fe24d5a780369"
+    },
+    {
+      "path": "M9NeutralCorrection.java",
+      "size": 29093,
+      "sha256": "5a663281f77268b7a7afb5713f86f88e4b3277a88a4c4f6ad88b1e49e13a4b57"
+    },
+    {
+      "path": "M9NeutralPostprocess.java",
+      "size": 12037,
+      "sha256": "752fbf23029513ff3f6dd559e4eaff32372dcd0e20dbada3eff373be222355a0"
+    },
+    {
+      "path": "ModernEntry.java",
+      "size": 2240,
+      "sha256": "7e75dc084e89ead6edd9e51ef819c0b123073cf8a9700fb4c55d7c7a1116afe9"
+    },
+    {
+      "path": "MomentActivation.java",
+      "size": 20706,
+      "sha256": "d6b4b0cdb1667a8b4d2f45735c5e946b30f369ddbf8a19e0dfd31019e02b3034"
+    },
+    {
+      "path": "MomentLicense.java",
+      "size": 3195,
+      "sha256": "8ff7ae8ccea653046147394cad7e70038811835f3262c60b0f182043cca2a717"
+    },
+    {
+      "path": "MomentTrial.java",
+      "size": 4264,
+      "sha256": "d86e02006250bbc70e2e4d4dba892e10baed97bce32f8bce1773c2b7b49d0e98"
+    },
+    {
+      "path": "NativeControls.java",
+      "size": 2384,
+      "sha256": "389dd89fee852b6b87d0b17ef8e6c1b9763cd6f968ead999b9fbae545b4c4301"
+    },
+    {
+      "path": "OffZoomTapGate.java",
+      "size": 5178,
+      "sha256": "91f159e193f82abf72121e4994ca99259e2d39a9750a3e74dfbbe9f1f1878649"
+    },
+    {
+      "path": "P.java",
+      "size": 25040,
+      "sha256": "aa74521b76100595a141ccf965be2fb1f7162e57c0ccfbedb218a3ef94bbbaa1"
+    },
+    {
+      "path": "PhysicalIdentity.java",
+      "size": 2974,
+      "sha256": "d2dd76d3038a762f1970e97a84acbb30328fe98df6be8b0002b40c15497ee972"
+    },
+    {
+      "path": "PortraitCompatibility.java",
+      "size": 6533,
+      "sha256": "c58c7c68bec30a653693fed5440b6f9087fc0a818f5e45e7e4685e748241b860"
+    },
+    {
+      "path": "R.java",
+      "size": 1436,
+      "sha256": "e55040be090c890f2593805ce26ce290995b78fa1af073d38760c8039e1bcc04"
+    },
+    {
+      "path": "RearDevice.java",
+      "size": 1120,
+      "sha256": "0753b90fc33f3dfbb17cb4e88579d4f82b78e4f2689baeb2ceddf6ba7960314a"
+    },
+    {
+      "path": "RearMenu.java",
+      "size": 15349,
+      "sha256": "1b4fc7adedcf1afba5df17bc2e0b1f83a8447aae0c356adebf01fd48822cb4d8"
+    },
+    {
+      "path": "RearNativeMenu.java",
+      "size": 1529,
+      "sha256": "8dbfcf8df0e85d01a903db7d69025641b6ae27263ea8b69178cefed6d8b1b5bb"
+    },
+    {
+      "path": "SidecarThemeContract.java",
+      "size": 890,
+      "sha256": "a090ee50083542a0571c6c89a7e9c7e721d82fc4d75263d4cf343a09474582f5"
+    },
+    {
+      "path": "StartupProperties.java",
+      "size": 1112,
+      "sha256": "bc7f5b0e6d5d2a4280c53284f4dc89d744e81d6d7f81258c342011da285d8703"
+    },
+    {
+      "path": "assets/m10r-legendary/r4-bottom-resource-container.zip",
+      "size": 96460666,
+      "sha256": "ad227a08ac54737652257a47c250de539b728fb26062ad096dec9be9b862ce53"
+    },
+    {
+      "path": "branding/generate.swift",
+      "size": 4327,
+      "sha256": "3d5fb98a53aadc21c81f049d743fcb5bac15ba947116b18e6d4e7ec65ccdc185"
+    },
+    {
+      "path": "branding/leica-camera-icon.png",
+      "size": 24849,
+      "sha256": "c0d3b32a732706a5e4d591a3e164be6da87afa70ef2bd8736741d9d076386bc7"
+    },
+    {
+      "path": "branding/leica-camera-icon.svg",
+      "size": 4633,
+      "sha256": "2c730bda2b297746d119b83d92f2f5ac4c4c102f4ab767c7b6726da30fdb96da"
+    },
+    {
+      "path": "branding/res/drawable/leica_legacy.xml",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "path": "branding/res/drawable/leica_mark.xml",
+      "size": 4693,
+      "sha256": "72c2d1e735ea01e516ae49becd9f2fc0325057bb912fd31883bc74523f77e853"
+    },
+    {
+      "path": "branding/res/mipmap-anydpi/ic_launcher.xml",
+      "size": 4767,
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d"
+    },
+    {
+      "path": "branding/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "size": 246,
+      "sha256": "ed36ed0483295fedbda348ceb88e5fa35a35445a92860781386f85ad291e47d2"
+    },
+    {
+      "path": "branding/res/values/branding.xml",
+      "size": 63,
+      "sha256": "f0e2523017e0be9447412c5f83a13f1a27188a9ee003af599b69f1fd6cd8354f"
+    },
+    {
+      "path": "compat/Bridge.java",
+      "size": 3030,
+      "sha256": "ab68606e4f6097527ddb97a44f4c48272f69c83c2ae56d1c31de606378d47863"
+    },
+    {
+      "path": "compat/HookBackend.java",
+      "size": 393,
+      "sha256": "1895f10a9c57dc29a7899728480c2bc0eaec46fe321e10138e36901088fa31e0"
+    },
+    {
+      "path": "compat/IXposedHookLoadPackage.java",
+      "size": 234,
+      "sha256": "1b9034b45352a726be65a29b94e5e80ce522e2fffafa8bac4368a38b6159fa84"
+    },
+    {
+      "path": "compat/IXposedHookZygoteInit.java",
+      "size": 203,
+      "sha256": "7b3c43b9458aed910cb1f774b860fb7c2be71013d7a50a460e99ff60d3255d55"
+    },
+    {
+      "path": "compat/LegacyBackend.java",
+      "size": 4381,
+      "sha256": "a58168f6f66cc87f4691ab0b368b99e4117ed74307dab156d689c39edf33d4ab"
+    },
+    {
+      "path": "compat/ModernBackend.java",
+      "size": 6839,
+      "sha256": "fc56a45d50b3ade4aa1dc6d3d2768c18e94c5e5e2cba8e2f832ff89815576711"
+    },
+    {
+      "path": "compat/XC_MethodHook.java",
+      "size": 4040,
+      "sha256": "67799f3212ba82ae57c9d8ed5e7217a5c3f185cb6ec7678af64f6fe3aa00c361"
+    },
+    {
+      "path": "compat/XC_MethodReplacement.java",
+      "size": 756,
+      "sha256": "c8799542d809f6f5e62296f09de4bfb87dcbdcf7edff4467f3c22f80e7000964"
+    },
+    {
+      "path": "compat/XposedBridge.java",
+      "size": 2862,
+      "sha256": "b268af171f8a12969a62520f73f67d5bd3536129de83295f5ee0a7ff7ca35408"
+    },
+    {
+      "path": "compat/XposedHelpers.java",
+      "size": 26578,
+      "sha256": "72b7a134df032caf24d02b8a0a0fb301fafd58da08212fe5903dd120f05c7553"
+    },
+    {
+      "path": "compat/callbacks/XC_LoadPackage.java",
+      "size": 503,
+      "sha256": "73d7202da7c909f16c958522ad96834596e13350010eca1fdda5828321b35b84"
+    },
+    {
+      "path": "local_only_variant.py",
+      "size": 6392,
+      "sha256": "7e08b02b0e86328a1853a564a03e6c87ec7958ee177a53c9c82bc8ea8886050b"
+    }
+  ],
+  "sourceChangesFrom422": [
+    "LeicaFlavor.java",
+    "M10REditorLabel.java"
+  ],
+  "baseline422ApkSHA256": "7b916557649ba2930675622dc079dfb705d19e28feb997a2b437b042987f0f86",
+  "sourceTreeSHA256": "0ee59c82778c4093befe3d1b6d17521cacc0363d9f3fba09cb27f73bd9fcd5de",
+  "apkVerification": {
+    "versionCode": 423,
+    "versionName": "0.423",
+    "apkSHA256": "83204a48e72e743f9af22090b6a6318575014ae9a905fecac5b9977f45bfb715",
+    "apkBytes": 96732155,
+    "certificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "label": "Leica camera",
+    "launcherLabel": "Leica camera",
+    "scope": [
+      "com.android.camera",
+      "com.miui.mediaeditor"
+    ],
+    "badgingVersionLabelVerified": true
+  },
+  "deviceVerified": false,
+  "releaseZipBuilt": false
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS_HOST_ISOLATED_POLICY_EXPERIMENT_ONLY",
+  "baseSHA256": "f38bad1871069a0dbac06a5bb06a84c6d3562cc964be764e8c1d7419ae317793",
+  "tarSHA256": "43508bcf85155740507b14e4f1d7a4702e8be2c7f8fd7ec5aa558b4feb0081e5",
+  "members": 40,
+  "modified": {
+    "data/vendor/lcpref/pudding_ofilm_s5kjn5_tele_ii.bin": {
+      "before": "204a4dceeb9cb4e95113dad2cf23034789196b837f187435c6b820f4f9e65115",
+      "after": "2d36aef16fd3db5df6c4efb7d6fd0613532d96c5d70c949de9a758234d3fd529",
+      "offset": 4713905,
+      "bytes": 30550
+    },
+    "data/vendor/lcpref/pudding_sunny_s5kjn5_tele_i.bin": {
+      "before": "b76cddfa9042916d97357bf111084786d3ab58c0638cd8fb6ec751ad124124d4",
+      "after": "a9feec10b1b9e3207a7bcbb2a8d2d414c7b4befcc9b4fbd4c504f9cfde264bf6",
+      "offset": 4713905,
+      "bytes": 30550
+    }
+  },
+  "unchanged": "all other tar member bytes and member metadata, all other lcpref records, sensor calibration/EEPROM, RAW/CFA, JPEG algorithms",
+  "limits": "No capture log establishes selector hit; no native AWB runtime replay or device captures; 272 Pandora evidence does not validate Xiaomi 17; not a release module or ZIP."
+}

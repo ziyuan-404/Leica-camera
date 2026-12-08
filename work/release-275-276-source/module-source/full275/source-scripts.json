@@ -1,0 +1,78 @@
+[
+  {
+    "name": "native",
+    "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/tone-20261012/native.js",
+    "sha256": "8ed4056843257a806ceb7118afac8275b0208bacc04d27989a8b0cfcd4905718",
+    "removedDiagnostics": [
+      "preview-config-v90"
+    ]
+  },
+  {
+    "name": "awb-loader",
+    "source": "work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261009/system-nezha-99/raw-audit/awb-tof3-loader/probe.js",
+    "sha256": "eaaa705df24b181e3dda7c0b1e56814116b6624218fc7ab2156dc7bc7ef64363"
+  },
+  {
+    "name": "awb-live",
+    "source": "work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261009/system-nezha-99/raw-audit/awb-tof3-live/probe.js",
+    "sha256": "8424ff041cbcb8cf597701d402557995bd6909efb0bd268d9998d974a405e9f9"
+  },
+  {
+    "name": "aec-loader",
+    "source": "work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261009/original-aec/original-aec-load.js",
+    "sha256": "e99353ddbcfbb2b87fd7b9077498ac47cb935c01264781db54cd408a8da50394"
+  },
+  {
+    "name": "field",
+    "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/field.js.s1cand",
+    "sha256": "ca0aa4427aab0890b55262340d46143974b499697bca5d6d86940e3eee6a4507"
+  },
+  {
+    "name": "tele-awb",
+    "source": "work/18pro-to-17pro-ksu/src/leica-moment-nezha28/tele_awb_style_key_trial.js",
+    "sha256": "40153cf8acaae4d63333704d5aec8713abac0b321c0f9fcabec6fd843da3a844"
+  },
+  {
+    "name": "native-pandora-os4020",
+    "modulePath": "profiles/pandora-os4020/scripts/native.js",
+    "profile": "pandora-os4020",
+    "source": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/native-split-candidate/pandora-os4020-native.js",
+    "sha256": "11e589070aba5d1da03e2e885bc88d1b2c86538ced24ef217a029134a9bff1e8",
+    "candidateNote": "Only pandora-os4020 adds the guarded private Harbo JSON route; all other profiles keep the global P1 JSON overlay. This path change is device-unverified.",
+    "payloadExtraSource": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/payload-extra273.tar",
+    "payloadExtraSha256": "8a2e8edcd356b918c5a05da581b3002e0037a811c33bc593aa884c5559ac1fbf",
+    "payloadExtraInputSource": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/package272-candidate/module/profiles/pandora-os4020/payload-extra.tar",
+    "payloadExtraInputSha256": "a7492ba2c05785e890c12fffa30f712b19c37855de4387d8c36df052f5311793",
+    "payloadTransformReceipt": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/AEC_273_PAYLOAD_RECEIPT.json",
+    "payloadTransformReceiptSha256": "f5fded836a7ee8184224accab98694167155ea2e6a9e42e2900a0c4dfdb54fb2",
+    "previousPayloadGeneration272": {
+      "change": "M9 AWBPreference side payloads aligned to the complete main original record",
+      "payloadExtraSource": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/payload-extra272.tar",
+      "payloadExtraSha256": "a7492ba2c05785e890c12fffa30f712b19c37855de4387d8c36df052f5311793",
+      "payloadExtraInputSource": "/Volumes/d/18pm_camera/work/repair266-m9-direct-enhance-20261022/package266-candidate-final/module/profiles/pandora-os4020/payload-extra.tar",
+      "payloadExtraInputSha256": "44217fa6ed3be85778a3ca64ee03371e17532911aa36a7873256f2725fc2f5a3",
+      "payloadTransformReceipt": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/AWB_272_PAYLOAD_RECEIPT.json",
+      "payloadTransformReceiptSha256": "e034c5992128125f1115c2ff752ddcbe9708043fc97776c4907ad0c32199bf2b"
+    },
+    "payloadTransformNote": "Appended four complete original main AEC_Stylization records to each of three side lcaec files; 272 AWBPreference changes are retained.",
+    "previousNative273": {
+      "source": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/native272-frozen266-reference.js",
+      "sha256": "79b2fc9c55d841eddac57433c037b853cd265aa33cbd3717feeee9b376360389",
+      "version": "0.273"
+    },
+    "nativeTransformReceipt": "/Volumes/d/18pm_camera/work/perf274-20261022/native274-receipt.json",
+    "nativeTransformReceiptSha256": "ba5e720acdb84a98a041055ae7734fa7e76f985610433503694a08aee3381c64",
+    "supersededNative274Candidate": {
+      "source": "/Volumes/d/18pm_camera/work/perf274-20261022/native274.js",
+      "sha256": "73a25d2d11e207e1e0b2f95199942deeafc561998a9ed3febc6c7c8822b2d667",
+      "status": "superseded before deployment by the Root-reviewed CHI observer removal"
+    },
+    "previousNative274": {
+      "source": "/Volumes/d/18pm_camera/work/perf274-20261022/native274.js",
+      "sha256": "4f975e9dc815a668e3a57f14489e07201fb0ce7bf8ae0f1d3910fdad40c974b8",
+      "version": "0.274"
+    },
+    "nativeSplitReceipt": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/native-split-candidate/harbo-relocation-candidate-receipt.json",
+    "nativeSplitReceiptSha256": "8c150663270c5b0e88c12d0db099d7d8fb48aa1486259cd4aa18a587e71d52f7"
+  }
+]

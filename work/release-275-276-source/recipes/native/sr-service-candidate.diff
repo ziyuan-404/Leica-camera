@@ -1,0 +1,60 @@
+--- 274/service.sh
++++ sr-service-candidate/service.sh
+@@ -234,6 +234,41 @@
+   echo 'pending:editor-install-or-scope:check-editor-state.log' > "$RUNDIR/gallery-status"
+   echo 'GALLERY_EDITOR_PENDING: camera runtime remains independent'
+ fi
++private_harbo_split_profile() {
++  [ "${PROFILE_DIR:-}" = "$MODDIR/profiles/pandora-os4020" ]
++}
++stage_private_harbo_json() {
++  private_harbo_split_profile || return 0
++  private_harbo_source=$MODDIR/harbo/harbo_sr_config.json
++  private_harbo_destination=/data/vendor/lc/harbo.json
++  private_harbo_tmp=/data/vendor/lc/.harbo.json.tmp.$$
++  private_harbo_expected=a2be1f124b95c3af028f353d53557c669b64123e26eee828ef8b73de4a44e85f
++  [ -d /data/vendor/lc ] && [ ! -L /data/vendor/lc ] || return 1
++  [ -f "$private_harbo_source" ] && [ ! -L "$private_harbo_source" ] || return 1
++  [ ! -L "$private_harbo_destination" ] || return 1
++  [ ! -e "$private_harbo_destination" ] || [ -f "$private_harbo_destination" ] || return 1
++  [ ! -e "$private_harbo_tmp" ] && [ ! -L "$private_harbo_tmp" ] || return 1
++  private_harbo_source_sha=$(sha256sum "$private_harbo_source" | cut -d' ' -f1)
++  [ "$private_harbo_source_sha" = "$private_harbo_expected" ] || return 1
++  cp "$private_harbo_source" "$private_harbo_tmp" || { rm -f "$private_harbo_tmp"; return 1; }
++  chmod 0644 "$private_harbo_tmp" || { rm -f "$private_harbo_tmp"; return 1; }
++  chcon u:object_r:vendor_file:s0 "$private_harbo_tmp" || { rm -f "$private_harbo_tmp"; return 1; }
++  private_harbo_tmp_sha=$(sha256sum "$private_harbo_tmp" | cut -d' ' -f1)
++  if [ "$private_harbo_tmp_sha" != "$private_harbo_expected" ]; then
++    rm -f "$private_harbo_tmp"
++    return 1
++  fi
++  mv -f "$private_harbo_tmp" "$private_harbo_destination" || { rm -f "$private_harbo_tmp"; return 1; }
++  private_harbo_readback_sha=$(sha256sum "$private_harbo_destination" | cut -d' ' -f1)
++  [ "$private_harbo_readback_sha" = "$private_harbo_expected" ] || return 1
++  private_harbo_label=$(ls -Zd "$private_harbo_destination" 2>/dev/null | awk '{print $1}')
++  [ "$private_harbo_label" = u:object_r:vendor_file:s0 ] || return 1
++  echo "PRIVATE_HARBO_JSON_READY sha=$private_harbo_readback_sha label=$private_harbo_label"
++}
++if ! stage_private_harbo_json; then
++  echo 'PRIVATE_HARBO_JSON_STAGE_FAILED'
++  exit 1
++fi
+ # Mounts are private to this module; the original partitions are never written.
+ am force-stop --user 0 com.android.camera </dev/null >/dev/null 2>&1
+ setprop ctl.stop cameraserver
+@@ -259,10 +294,11 @@
+   mkdir -p "$config_layer"
+   mount -t tmpfs -o size=420m,mode=755 leica-camera-config "$config_layer"
+   cp -R "$BASE/config-delta/." "$config_layer/"
+-  # The private nezha28 libharbo is algo 2.1.6 while this device ships the 2.1.2
+-  # harbo_sr_config.json, so AISP SR init aborted and digitally zoomed Legend
+-  # snapshots rendered black. Ship the matching original harbo config and models.
+-  cp "$MODDIR/harbo/harbo_sr_config.json" "$config_layer/"
++  # Stage P1 JSON on Pandora's private path; other profiles keep the global
++  # P1 JSON copy. Keep P1 model and tone overlays unchanged for this test.
++  if ! private_harbo_split_profile; then
++    cp "$MODDIR/harbo/harbo_sr_config.json" "$config_layer/"
++  fi
+   cp "$MODDIR"/harbo/harbo_sr_p1_*.minn "$MODDIR"/harbo/harbo_o1_sr_tone.minn "$config_layer/"
+   chcon -R u:object_r:vendor_configs_file:s0 "$config_layer"
+   mount -t overlay overlay -o "ro,lowerdir=$config_layer:/odm/etc/camera" /odm/etc/camera

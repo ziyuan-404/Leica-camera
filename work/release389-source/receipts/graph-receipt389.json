@@ -1,0 +1,82 @@
+{
+  "status": "PASS_EXACT_MERGE_DEPTH_INTO_OEM_FANOUT",
+  "version": 389,
+  "rows": [
+    {
+      "profile": "pandora-os4060",
+      "name": "legendbokehsnapshot.json",
+      "input": "/Volumes/d/18pm_camera/work/series4060-build388-20261104/candidate/module/profiles/pandora-os4060/legendbokehsnapshot.json",
+      "inputSHA256": "6680d274ea50c1ecd4abbe656e4d0f17b83c2e86af4d2e096d2406978a691e77",
+      "outputSHA256": "715c3d87186432fb520cbd4966e16213ac86ca7458e4b562424aa5eb5e7170c2",
+      "fanout": "virtualInstance0",
+      "depthPort": 2
+    },
+    {
+      "profile": "pandora-os4060",
+      "name": "monopanbokehsnapshot.json",
+      "input": "/Volumes/d/18pm_camera/work/series4060-build388-20261104/candidate/module/profiles/pandora-os4060/monopanbokehsnapshot.json",
+      "inputSHA256": "2686841f2ef32b125583597fbcb8f7064b52702f05ed87929028694f4324c1a0",
+      "outputSHA256": "bc78137cd72209456d2d2397230ddf170ebf66997e2928dfdfcbc36d0a76cd7a",
+      "fanout": "virtualInstanceAnchorToGainmap",
+      "depthPort": 2
+    },
+    {
+      "profile": "myron-os4060",
+      "name": "legendbokehsnapshot.json",
+      "input": "/Volumes/d/18pm_camera/work/series4060-build388-20261104/candidate/module/profiles/myron-os4060/legendbokehsnapshot.json",
+      "inputSHA256": "6680d274ea50c1ecd4abbe656e4d0f17b83c2e86af4d2e096d2406978a691e77",
+      "outputSHA256": "715c3d87186432fb520cbd4966e16213ac86ca7458e4b562424aa5eb5e7170c2",
+      "fanout": "virtualInstance0",
+      "depthPort": 2
+    },
+    {
+      "profile": "myron-os4060",
+      "name": "monopanbokehsnapshot.json",
+      "input": "/Volumes/d/18pm_camera/work/series4060-build388-20261104/candidate/module/profiles/myron-os4060/monopanbokehsnapshot.json",
+      "inputSHA256": "2686841f2ef32b125583597fbcb8f7064b52702f05ed87929028694f4324c1a0",
+      "outputSHA256": "bc78137cd72209456d2d2397230ddf170ebf66997e2928dfdfcbc36d0a76cd7a",
+      "fanout": "virtualInstanceAnchorToGainmap",
+      "depthPort": 2
+    },
+    {
+      "profile": "popsicle-os4060",
+      "name": "legendbokehsnapshot.json",
+      "input": "/Volumes/d/18pm_camera/work/series4060-build388-20261104/candidate/module/profiles/popsicle-os4060/legendbokehsnapshot.json",
+      "inputSHA256": "6680d274ea50c1ecd4abbe656e4d0f17b83c2e86af4d2e096d2406978a691e77",
+      "outputSHA256": "715c3d87186432fb520cbd4966e16213ac86ca7458e4b562424aa5eb5e7170c2",
+      "fanout": "virtualInstance0",
+      "depthPort": 2
+    },
+    {
+      "profile": "popsicle-os4060",
+      "name": "monopanbokehsnapshot.json",
+      "input": "/Volumes/d/18pm_camera/work/series4060-build388-20261104/candidate/module/profiles/popsicle-os4060/monopanbokehsnapshot.json",
+      "inputSHA256": "2686841f2ef32b125583597fbcb8f7064b52702f05ed87929028694f4324c1a0",
+      "outputSHA256": "bc78137cd72209456d2d2397230ddf170ebf66997e2928dfdfcbc36d0a76cd7a",
+      "fanout": "virtualInstanceAnchorToGainmap",
+      "depthPort": 2
+    },
+    {
+      "profile": "pudding-os4060",
+      "name": "legendbokehsnapshot.json",
+      "input": "/Volumes/d/18pm_camera/work/series4060-build388-20261104/candidate/module/profiles/pudding-os4060/legendbokehsnapshot.json",
+      "inputSHA256": "6680d274ea50c1ecd4abbe656e4d0f17b83c2e86af4d2e096d2406978a691e77",
+      "outputSHA256": "715c3d87186432fb520cbd4966e16213ac86ca7458e4b562424aa5eb5e7170c2",
+      "fanout": "virtualInstance0",
+      "depthPort": 2
+    },
+    {
+      "profile": "pudding-os4060",
+      "name": "monopanbokehsnapshot.json",
+      "input": "/Volumes/d/18pm_camera/work/series4060-build388-20261104/candidate/module/profiles/pudding-os4060/monopanbokehsnapshot.json",
+      "inputSHA256": "2686841f2ef32b125583597fbcb8f7064b52702f05ed87929028694f4324c1a0",
+      "outputSHA256": "bc78137cd72209456d2d2397230ddf170ebf66997e2928dfdfcbc36d0a76cd7a",
+      "fanout": "virtualInstanceAnchorToGainmap",
+      "depthPort": 2
+    }
+  ],
+  "runtimeVerified": false,
+  "nodeMasksChanged": false,
+  "metadataWrites": false,
+  "sourceAuxPairingPending": true
+}

@@ -1,0 +1,33 @@
+{
+  "status": "PASS_HOST_ONLY",
+  "versionCode": 302,
+  "versionName": "0.302",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.302-build302-Final-Caller-Test-KernelSU.zip",
+  "zipSHA256": "f182ecb1cadb361fe5602502657fbb394e6e8a62685b5706e9228700bb9ffc1e",
+  "zipBytes": 909584064,
+  "zipMemberCount": 245,
+  "zipHardlinkedToEvidence": true,
+  "changedModuleFiles": [
+    ".guard-proof",
+    "README.md",
+    "controls.zip",
+    "customize.sh",
+    "install.sha256",
+    "module.prop",
+    "profiles/popsicle-os4050/scripts/native.js",
+    "profiles/pudding-os4050/scripts/native.js",
+    "runtime.sha256",
+    "service.sh",
+    "source-scripts.json"
+  ],
+  "sourceAlgorithmPayloadsPreserved": true,
+  "frozen301Unchanged": true,
+  "onlyTwoNativeRoutesChanged": true,
+  "runtimeIndexSHA256": "0231dcc0c7b5f51902e8ebd19933c308c8bcc38db06002447edc21b79f83b57c",
+  "pCheck": "",
+  "diagnostics301Preserved": true,
+  "overlayReceiptSHA256": "180b06be05be8d54964e04eceafb0293c2e9f4d673b9f7d7ab5b5de6eeea80d3",
+  "phoneAccessed": false,
+  "deviceVerified": false,
+  "nativeCrashFixed": false
+}

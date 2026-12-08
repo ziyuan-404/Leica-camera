@@ -1,0 +1,22 @@
+{
+  "status": "PASS_TEST_ZIP",
+  "version": 423,
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.423-build423-M10R-Editor-Label-Test-KernelSU.zip",
+  "sha256": "0f1a688c89773a834f47a0094a0b5f1949630a836dd11c8bb92fa69ce2290089",
+  "bytes": 964115396,
+  "entries": 295,
+  "apkSHA256": "83204a48e72e743f9af22090b6a6318575014ae9a905fecac5b9977f45bfb715",
+  "moduleTreeSHA256": "cd6d6278867a4dab60f83575f9f698013ff157716ced914983cc7ce424c852b8",
+  "changed": [
+    ".guard-proof",
+    "Leica-camera-0.422-build422.apk",
+    "Leica-camera-0.423-build423.apk",
+    "README.md",
+    "controls.zip",
+    "customize.sh",
+    "install.sha256",
+    "module.prop",
+    "runtime.sha256",
+    "service.sh"
+  ]
+}

@@ -1,0 +1,367 @@
+--- baseline/LeicaFlavor.java
++++ lite/LeicaFlavor.java
+@@ -34,7 +34,6 @@
+     static final String NEZHA_CAMERA_SHA = "a53caba631d2e76510546e351f2cd24c5259c08383a9825d59a19e845fb3e7b0";
+     static final String APK_SHA = "d378b495e71f6fa416adf3513e6d56acee4c8309371ac837f0bc28c9a0f7fca7";
+     static final String NEZHA_STOCK_CAMERA_SHA = "4637b77d5b365260f8089318179206d42d0ba842fb08109f203f1ea9d3908f63";
+-    static final String NEZHA_STOCK_EDITOR_SHA = "ea1cd5c1dd7a8fcbefe8512c1cc4bf8d214ce8ae8900798e5c3ebf1c7488e34c";
+     static final String NEZHA_STOCK_FEATURE = "뾓뾟뾝뿞뾝뾙뿞뾔뾕뾆뾙뾓뾕뿞뾾뾕뾊뾘뾑";
+     static final String HONGKONG = "쿤쿨쿪쾩쿪쿮쾩쿣쿢쿱쿮쿤쿢쾩쿏쿨쿩쿠쿬쿨쿩쿠";
+     static final String COMMON = "ꐵꐹꐻꑸꐻꐿꑸꐲꐳꐠꐿꐵꐳꑸꐵꐹꐻꐻꐹꐸꑸꐕꐹꐻꐻꐹꐸ";
+@@ -89,34 +88,7 @@
+         StringBuilder out = new StringBuilder(); for (byte v : digest.digest()) out.append(String.format(Locale.ROOT, "%02x", v & 255));
+         return out.toString();
+     }
+-    static void installGalleryMomentEntry(XC_LoadPackage.LoadPackageParam lp) throws Throwable {
+-        // Exact installed official editor; retain account, upload and algorithm code.
+-        android.util.Log.i("LeicaGalleryEntry","editor_load_seen");
+-        String editorSha = sha256(lp.appInfo.sourceDir);
+-        if ("nezha".equals(Build.DEVICE) && NEZHA_STOCK_EDITOR_SHA.equals(editorSha)) {
+-            log("GALLERY_ENTRY_STOCK_NATIVE sha=" + editorSha);
+-            try { GalleryMomentEntry.install(lp.classLoader); }
+-            catch(Throwable e){android.util.Log.i("LeicaGalleryEntry","provider_hook_failed="+e.getClass().getSimpleName());}
+-            return;
+-        }
+-        if (!"92049bff99de111fd59d3838d461019ea0c4b3b58a024ba9bf8da68df40c7e07".equals(editorSha)) {
+-            android.util.Log.i("LeicaGalleryEntry","identity_rejected"); log("GALLERY_ENTRY_REJECTED editor identity"); return;
+-        }
+-        M9NeutralPostprocess.install(lp);
+-        EditorLeicaIdentity.install(lp.classLoader);
+-        if ("com.miui.mediaeditor".equals(lp.processName)) {
+-            try { PortraitCompatibility.installEditor(lp.classLoader); }
+-            catch (Throwable error) { log("REFOCUS_COMPAT_FAILED " + error); }
+-        }
+-        MomentActivation.install(lp.classLoader);
+-        try { GalleryMomentEntry.install(lp.classLoader); }
+-        catch(Throwable e){android.util.Log.i("LeicaGalleryEntry","provider_hook_failed="+e.getClass().getSimpleName());}
+-    }
+-
+     @Override public void handleLoadPackage(XC_LoadPackage.LoadPackageParam lp) throws Throwable {
+-        if ("com.miui.mediaeditor".equals(lp.packageName)) {
+-            installGalleryMomentEntry(lp); return;
+-        }
+         if (!PACKAGE.equals(lp.packageName) || !PACKAGE.equals(lp.processName)) return;
+         String actualSha=sha256(lp.appInfo.sourceDir);
+         if ("nezha".equals(Build.DEVICE) && NEZHA_STOCK_CAMERA_SHA.equals(actualSha)) {
+--- baseline/compat/Bridge.java
++++ lite/compat/Bridge.java
+@@ -7,7 +7,6 @@
+ /** Selects one backend per shared module loader and prevents duplicate business installation. */
+ public final class Bridge {
+     public static final String CAMERA_PACKAGE = "com.android.camera";
+-    public static final String EDITOR_PACKAGE = "com.miui.mediaeditor";
+ 
+     private static volatile HookBackend activeBackend;
+     private static final Map<InstallKey, InstallState> INSTALLS = new HashMap<>();
+@@ -15,7 +14,7 @@
+     private Bridge() {}
+ 
+     public static boolean isScopedPackage(String packageName) {
+-        return CAMERA_PACKAGE.equals(packageName) || EDITOR_PACKAGE.equals(packageName);
++        return CAMERA_PACKAGE.equals(packageName);
+     }
+ 
+     public static boolean dispatch(HookBackend backend, LoadPackageParam param,
+--- baseline/P.java
++++ lite/P.java
+@@ -1,6 +1,5 @@
+ package com.kobbin.leicaflavor;
+ 
+-import android.os.Build;
+ import java.io.*;
+ import java.nio.charset.StandardCharsets;
+ import java.nio.file.Files;
+@@ -12,11 +11,6 @@
+ 
+ /** Root-owned signed state verification; never touches photographs or accounts. */
+ public final class P {
+-    private static final String EDITOR_PACKAGE="com.miui.mediaeditor";
+-    private static final String EDITOR_AUTHORITY="com.miui.mediaeditor.api";
+-    private static final String EDITOR_SIGNER_SHA256="c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025";
+-    private static final String RUNDIR="/data/adb/leica-camera-runtime";
+-    private static final String MODULEDIR="/data/adb/modules/leica_camera_nezha28";
+     static String digest(File file)throws Exception{
+         MessageDigest sha=MessageDigest.getInstance("SHA-256");byte[] b=new byte[65536];
+         try(InputStream in=new FileInputStream(file)){int n;while((n=in.read(b))!=-1)sha.update(b,0,n);}
+@@ -79,7 +73,7 @@
+             if(!file.getCanonicalPath().startsWith(root.getCanonicalPath()+File.separator))throw new Exception("Y2");
+             if(path.equals("stock-editor.sha256"))stockEditorPolicyIndexed=true;
+             boolean ownApk=path.startsWith("Leica-camera-")&&path.endsWith(".apk");
+-            if(ownApk||path.equals("original-editor.apk")||path.equals("stock-editor.sha256")||path.endsWith(".sh")||path.endsWith(".js")||path.startsWith("bin/"))
++            if(ownApk||path.equals("stock-editor.sha256")||path.endsWith(".sh")||path.endsWith(".js")||path.startsWith("bin/"))
+                 if(!digest(file).equals(row.substring(0,64)))throw new Exception("Y3:"+path);
+             if(ownApk){if(adapter!=null)throw new Exception("Y2");adapter=row.substring(0,64);}
+         }
+@@ -105,62 +99,6 @@
+         // /data/app update and PackageManager correctly refuses to uninstall it.
+         return !system||path.startsWith("/data/app/");
+     }
+-    private static final class EditorSnapshot{
+-        String path="",sha="";
+-        long version;
+-        final java.util.List<String> parts=new java.util.ArrayList<>();
+-        final java.util.List<String> signers=new java.util.ArrayList<>();
+-        int moduleEnabled=-1;
+-        boolean editorScope;
+-        boolean cameraScope;
+-        String scopeError;
+-    }
+-    private static String signatureSha(android.content.pm.Signature signer)throws Exception{
+-        byte[] sha=MessageDigest.getInstance("SHA-256").digest(signer.toByteArray());
+-        StringBuilder hex=new StringBuilder();for(byte value:sha)hex.append(String.format("%02x",value&255));return hex.toString();
+-    }
+-    private static EditorSnapshot editorSnapshot()throws Exception{
+-        EditorSnapshot state=new EditorSnapshot();
+-        String path=applicationPath(EDITOR_PACKAGE);
+-        if(path!=null){state.path=path;state.sha=digest(new File(path));state.parts.add(path);}
+-        Object manager=Class.forName("android.app.AppGlobals").getMethod("getPackageManager").invoke(null);
+-        android.content.pm.PackageInfo info=(android.content.pm.PackageInfo)Class.forName("android.content.pm.IPackageManager")
+-            .getMethod("getPackageInfo",String.class,long.class,int.class).invoke(manager,EDITOR_PACKAGE,0x08000000L,0);
+-        state.version=info==null?0:info.getLongVersionCode();
+-        if(info!=null&&info.applicationInfo!=null&&info.applicationInfo.splitSourceDirs!=null)
+-            for(String part:info.applicationInfo.splitSourceDirs)state.parts.add(part);
+-        if(info!=null&&info.signingInfo!=null)
+-            for(android.content.pm.Signature signer:info.signingInfo.getApkContentsSigners())state.signers.add(signatureSha(signer));
+-        try(android.database.sqlite.SQLiteDatabase db=android.database.sqlite.SQLiteDatabase.openDatabase(
+-                "/data/adb/lspd/config/modules_config.db",null,android.database.sqlite.SQLiteDatabase.OPEN_READONLY
+-                |android.database.sqlite.SQLiteDatabase.NO_LOCALIZED_COLLATORS)){
+-            boolean modern;
+-            try(android.database.Cursor c=db.rawQuery("SELECT name FROM sqlite_master WHERE type='table' AND name='modules_state'",null)){modern=c.moveToFirst();}
+-            try(android.database.Cursor c=db.rawQuery(modern?"SELECT enabled FROM modules_state WHERE module_pkg_name=? AND user_id=0":"SELECT enabled FROM modules WHERE module_pkg_name=?",new String[]{"com.kobbin.leicaflavor"})){
+-                state.moduleEnabled=c.moveToFirst()?c.getInt(0):-1;
+-            }
+-            String query=modern?"SELECT COUNT(*) FROM scope WHERE module_pkg_name=? AND app_pkg_name=? AND user_id=0":"SELECT COUNT(*) FROM scope WHERE mid IN (SELECT mid FROM modules WHERE module_pkg_name=?) AND app_pkg_name=? AND user_id=0";
+-            for(String pkg:new String[]{"com.android.camera",EDITOR_PACKAGE}){
+-                try(android.database.Cursor c=db.rawQuery(query,new String[]{"com.kobbin.leicaflavor",pkg})){
+-                    boolean allowed=c.moveToFirst()&&c.getInt(0)>0;
+-                    if(pkg.equals(EDITOR_PACKAGE))state.editorScope=allowed;else state.cameraScope=allowed;
+-                }
+-            }
+-        }catch(Exception e){state.scopeError=e.getClass().getSimpleName();}
+-        return state;
+-    }
+-    private static void editorState()throws Exception{
+-        EditorSnapshot state=editorSnapshot();
+-        System.out.println("EDITOR_APK="+state.path);
+-        for(String part:state.parts)System.out.println("EDITOR_PART="+part);
+-        System.out.println("EDITOR_SHA="+state.sha);
+-        System.out.println("EDITOR_VERSION="+state.version);
+-        for(String signer:state.signers)System.out.println("EDITOR_SIGNER="+signer);
+-        System.out.println("LSPOSED_MODULE_ENABLED="+state.moduleEnabled);
+-        System.out.println("LSPOSED_CAMERA_SCOPE="+state.cameraScope);
+-        System.out.println("LSPOSED_EDITOR_SCOPE="+state.editorScope);
+-        if(state.scopeError!=null)System.out.println("LSPOSED_SCOPE_QUERY_UNAVAILABLE="+state.scopeError);
+-    }
+     private static String indexedDigest(File root,String wanted)throws Exception{
+         String found=null;
+         for(String row:new String(index(root),StandardCharsets.UTF_8).split("\n")){
+@@ -169,185 +107,28 @@
+         }
+         if(found==null)throw new Exception("Y2:"+wanted);return found;
+     }
+-    private static String expectedEditorSha(File root)throws Exception{
+-        File policy=new File(root,"stock-editor.sha256");
+-        if(!policy.exists())return indexedDigest(root,"original-editor.apk");
+-        if(!policy.isFile()||Files.isSymbolicLink(policy.toPath())||!"nezha".equals(Build.DEVICE))throw new Exception("H1:stock-editor-policy");
+-        if(!digest(policy).equals(indexedDigest(root,"stock-editor.sha256")))throw new Exception("H1:stock-editor-policy-signature");
+-        String expected=new String(Files.readAllBytes(policy.toPath()),StandardCharsets.US_ASCII).trim();
+-        if(!expected.matches("[0-9a-f]{64}"))throw new Exception("H1:stock-editor-policy-format");
+-        return expected;
+-    }
+-    private static android.content.pm.ProviderInfo resolvedProvider(String authority)throws Exception{
+-        Object manager=Class.forName("android.app.AppGlobals").getMethod("getPackageManager").invoke(null);
+-        Class<?> api=Class.forName("android.content.pm.IPackageManager");
+-        return (android.content.pm.ProviderInfo)api.getMethod("resolveContentProvider",String.class,long.class,int.class)
+-            .invoke(manager,authority,0L,0);
+-    }
+-    private static boolean hasAuthority(String authorities,String expected){
+-        if(authorities==null)return false;
+-        for(String authority:authorities.split(";"))if(expected.equals(authority.trim()))return true;
+-        return false;
+-    }
+-    private static void verifyEditorReady(File root)throws Exception{
+-        EditorSnapshot state=editorSnapshot();
+-        if(!expectedEditorSha(root).equals(state.sha))throw new Exception("H1:editor-sha");
+-        if(!state.signers.contains(EDITOR_SIGNER_SHA256))throw new Exception("H1:editor-signer");
+-        if(state.scopeError!=null)throw new Exception("H1:scope-query");
+-        if(state.moduleEnabled!=1||!state.editorScope)throw new Exception("H1:editor-scope");
+-        android.content.pm.ProviderInfo provider=resolvedProvider(EDITOR_AUTHORITY);
+-        if(provider==null||!EDITOR_PACKAGE.equals(provider.packageName)||!hasAuthority(provider.authority,EDITOR_AUTHORITY))
+-            throw new Exception("H1:provider-owner");
+-        if(provider.applicationInfo==null||!EDITOR_PACKAGE.equals(provider.applicationInfo.packageName))throw new Exception("H1:provider-app");
+-    }
+-    private static long ownerStartTicks(int pid)throws Exception{
+-        String stat=new String(Files.readAllBytes(new File("/proc/"+pid+"/stat").toPath()),StandardCharsets.US_ASCII);
+-        int end=stat.lastIndexOf(") ");if(end<0)throw new Exception("H2:owner-stat");
+-        String[] fields=stat.substring(end+2).trim().split("\\s+");
+-        if(fields.length<=19)throw new Exception("H2:owner-stat");
+-        return Long.parseLong(fields[19]);
+-    }
+-    private static String bootId()throws Exception{
+-        return new String(Files.readAllBytes(new File("/proc/sys/kernel/random/boot_id").toPath()),StandardCharsets.US_ASCII).trim();
+-    }
+-    private static File ownerFile(String kind,String boot,int pid,long start){
+-        return new File(RUNDIR,"provider-holder-"+kind+"."+boot+"."+pid+"."+start);
+-    }
+-    private static boolean ownerActive(File root,int pid,long start,String boot){
+-        try{
+-            if(!boot.equals(bootId())||ownerStartTicks(pid)!=start)return false;
+-            if(!root.getCanonicalPath().equals(new File(MODULEDIR).getCanonicalPath()))return false;
+-            return !new File(root,"disable").exists()&&!new File(root,"remove").exists()
+-                &&!new File("/data/adb/modules_update/leica_camera_nezha28").exists();
+-        }catch(Exception ignored){return false;}
+-    }
+-    private static int currentPid()throws Exception{
+-        return (Integer)Class.forName("android.os.Process").getMethod("myPid").invoke(null);
+-    }
+-    private static int currentUid()throws Exception{
+-        return (Integer)Class.forName("android.os.Process").getMethod("myUid").invoke(null);
+-    }
+-    private static boolean binderAlive(Object provider)throws Exception{
+-        Object binder=Class.forName("android.os.IInterface").getMethod("asBinder").invoke(provider);
+-        Class<?> ib=Class.forName("android.os.IBinder");
+-        return binder!=null&&(Boolean)ib.getMethod("isBinderAlive").invoke(binder)
+-            &&(Boolean)ib.getMethod("pingBinder").invoke(binder);
+-    }
+-    private static void holdEditorProvider(File root,int ownerPid,long ownerTicks,String ownerBoot)throws Exception{
+-        File run=new File(RUNDIR);
+-        File stop=ownerFile("stop",ownerBoot,ownerPid,ownerTicks),ready=ownerFile("ready",ownerBoot,ownerPid,ownerTicks),done=ownerFile("done",ownerBoot,ownerPid,ownerTicks);
+-        Object manager=null,token=null,holder=null,provider=null;
+-        java.lang.reflect.Method remove=null;
+-        boolean acquireAttempted=false,normalRelease=false;
+-        Throwable failure=null;
+-        try{
+-            if(currentUid()!=0)throw new Exception("H2:root-only");
+-            String expected=verify(root);installed(expected);verifyEditorReady(root);
+-            if(!ownerActive(root,ownerPid,ownerTicks,ownerBoot))throw new Exception("H2:owner");
+-            Files.createDirectories(run.toPath());
+-            if(!run.getCanonicalPath().equals(stop.getParentFile().getCanonicalPath())||stop.exists())throw new Exception("H2:stop-state");
+-            if(ready.exists()&&!ready.delete())throw new Exception("H2:ready-state");
+-            if(done.exists()&&!done.delete())throw new Exception("H2:done-state");
+-            Class<?> amClass=Class.forName("android.app.ActivityManager"),iam=Class.forName("android.app.IActivityManager"),ib=Class.forName("android.os.IBinder");
+-            java.lang.reflect.Method acquire=iam.getMethod("getContentProviderExternal",String.class,int.class,ib,String.class);
+-            remove=iam.getMethod("removeContentProviderExternalAsUser",String.class,ib,int.class);
+-            manager=amClass.getMethod("getService").invoke(null);
+-            token=Class.forName("android.os.Binder").getConstructor().newInstance();
+-            acquireAttempted=true;
+-            holder=acquire.invoke(manager,EDITOR_AUTHORITY,0,token,"leica-camera-boot-holder");
+-            if(holder==null)throw new Exception("H3:provider-missing");
+-            provider=holder.getClass().getField("provider").get(holder);
+-            if(provider==null||!binderAlive(provider))throw new Exception("H3:binder-dead");
+-            if(!ownerActive(root,ownerPid,ownerTicks,ownerBoot)||!resolvedOwnerMatches())throw new Exception("H2:owner-changed");
+-            String status="GALLERY_PROVIDER_HOLDER_READY "+currentPid()+" "+ownerPid+" "+ownerTicks+" "+ownerBoot+"\n";
+-            java.nio.file.Path tmp=Files.createTempFile(run.toPath(),"provider-holder-ready-",".tmp");
+-            Files.write(tmp,status.getBytes(StandardCharsets.US_ASCII));
+-            if(!tmp.toFile().setReadable(true,true)||!tmp.toFile().setWritable(true,true))throw new Exception("H2:ready-permissions");
+-            Files.move(tmp,ready.toPath(),java.nio.file.StandardCopyOption.REPLACE_EXISTING,java.nio.file.StandardCopyOption.ATOMIC_MOVE);
+-            System.out.print(status);System.out.flush();
+-            while(!stop.exists()&&ownerActive(root,ownerPid,ownerTicks,ownerBoot)){
+-                if(!binderAlive(provider))throw new Exception("H3:binder-died");
+-                Thread.sleep(1000L);
+-            }
+-        }catch(Throwable error){failure=error;}
+-        finally{
+-            if(acquireAttempted&&manager!=null&&token!=null&&remove!=null){
+-                try{remove.invoke(manager,EDITOR_AUTHORITY,token,0);normalRelease=true;}
+-                catch(Throwable error){if(failure==null)failure=error;}
+-            }else if(acquireAttempted&&failure==null)failure=new Exception("H3:release-unavailable");
+-            provider=null;holder=null;token=null;manager=null;
+-            if(ready.exists())ready.delete();
+-            boolean successful=normalRelease&&failure==null;
+-            String status=successful?"GALLERY_PROVIDER_HOLDER_RELEASED\n":"GALLERY_PROVIDER_HOLDER_FAILED\n";
+-            try{
+-                java.nio.file.Path tmp=Files.createTempFile(run.toPath(),"provider-holder-done-",".tmp");
+-                Files.write(tmp,status.getBytes(StandardCharsets.US_ASCII));
+-                Files.move(tmp,done.toPath(),java.nio.file.StandardCopyOption.REPLACE_EXISTING,java.nio.file.StandardCopyOption.ATOMIC_MOVE);
+-            }catch(Throwable markerError){if(failure==null)failure=markerError;}
+-            if(successful){System.out.print(status);System.out.flush();}
+-            else{System.err.print(status);System.err.flush();}
+-        }
+-        if(failure!=null)throw new Exception("H3:holder",failure);
+-    }
+-    private static boolean resolvedOwnerMatches()throws Exception{
+-        android.content.pm.ProviderInfo provider=resolvedProvider(EDITOR_AUTHORITY);
+-        return provider!=null&&EDITOR_PACKAGE.equals(provider.packageName)&&hasAuthority(provider.authority,EDITOR_AUTHORITY)
+-            &&provider.applicationInfo!=null&&EDITOR_PACKAGE.equals(provider.applicationInfo.packageName);
+-    }
+-    private static void restoreEditorScope(File root)throws Exception{
+-        if(!new String(Files.readAllBytes(new File(root,"editor-scope-preserve").toPath()),StandardCharsets.UTF_8).trim().equals("1"))return;
+-        try(android.database.sqlite.SQLiteDatabase db=android.database.sqlite.SQLiteDatabase.openDatabase(
+-                "/data/adb/lspd/config/modules_config.db",null,android.database.sqlite.SQLiteDatabase.OPEN_READWRITE
+-                |android.database.sqlite.SQLiteDatabase.NO_LOCALIZED_COLLATORS)){
+-            boolean modern;
+-            try(android.database.Cursor c=db.rawQuery("SELECT name FROM sqlite_master WHERE type='table' AND name='modules_state'",null)){modern=c.moveToFirst();}
+-            db.beginTransaction();
+-            try{
+-                String sql=modern?"INSERT OR IGNORE INTO scope(module_pkg_name,app_pkg_name,user_id) VALUES (?,?,0)":"INSERT OR IGNORE INTO scope(mid,app_pkg_name,user_id) SELECT mid,?,0 FROM modules WHERE module_pkg_name=?";
+-                db.execSQL(sql,modern?new Object[]{"com.kobbin.leicaflavor","com.miui.mediaeditor"}:new Object[]{"com.miui.mediaeditor","com.kobbin.leicaflavor"});
+-                db.setTransactionSuccessful();
+-            }finally{db.endTransaction();}
+-        }
+-        Files.write(new File(root,"editor-scope-reboot").toPath(),Files.readAllBytes(new File("/proc/sys/kernel/random/boot_id").toPath()));
+-        System.out.println("GALLERY_EDITOR_SCOPE_RESTORED_REBOOT_REQUIRED");
+-    }
+     public static void main(String[] args)throws Exception{
+         boolean check=args.length==2&&args[0].equals("--check");
+         boolean repair=args.length==2&&args[0].equals("--repair");
+         boolean files=args.length==2&&args[0].equals("--repair-files");
+         boolean uninstall=args.length==2&&args[0].equals("--uninstall");
+-        boolean editor=args.length==2&&args[0].equals("--editor");
+-        boolean scope=args.length==2&&args[0].equals("--restore-editor-scope");
+-        boolean gallery=args.length==2&&args[0].equals("--gallery");
+-        boolean hold=args.length==5&&args[0].equals("--hold-editor-provider");
+-        if(!check&&!repair&&!files&&!uninstall&&!editor&&!scope&&!gallery&&!hold&&args.length!=1)throw new IllegalArgumentException();
+-        File root=new File(args[check||repair||files||uninstall||editor||scope||gallery?1:hold?1:0]).getCanonicalFile();
++        if(!check&&!repair&&!files&&!uninstall&&args.length!=1)throw new IllegalArgumentException("unsupported option");
++        File root=new File(args[check||repair||files||uninstall?1:0]).getCanonicalFile();
+         try{
+-            if(hold){
+-                int ownerPid=Integer.parseInt(args[2]);long ownerTicks=Long.parseLong(args[3]);String ownerBoot=args[4];
+-                if(ownerPid<=0||ownerTicks<=0||!ownerBoot.matches("[0-9a-fA-F-]{36}"))throw new Exception("H2:owner-args");
+-                holdEditorProvider(root,ownerPid,ownerTicks,ownerBoot);
+-                return;
+-            }
+             if(repair||files||uninstall)repairControls(root);
+-            String expected=null;
+-            if(editor||gallery)index(root);else expected=verify(root);
+-            if(gallery)GalleryDiagnostics.snapshot();
+-            else if(editor)editorState();
+-            else if(scope){installed(expected);restoreEditorScope(root);}
+-            else if(uninstall){
++            String expected=verify(root);
++            if(uninstall){
+                 if(!new File(root,"stock-editor.sha256").exists()&&owned("com.android.camera","a53caba631d2e76510546e351f2cd24c5259c08383a9825d59a19e845fb3e7b0",true))System.out.println("LC_CAMERA_UPDATE");
+                 if(owned("com.kobbin.leicaflavor",expected,false))System.out.println("LC_ADAPTER");
+             }else if(!check&&!files)installed(expected);
+         }catch(Exception e){
+-            if(!check&&!editor&&!scope&&!gallery&&!hold&&root.getPath().equals("/data/adb/modules/leica_camera_nezha28")){
++            if(!check&&root.getPath().equals("/data/adb/modules/leica_camera_nezha28")){
+                 new FileOutputStream(new File(root,"disable")).close();
+                 new ProcessBuilder("/system/bin/setprop","sys.leica_camera.guard","blocked").start().waitFor();
+             }
+             Throwable reason=e instanceof java.lang.reflect.InvocationTargetException?((java.lang.reflect.InvocationTargetException)e).getCause():e;
+-            if(hold)System.err.println("GALLERY_PROVIDER_HOLDER_FAILED");
+-            else System.err.println("Leica camera: 状态校验失败，请重新安装正式包并重启。 code="+reason.getClass().getSimpleName()+":"+reason.getMessage());
++            System.err.println("Leica camera: 状态校验失败，请重新安装正式包并重启。 code="+reason.getClass().getSimpleName()+":"+reason.getMessage());
+             System.exit(1);
+         }
+     }
+-}
++}
+REMOVED SOURCE: GalleryMomentEntry.java sha256=6c108ad187f3a91f3e37b8935fb6d408c9412be171eca72928dd7bce5f4d969d
+
+REMOVED SOURCE: GalleryDiagnostics.java sha256=dbfeb78a3eea38b1af5015507ccdf0a7e546640e9a763782056c22c52fd9be60
+
+REMOVED SOURCE: MomentActivation.java sha256=889c31d34013f61a898eaf43282461ae3e8b2d9f84e3478f9cdf18ff5d7841d6
+
+REMOVED SOURCE: MomentTrial.java sha256=0bab48278bccb4cec374a65b58762b1d2de3e9be540cdd49685b7f834176d3ef
+
+REMOVED SOURCE: MomentLicense.java sha256=8ff7ae8ccea653046147394cad7e70038811835f3262c60b0f182043cca2a717
+
+REMOVED SOURCE: EditorLeicaIdentity.java sha256=a0314eb15eafa73246bec10bbe3f967efab328bba937d326218afcc7aa6609e6
+
+REMOVED SOURCE: M9NeutralPostprocess.java sha256=2385caba3c66074450964010ee464fa410d1dc4a2eafd9c6c8cb6f6c4335355f
+
+REMOVED SOURCE: M9NeutralCorrection.java sha256=71c3e0468a93791c5f63d00479a849ecfdcdcfb7cd9115781411b7a5649b9689
+
+REMOVED SOURCE: PortraitCompatibility.java sha256=c58c7c68bec30a653693fed5440b6f9087fc0a818f5e45e7e4685e748241b860

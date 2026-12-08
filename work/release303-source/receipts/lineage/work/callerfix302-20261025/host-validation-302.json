@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "buildReceiptSHA256": "b83508e4784af2a82e107afad77cc62dbdf360ba8a6c5eca2bba3c74a2cedfb0",
+  "sourceReceiptSHA256": "50fd140e25e60427c10f30bd113a4f010e0146c39fefc7445a99ee7a856d57dc",
+  "apkVerification": {
+    "versionCode": 302,
+    "versionName": "0.302",
+    "apkSHA256": "a4c9564a0e02366c7620f49552b19fe2e8cb4266a648fc5123ce98770eb4aa37",
+    "apkBytes": 160663,
+    "certificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "label": "Leica camera",
+    "launcherLabel": "Leica camera",
+    "scope": [
+      "com.android.camera",
+      "com.miui.mediaeditor"
+    ],
+    "badgingVersionLabelVerified": true
+  },
+  "versionMarker302Count": 2,
+  "preR8OnlyLeicaFlavorMarkersChanged": true,
+  "apkMemberDeltaVs301": {
+    "sameMemberInventory": true,
+    "changedMembers": [
+      "AndroidManifest.xml",
+      "META-INF/ANDROIDD.RSA",
+      "META-INF/ANDROIDD.SF",
+      "META-INF/MANIFEST.MF",
+      "classes.dex"
+    ],
+    "onlyManifestDexAndSignatureChanged": true,
+    "allOtherMembersByteIdentical": true,
+    "iconResourceSHA256": {
+      "res/mipmap-anydpi-v26/ic_launcher.xml": "016690dcceaba85850c270aae1c10090518a5c5acafef0460998b1dd40fcb388"
+    },
+    "launcherIconsByteIdentical": true,
+    "baselineDexSHA256": "e4f10fa083d43a4e9fc8464665f4bac771dea25bf9bfd29bbee637ae23ebddc1",
+    "builtDexSHA256": "d0916ef74ddaaec17a2cbaa9f71bd8b1519284ba027c4750138fe9c28a3f7743",
+    "normalizedDexEqualsBaseline": true,
+    "buildMarkerCount": 2
+  },
+  "signerMatchesFrozen301": true,
+  "labelAndLauncherVerified": true,
+  "scopeMatchesFrozen301": true,
+  "sharedBuildAndSigningStateUnchanged": true,
+  "processEnvironmentRestored": true,
+  "source301Unchanged": true,
+  "source301InputsSHA256Before": {
+    "treeSHA256": "65287e9f0de7a9362fb92e3567c55757a43ba31135fc02d9b3fdb035f2432602",
+    "freezeSHA256": "ca25d476c34ed930674755b2e06a7ad8f95ccc3c4f129cbe7a1c5f33389eae1f",
+    "apkSHA256": "2b1695a568e552541715976a6279e8c388103ba23218e9d8ec497097307a85cd",
+    "reportSHA256": "09010f414949b1a852b08747c7d0996c90cacfe4299b769240eb2249c44d383b",
+    "stateSHA256": "09010f414949b1a852b08747c7d0996c90cacfe4299b769240eb2249c44d383b",
+    "buildReceiptSHA256": "2dcfcedb517c11fc3f049c7fa806121d50c89f23d07d6b09f50c1b0fd4e3e074",
+    "hostValidationSHA256": "785ccb67ea8068d5f6d3df25419d92a7412e05f5ff3b8bd5a5726168d73bccd5"
+  },
+  "source301InputsSHA256After": {
+    "treeSHA256": "65287e9f0de7a9362fb92e3567c55757a43ba31135fc02d9b3fdb035f2432602",
+    "freezeSHA256": "ca25d476c34ed930674755b2e06a7ad8f95ccc3c4f129cbe7a1c5f33389eae1f",
+    "apkSHA256": "2b1695a568e552541715976a6279e8c388103ba23218e9d8ec497097307a85cd",
+    "reportSHA256": "09010f414949b1a852b08747c7d0996c90cacfe4299b769240eb2249c44d383b",
+    "stateSHA256": "09010f414949b1a852b08747c7d0996c90cacfe4299b769240eb2249c44d383b",
+    "buildReceiptSHA256": "2dcfcedb517c11fc3f049c7fa806121d50c89f23d07d6b09f50c1b0fd4e3e074",
+    "hostValidationSHA256": "785ccb67ea8068d5f6d3df25419d92a7412e05f5ff3b8bd5a5726168d73bccd5"
+  },
+  "phoneAccessed": false,
+  "zipBuilt": false
+}

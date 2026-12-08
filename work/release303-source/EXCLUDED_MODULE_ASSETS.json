@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "sourceModule": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module",
+  "sourceModuleTreeSHA256": "16bde79973a2114afd3593476e0d3eb690ccbd8602b9d1fbcad3e733f34ab469",
+  "excludedFileCount": 48,
+  "excludedBytes": 1957275705,
+  "exclusions": [
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/.guard-proof",
+      "path": ".guard-proof",
+      "size": 72,
+      "sha256": "520c86f9d5c991a3eb7e7e387252394e30577a1be6d7605a05e5fab82376f7b0",
+      "reason": "generated integrity seal"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/Leica-camera-0.303-build303.apk",
+      "path": "Leica-camera-0.303-build303.apk",
+      "size": 160663,
+      "sha256": "3311200ea610a70bd3831a0fc9d75f467cd57bed23fc0230b37861e8e04e2c13",
+      "reason": "compiled or proprietary APK binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/bin/frida-server",
+      "path": "bin/frida-server",
+      "size": 59171616,
+      "sha256": "4849f595c79dd2e81e026b4a05dd4b282da77ea262eff4812fb734e87fedd91f",
+      "reason": "compiled runtime executable or binary asset"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/bin/leica-loader",
+      "path": "bin/leica-loader",
+      "size": 72743200,
+      "sha256": "fc02221c1acd6d452040df4b18d7c66e47b418273a2552c6651652a69b8bfaff",
+      "reason": "compiled runtime executable or binary asset"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/bin/leica-socket-label.so",
+      "path": "bin/leica-socket-label.so",
+      "size": 7800,
+      "sha256": "0e86137ae99c7eb5f1fd53ce3efaef093dba867070279eaea816dea56da33f4e",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/chi-override.so",
+      "path": "chi-override.so",
+      "size": 7877920,
+      "sha256": "c34b98c3e3477912a1d3facf9d8ee670afe897d29e189e3694bfbe40089a3161",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/controls.zip",
+      "path": "controls.zip",
+      "size": 27453,
+      "sha256": "d3bc9a9a03be7b8bec1c76f095981ba1e86aa18a2adb88ac047521ae1e3bf335",
+      "reason": "generated ZIP packaging artifact"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_o1_sr_tone.minn",
+      "path": "harbo/harbo_o1_sr_tone.minn",
+      "size": 42623996,
+      "sha256": "de220877f5edd773a68c990f78e909c8c581d5217b03109310c33fd48f3a642d",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_ai2x.minn",
+      "path": "harbo/harbo_sr_p1_tele_ai2x.minn",
+      "size": 2710806,
+      "sha256": "a553300dc80b7775fab6ab9833b2e089192129c2d010481f3b950a4611c25d56",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_binning_2x_14frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_binning_2x_14frame.minn",
+      "size": 9515470,
+      "sha256": "857574946b656e3b38eb0068080b2476705144ffb68ea5aef91aa4e22fab4a31",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_binning_2x_8frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_binning_2x_8frame.minn",
+      "size": 2764332,
+      "sha256": "ac67edf6ea7f7d60db0af815c9310ea3afff98d5c6046ee08043daa986ce1aac",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_fullsizequad_4frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_fullsizequad_4frame.minn",
+      "size": 2715518,
+      "sha256": "8d9f8cdf005c67edca3624a93a3a2d301659f5a0c3e5fca859c686d0d4e5a8c2",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_fullsizequad_4frame_moire.minn",
+      "path": "harbo/harbo_sr_p1_tele_fullsizequad_4frame_moire.minn",
+      "size": 2960964,
+      "sha256": "788a12153205508c47cceaa9c6ebbf4410093b757eefce2ea7311f1c0e12cf68",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_iszquad_10frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_iszquad_10frame.minn",
+      "size": 10367756,
+      "sha256": "74c606d88a16348c5599ab1bb3a02ce2a6f4896f9a3e30f93aca314ce6ea9533",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_iszquad_1frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_iszquad_1frame.minn",
+      "size": 2997598,
+      "sha256": "867ad2ae1305e228495374b546d80e87c5c9ae98673b878ba5705fad9a6edf2c",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_iszquad_2x_10frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_iszquad_2x_10frame.minn",
+      "size": 11546046,
+      "sha256": "f4cb83770c433604a70ef3648a23278e09abee4f91e46d02440f655a98a2d9f2",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_iszquad_2x_14frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_iszquad_2x_14frame.minn",
+      "size": 9248142,
+      "sha256": "050ee5ac71beb70bd2c4e29b94b9fb8ab944706405ea03dd900b5802d3d7893e",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_iszquad_4x_10frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_iszquad_4x_10frame.minn",
+      "size": 9646542,
+      "sha256": "0980bd66a2fff52351e86292b80eac50c8c845359b261eb9bd8fa7a466656334",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_iszquad_4x_14frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_iszquad_4x_14frame.minn",
+      "size": 9384252,
+      "sha256": "fbcd5c04bd824c2ef3b3345a3074e13626c4e99ba7711e4ce5692a0a04762b10",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_iszquad_8frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_iszquad_8frame.minn",
+      "size": 7876014,
+      "sha256": "41aaff6635188bf28a4c2bc57c5fcf761d295543dc7c39dd782d6a9da2332d90",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_tele_quad_2x_4frame.minn",
+      "path": "harbo/harbo_sr_p1_tele_quad_2x_4frame.minn",
+      "size": 4992486,
+      "sha256": "e947bbba425b59851da22f23c0dc166f54e0b2d323dc5bbad2dfc9b16ec1fc24",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_wide_fullsizequad_4frame.minn",
+      "path": "harbo/harbo_sr_p1_wide_fullsizequad_4frame.minn",
+      "size": 2895342,
+      "sha256": "208182d553ec1db7707888a25dc65de6d6931aebc645af220e20cebd36916a45",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_wide_iszquad_1frame.minn",
+      "path": "harbo/harbo_sr_p1_wide_iszquad_1frame.minn",
+      "size": 3026374,
+      "sha256": "f67c0101722920d22aaa0338e96ff4087c289de7b00b888a673dd8888e030d44",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/harbo/harbo_sr_p1_wide_iszquad_4frame.minn",
+      "path": "harbo/harbo_sr_p1_wide_iszquad_4frame.minn",
+      "size": 4730366,
+      "sha256": "ed8a471fb0f3b11d9d4af582b304850d22597a6eeec24a765855b81f3259de18",
+      "reason": "proprietary neural model binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/original-camera.apk",
+      "path": "original-camera.apk",
+      "size": 194104651,
+      "sha256": "a53caba631d2e76510546e351f2cd24c5259c08383a9825d59a19e845fb3e7b0",
+      "reason": "compiled or proprietary APK binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/original-editor.apk",
+      "path": "original-editor.apk",
+      "size": 221862902,
+      "sha256": "92049bff99de111fd59d3838d461019ea0c4b3b58a024ba9bf8da68df40c7e07",
+      "reason": "compiled or proprietary APK binary"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/payload.tar",
+      "path": "payload.tar",
+      "size": 719523840,
+      "sha256": "67aec412080074befdb6e1318bc24d22cd2855cd268429a94d69b30cf5d4df66",
+      "reason": "opaque proprietary camera payload archive"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/myron-os4040/chi-override.so",
+      "path": "profiles/myron-os4040/chi-override.so",
+      "size": 7845480,
+      "sha256": "7e9a868185a65de8f47b16ed18534e7190449ad622a2a0fb3865f184afcc64ed",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/myron-os4040/payload-extra.tar",
+      "path": "profiles/myron-os4040/payload-extra.tar",
+      "size": 31866880,
+      "sha256": "91ed9610e99b568f3b259688182ebbf03919cabb4ed4fa59a7fef5b58f5a290d",
+      "reason": "opaque proprietary camera payload archive"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pandora-os4020/chi-override.so",
+      "path": "profiles/pandora-os4020/chi-override.so",
+      "size": 7878248,
+      "sha256": "6786defbd149e48c2a535923ae99ac18a6da27f693bc972a1e5ce83feee0fa46",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pandora-os4020/payload-extra.tar",
+      "path": "profiles/pandora-os4020/payload-extra.tar",
+      "size": 44748800,
+      "sha256": "8a2e8edcd356b918c5a05da581b3002e0037a811c33bc593aa884c5559ac1fbf",
+      "reason": "opaque proprietary camera payload archive"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pandora-os4050/chi-override.so",
+      "path": "profiles/pandora-os4050/chi-override.so",
+      "size": 7845480,
+      "sha256": "b6a5f26f59ec39f5a81a93b512f663ba51c3d4568590f036bfd2c8ada79d8d6a",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pandora-os4050/payload-extra.tar",
+      "path": "profiles/pandora-os4050/payload-extra.tar",
+      "size": 44748800,
+      "sha256": "8a2e8edcd356b918c5a05da581b3002e0037a811c33bc593aa884c5559ac1fbf",
+      "reason": "opaque proprietary camera payload archive"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pandora/chi-override.so",
+      "path": "profiles/pandora/chi-override.so",
+      "size": 7877920,
+      "sha256": "c34b98c3e3477912a1d3facf9d8ee670afe897d29e189e3694bfbe40089a3161",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/popsicle-os4020/chi-override.so",
+      "path": "profiles/popsicle-os4020/chi-override.so",
+      "size": 7878248,
+      "sha256": "4da5f06db28839b02a5954d30e1c87d68c7d8ff95fa649dd82caaac9bfbdc239",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/popsicle-os4020/payload-extra.tar",
+      "path": "profiles/popsicle-os4020/payload-extra.tar",
+      "size": 42178560,
+      "sha256": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b",
+      "reason": "opaque proprietary camera payload archive"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/popsicle-os4050/chi-override.so",
+      "path": "profiles/popsicle-os4050/chi-override.so",
+      "size": 7845480,
+      "sha256": "a74bc941df1709b1024ead010de6ac760ce363b2e4fac9e5994175bf4c7993b1",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/popsicle-os4050/payload-extra.tar",
+      "path": "profiles/popsicle-os4050/payload-extra.tar",
+      "size": 42178560,
+      "sha256": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b",
+      "reason": "opaque proprietary camera payload archive"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/popsicle/chi-override.so",
+      "path": "profiles/popsicle/chi-override.so",
+      "size": 7845480,
+      "sha256": "d8511840243d01d5bad59106bdd6ad0dbbe8cd6b7689f803db157242db7eac00",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/popsicle/payload-extra.tar",
+      "path": "profiles/popsicle/payload-extra.tar",
+      "size": 42178560,
+      "sha256": "a2ed6b68405b6b01395925542dd674fb52159b3b945f9d912891f94e6b3fe824",
+      "reason": "opaque proprietary camera payload archive"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pudding-os4020/chi-override.so",
+      "path": "profiles/pudding-os4020/chi-override.so",
+      "size": 7878248,
+      "sha256": "22b0ed096d0a322a07163006cf58abdc6bdf39a2338809740c5aa2a2d962901c",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pudding-os4020/payload-extra.tar",
+      "path": "profiles/pudding-os4020/payload-extra.tar",
+      "size": 51865600,
+      "sha256": "bd930168632f69ef3360d7719837f9a7768f9c822dcac85f63c4ea502cc4daf3",
+      "reason": "opaque proprietary camera payload archive"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pudding-os4040/chi-override.so",
+      "path": "profiles/pudding-os4040/chi-override.so",
+      "size": 7845480,
+      "sha256": "fddebf88b240f27b98262465c542490c503c479ca72bafabd4a98427b6ede1e4",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pudding-os4040/payload-extra.tar",
+      "path": "profiles/pudding-os4040/payload-extra.tar",
+      "size": 51865600,
+      "sha256": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84",
+      "reason": "opaque proprietary camera payload archive"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pudding-os4050/chi-override.so",
+      "path": "profiles/pudding-os4050/chi-override.so",
+      "size": 7845480,
+      "sha256": "4717e4ff73b77d7a1282940f0afa24c5184b85c6d4c3350ca47f0ad5f11e919b",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pudding-os4050/payload-extra.tar",
+      "path": "profiles/pudding-os4050/payload-extra.tar",
+      "size": 51865600,
+      "sha256": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84",
+      "reason": "opaque proprietary camera payload archive"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pudding/chi-override.so",
+      "path": "profiles/pudding/chi-override.so",
+      "size": 7845480,
+      "sha256": "192aa21941777b9af9857a532bb54c53807c506b8c2e174a7014ec80e6cbb355",
+      "reason": "compiled native shared library"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/profiles/pudding/payload-extra.tar",
+      "path": "profiles/pudding/payload-extra.tar",
+      "size": 51865600,
+      "sha256": "0990628f78a46f2af0c779781691fe37126b4a66b7ad634ea96e2c2df511a681",
+      "reason": "opaque proprietary camera payload archive"
+    }
+  ],
+  "nestedProjectBuiltNativeAssets": [
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/payload.tar::data/vendor/camera/leica-moment-nezha28/m9-runtime/lib/libnezha28_legend_final_selector.so",
+      "path": "data/vendor/camera/leica-moment-nezha28/m9-runtime/lib/libnezha28_legend_final_selector.so",
+      "size": 4064,
+      "sha256": "5148d2a54f9a48325a92bce461c777883344226e3b8f988cf04c89c14ac11a39",
+      "reason": "compiled native library; archived binary intentionally omitted",
+      "sourceCode": "work/18pro-to-17pro-ksu/src/leica-moment-nezha28/legend_final_selector.c"
+    },
+    {
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/payload.tar::data/vendor/camera/leica-moment-nezha28/m9-runtime/lib/libnezha28_m9_dlopen_shim.so",
+      "path": "data/vendor/camera/leica-moment-nezha28/m9-runtime/lib/libnezha28_m9_dlopen_shim.so",
+      "size": 4352,
+      "sha256": "8a41d498129374c83d116e9ca2dd875163d30786a932e095719d30e2becfedd8",
+      "reason": "compiled native library; archived binary intentionally omitted",
+      "sourceCode": "work/18pro-to-17pro-ksu/src/leica-moment-nezha28/m9_dlopen_shim.c"
+    }
+  ]
+}

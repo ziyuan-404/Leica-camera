@@ -1,0 +1,22 @@
+{
+  "status": "PASS_NATIVE_HOST_INTEGRATION",
+  "rows": [
+    {
+      "profile": "myron",
+      "inputSHA256": "7b0469b7fba12f38b16c3872ed46716e2e508765574f9a2fb5441b7b79747ac1",
+      "outputSHA256": "cd405bef3e4b22ba364e27cd97d9d67359f56fd24df956245cc4bce885a9de36"
+    },
+    {
+      "profile": "popsicle",
+      "inputSHA256": "90d14d3889472e1abdecb33de49f54fb8c319c9970b7d21688bf330d07066f53",
+      "outputSHA256": "8a113abda431f003e558b120dca0a14b9877c533c08157a6ad2ff046c9e5c665"
+    },
+    {
+      "profile": "pudding",
+      "inputSHA256": "3052bc0c6b10858d2d6d6603d3c2ad235604df827b9ae332cfae0afb2a66f0c2",
+      "outputSHA256": "566007c0510418ab6afc752fefd67b006cde4eadc4911ceba2b0238eed9204d7"
+    }
+  ],
+  "sourceElfSha256": "0ccb5e69345ff4428f99212ee366d27cf95c297696da8b069363888539d5939e",
+  "notes": "Exact source ELF and exports host mocked; original script outside relocated adapter unchanged; no device runtime validation"
+}

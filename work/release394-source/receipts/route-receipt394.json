@@ -1,0 +1,27 @@
+{
+  "status": "OFFLINE_CANDIDATE",
+  "baseline": 393,
+  "rows": [
+    {
+      "profile": "pudding-os4050",
+      "inputSHA256": "5c69df3d12a9b4e2d5428b843b85c9df6682e942f54b331ee4728c8d1c50ba02",
+      "outputSHA256": "ac316d502361c84056aac1f5e8e764be62a9912ab196900c46d5d850f998a504"
+    },
+    {
+      "profile": "pudding-os4060",
+      "inputSHA256": "6abbd2cd8bae38b7d258f4a609dc495816acf315b4231588de2a9bb3f882afb9",
+      "outputSHA256": "8a3fc5cbccaa3b2b9ba2fed645d6b43894f53f828796c2438657e2adda5e7ef2"
+    },
+    {
+      "profile": "popsicle-os4060",
+      "inputSHA256": "95be340a3236e6c4cbe69ac64dd7d789f45c4e7caeccb660a72e71a1fd729141",
+      "outputSHA256": "9cc9343e2a4c45073d0b68b8e1327755674c752257ac19f020ae2765746f6e6d"
+    },
+    {
+      "profile": "myron-os4060",
+      "inputSHA256": "04b16b678580c998f7d088b449d75a5c6448f1bf6af5b0b1a8551bef2310a1db",
+      "outputSHA256": "5118efeb0a1b2ef466e444a20b2a47ae945564e4e550adc0072957938432316a"
+    }
+  ],
+  "deviceRuntimeTested": false
+}

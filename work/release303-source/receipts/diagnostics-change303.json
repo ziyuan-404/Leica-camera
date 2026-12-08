@@ -1,0 +1,8 @@
+{
+  "baseline": "/Volumes/d/18pm_camera/work/callerfix302-20261025/candidate302/module/diagnostics.sh",
+  "baselineSHA256": "24b6c3242b5762bbfff07c450f0a8df26a0bd4ae58a5733aa4e50a6b481b8562",
+  "candidateSHA256": "22344468657c97763072114675eb57609d726731539036b2e028c369a446f3e2",
+  "changedScope": "crash filtering and component-bounded text tombstones only",
+  "phoneAccessed": false,
+  "nativeCrashFixVerified": false
+}

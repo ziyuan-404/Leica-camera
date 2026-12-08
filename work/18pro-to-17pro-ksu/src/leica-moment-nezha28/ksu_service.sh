@@ -1,0 +1,378 @@
+#!/system/bin/sh
+# Reuse the six field-tested scripts only after checking the actual camera ABI.
+set -eu
+. "${0%/*}/root-runtime.sh"
+# mksh closes high descriptors on exec; use the same ash as KernelSU boot.
+if [ "${1:-}" != ash ]; then
+  exec "$ROOT_BUSYBOX" sh "$0" ash
+fi
+MODDIR=${0%/*}
+BASE=/data/vendor/camera/leica-moment-nezha28
+RUNDIR=/data/adb/leica-camera-runtime
+mkdir -p "$RUNDIR"
+chmod 700 "$RUNDIR"
+exec >> "$RUNDIR/service.log" 2>&1
+echo "START $(date)"
+echo "BOOT_ID $(cat /proc/sys/kernel/random/boot_id)"
+echo "ROOT_RUNTIME framework=$ROOT_FRAMEWORK busybox=$ROOT_BUSYBOX"
+echo 'pending:boot-owner' > "$RUNDIR/gallery-status"
+exec 9> "$RUNDIR/service.lock"
+"$ROOT_BUSYBOX" flock -n 9 || exit 0
+echo waiting-boot > "$RUNDIR/status"
+setprop sys.leica_camera.guard blocked
+setprop sys.leica_camera.runtime pending
+while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done
+[ ! -f "$MODDIR/disable" ] && [ ! -f "$MODDIR/remove" ] || exit 0
+[ "$(getenforce)" = Enforcing ]
+cd "$MODDIR"
+adapter_apk=$(ls "$MODDIR"/Leica-camera-*.apk)
+state_check() {
+  CLASSPATH="$adapter_apk" /system/bin/app_process /system/bin com.kobbin.leicaflavor.P "${1:---repair}" "$MODDIR" 9>&-
+}
+holder_pid=
+holder_stop=
+holder_ready=
+holder_done=
+holder_log=
+holder_owner_pid=
+holder_owner_ticks=
+holder_owner_boot=
+holder_moddir=
+holder_pid_ticks=
+holder_active=0
+holder_failed=0
+holder_cmdline_matches() {
+  [ -n "${1:-}" ] && [ -r "/proc/$1/cmdline" ] || return 1
+  holder_cmdline=$("$ROOT_BUSYBOX" tr '\000' ' ' < "/proc/$1/cmdline" 2>/dev/null) || return 1
+  case "$holder_cmdline" in
+    *"com.kobbin.leicaflavor.P --hold-editor-provider $holder_moddir $holder_owner_pid $holder_owner_ticks $holder_owner_boot"*) return 0;;
+  esac
+  return 1
+}
+holder_child_alive() {
+  [ -n "${holder_pid_ticks:-}" ] && [ -r "/proc/$1/stat" ] || return 1
+  holder_stat=$(cat "/proc/$1/stat") || return 1
+  holder_tail=${holder_stat##*) }
+  holder_state=$(printf '%s\n' "$holder_tail" | "$ROOT_BUSYBOX" awk '{print $1}')
+  case "$holder_state" in Z|X|x) return 1;; esac
+  holder_ticks=$(printf '%s\n' "$holder_tail" | "$ROOT_BUSYBOX" awk '{print $20}')
+  [ "$holder_ticks" = "$holder_pid_ticks" ]
+}
+holder_process_matches() {
+  holder_child_alive "$1" || return 1
+  holder_cmdline_matches "$1" || return 1
+  holder_child_alive "$1"
+}
+holder_stop_owned() {
+  [ -n "${holder_stop:-}" ] || return 0
+  if [ -z "${holder_pid_ticks:-}" ] && [ -n "${holder_pid:-}" ] && [ -r "/proc/$holder_pid/stat" ]; then
+    holder_pid_ticks=$(holder_owner_start_ticks "$holder_pid" 2>/dev/null || true)
+  fi
+  : > "$holder_stop"
+  holder_wait=0
+  while [ -n "${holder_pid:-}" ] && holder_child_alive "$holder_pid" && [ "$holder_wait" -lt 10 ]; do
+    sleep 1
+    holder_wait=$((holder_wait + 1))
+  done
+  if [ -n "${holder_pid:-}" ] && holder_child_alive "$holder_pid"; then
+    kill -TERM "$holder_pid" 2>/dev/null || true
+    holder_wait=0
+    while holder_child_alive "$holder_pid" && [ "$holder_wait" -lt 5 ]; do
+      sleep 1
+      holder_wait=$((holder_wait + 1))
+    done
+  fi
+  if [ -n "${holder_pid:-}" ] && holder_child_alive "$holder_pid"; then
+    echo 'GALLERY_PROVIDER_HOLDER_TERM_TIMEOUT'
+    kill -KILL "$holder_pid" 2>/dev/null || true
+    holder_wait=0
+    while holder_child_alive "$holder_pid" && [ "$holder_wait" -lt 5 ]; do
+      sleep 1
+      holder_wait=$((holder_wait + 1))
+    done
+  fi
+  holder_safe_cleanup=0
+  if [ -n "${holder_pid:-}" ]; then
+    holder_status=$(cat "$holder_done" 2>/dev/null || true)
+    if [ "$holder_status" = GALLERY_PROVIDER_HOLDER_RELEASED ] || \
+        { [ -n "${holder_pid_ticks:-}" ] && ! holder_child_alive "$holder_pid"; } || \
+        { [ -z "${holder_pid_ticks:-}" ] && [ ! -d "/proc/$holder_pid" ]; }; then
+      holder_safe_cleanup=1
+      if ! holder_child_alive "$holder_pid"; then wait "$holder_pid" 2>/dev/null || true; fi
+    else
+      echo 'GALLERY_PROVIDER_HOLDER_STOP_NOT_CONFIRMED: owner marker retained'
+    fi
+  else
+    holder_safe_cleanup=1
+  fi
+  if [ "$holder_safe_cleanup" = 1 ]; then
+    rm -f "$holder_stop" "$holder_ready" "$holder_done"
+  fi
+  holder_pid=
+  holder_active=0
+}
+holder_owner_start_ticks() {
+  holder_stat=$(cat "/proc/$1/stat") || return 1
+  holder_tail=${holder_stat##*) }
+  holder_ticks=$(printf '%s\n' "$holder_tail" | "$ROOT_BUSYBOX" awk '{print $20}')
+  case "$holder_ticks" in ''|*[!0-9]*) return 1;; esac
+  printf '%s\n' "$holder_ticks"
+}
+gallery_holder_start() {
+  [ ! -f "$MODDIR/disable" ] && [ ! -f "$MODDIR/remove" ] || return 1
+  [ ! -d /data/adb/modules_update/leica_camera_nezha28 ] || return 1
+  holder_owner_pid=$$
+  holder_owner_ticks=$(holder_owner_start_ticks "$holder_owner_pid") || return 1
+  holder_owner_boot=$(cat /proc/sys/kernel/random/boot_id) || return 1
+  holder_moddir=$(CDPATH= cd "$MODDIR" && pwd -P) || return 1
+  holder_stop="$RUNDIR/provider-holder-stop.$holder_owner_boot.$holder_owner_pid.$holder_owner_ticks"
+  holder_ready="$RUNDIR/provider-holder-ready.$holder_owner_boot.$holder_owner_pid.$holder_owner_ticks"
+  holder_done="$RUNDIR/provider-holder-done.$holder_owner_boot.$holder_owner_pid.$holder_owner_ticks"
+  holder_log="$RUNDIR/provider-holder.$holder_owner_boot.$holder_owner_pid.$holder_owner_ticks.log"
+  [ ! -e "$holder_stop" ] || return 1
+  rm -f "$holder_ready" "$holder_done"
+  holder_pid_ticks=
+  : > "$holder_log"
+  CLASSPATH="$adapter_apk" /system/bin/app_process /system/bin com.kobbin.leicaflavor.P \
+    --hold-editor-provider "$holder_moddir" "$holder_owner_pid" "$holder_owner_ticks" "$holder_owner_boot" \
+    >> "$holder_log" 2>&1 </dev/null 9>&- &
+  holder_pid=$!
+  holder_expected_ready="GALLERY_PROVIDER_HOLDER_READY $holder_pid $holder_owner_pid $holder_owner_ticks $holder_owner_boot"
+  holder_wait=0
+  while [ "$holder_wait" -lt 20 ]; do
+    if [ -z "$holder_pid_ticks" ] && [ -r "/proc/$holder_pid/stat" ]; then
+      holder_pid_ticks=$(holder_owner_start_ticks "$holder_pid" 2>/dev/null || true)
+    fi
+    if kill -0 "$holder_pid" 2>/dev/null && [ -d "/proc/$holder_pid" ]; then
+      if holder_process_matches "$holder_pid" && [ -f "$holder_ready" ] \
+          && grep -Fx "$holder_expected_ready" "$holder_ready" >/dev/null 2>&1 \
+          && /system/bin/pidof com.miui.mediaeditor >/dev/null 2>&1; then
+        holder_active=1
+        echo 'ready:provider-holder' > "$RUNDIR/gallery-status"
+        echo "GALLERY_PROVIDER_HOLDER_READY pid=$holder_pid owner=$holder_owner_pid"
+        return 0
+      fi
+    fi
+    if [ -f "$holder_done" ] || ! kill -0 "$holder_pid" 2>/dev/null || [ ! -d "/proc/$holder_pid" ]; then break; fi
+    sleep 1
+    holder_wait=$((holder_wait + 1))
+  done
+  holder_failed=1
+  echo 'pending:provider-holder-start' > "$RUNDIR/gallery-status"
+  echo 'GALLERY_PROVIDER_HOLDER_PENDING: startup gate or bounded handshake failed'
+  holder_stop_owned
+  return 1
+}
+gallery_holder_monitor() {
+  [ "$holder_active" = 1 ] || return 0
+  if [ -f "$holder_done" ] || ! holder_process_matches "$holder_pid"; then
+    holder_active=0
+    holder_failed=1
+    echo 'pending:provider-holder-exited' > "$RUNDIR/gallery-status"
+    echo 'GALLERY_PROVIDER_HOLDER_PENDING: provider or owner exited; no automatic restart'
+  fi
+}
+controller_exit() {
+  result=$?
+  set +e
+  holder_stop_owned
+  echo 'pending:provider-owner-stopped' > "$RUNDIR/gallery-status"
+  setprop sys.leica_camera.runtime stopped
+  echo "CONTROLLER_EXIT $(date) result=$result"
+  setprop ctl.start cameraserver
+}
+trap controller_exit EXIT
+trap 'exit 0' HUP INT TERM
+# Unsupported installs intentionally omit the adapter. Authenticate and repair
+# files first; require an active adapter only after the real ABI is supported.
+if ! state_check --repair-files || ! sha256sum -c runtime.sha256 >/dev/null; then
+  touch "$MODDIR/disable"
+  setprop sys.leica_camera.guard blocked
+  echo 'disabled:state-check:reinstall-and-reboot' > "$RUNDIR/status"
+  exit 1
+fi
+echo initializing > "$RUNDIR/status"
+nohup sh "$MODDIR/diagnostics.sh" > "$RUNDIR/diagnostics.log" 2>&1 </dev/null 9>&- &
+. "$MODDIR/platform.sh"
+if ! xiaomi_os_supported; then
+  echo 'unsupported:platform' > "$RUNDIR/status"
+  exit 0
+fi
+if ! camera_abi_supported; then
+  echo "unsupported:${ABI_REASON:-camera-abi}" > "$RUNDIR/status"
+  echo '作者：酷安kobbin；相机底层待适配，未修改系统相机'
+  exit 0
+fi
+if ! state_check; then
+  touch "$MODDIR/disable"
+  setprop sys.leica_camera.guard blocked
+  echo 'disabled:state-check:reinstall-and-reboot' > "$RUNDIR/status"
+  exit 1
+fi
+if ! camera_restore_labels; then
+  echo 'failed:payload-labels:check-service.log' > "$RUNDIR/status"
+  exit 1
+fi
+setprop sys.leica_camera.guard ready
+# Refresh only Gallery's regenerable capability cache; the holder below owns
+# provider readiness and keeps the editor process bound while Gallery reopens.
+echo waiting-unlock > "$RUNDIR/status"
+while [ "$(getprop sys.user.0.ce_available)" != true ]; do sleep 2; done
+. "$MODDIR/camera-install.sh"
+if ! camera_finish_install; then
+  echo 'failed:camera-install:check-camera-preload.log-and-service.log' > "$RUNDIR/status"
+  echo '原签名相机安装未完成，停止底层加载；请检查开机挂载及安装日志'
+  exit 1
+fi
+. "$MODDIR/editor-install.sh"
+if editor_prepare; then
+  if gallery_holder_start; then :; else
+    echo 'pending:editor-or-provider-holder:check-editor-state.log' > "$RUNDIR/gallery-status"
+    echo 'GALLERY_PROVIDER_HOLDER_PENDING: camera runtime remains independent'
+  fi
+else
+  echo 'pending:editor-install-or-scope:check-editor-state.log' > "$RUNDIR/gallery-status"
+  echo 'GALLERY_EDITOR_PENDING: camera runtime remains independent'
+fi
+# Mounts are private to this module; the original partitions are never written.
+am force-stop --user 0 com.android.camera </dev/null >/dev/null 2>&1
+setprop ctl.stop cameraserver
+current=$(sha256sum /odm/lib64/hw/com.qti.chi.override.so | cut -d' ' -f1)
+patched=$(sha256sum "$PROFILE_DIR/chi-override.so" | cut -d' ' -f1)
+original=$(awk '$2=="lib64/hw/com.qti.chi.override.so" {print $1}' "$PROFILE_DIR/stock-native.sha256")
+if [ "$current" = "$patched" ]; then
+    :
+elif [ -n "$original" ] && [ "$current" = "$original" ]; then
+    layer=$BASE/ksu-layer
+    mkdir -p "$layer"
+    mount -t tmpfs -o size=16m,mode=755 leica-camera-ksu "$layer"
+    mkdir -p "$layer/hw"
+    cp "$PROFILE_DIR/chi-override.so" "$layer/hw/com.qti.chi.override.so"
+    chcon -R u:object_r:vendor_file:s0 "$layer"
+    mount -t overlay overlay -o "ro,lowerdir=$layer:/odm/lib64" /odm/lib64
+else
+    echo 'Unknown CHI; refusing to mount'; exit 1
+fi
+if ! awk '$5=="/odm/etc/camera" && /config-delta/ {f=1} END{exit !f}' /proc/self/mountinfo; then
+  # The device rejects case-folded F2FS lower layers; use the same tmpfs pattern as CHI.
+  config_layer=$BASE/config-delta-layer
+  mkdir -p "$config_layer"
+  mount -t tmpfs -o size=420m,mode=755 leica-camera-config "$config_layer"
+  cp -R "$BASE/config-delta/." "$config_layer/"
+  # The private nezha28 libharbo is algo 2.1.6 while this device ships the 2.1.2
+  # harbo_sr_config.json, so AISP SR init aborted and digitally zoomed Legend
+  # snapshots rendered black. Ship the matching original harbo config and models.
+  cp "$MODDIR/harbo/harbo_sr_config.json" "$config_layer/"
+  cp "$MODDIR"/harbo/harbo_sr_p1_*.minn "$MODDIR"/harbo/harbo_o1_sr_tone.minn "$config_layer/"
+  chcon -R u:object_r:vendor_configs_file:s0 "$config_layer"
+  mount -t overlay overlay -o "ro,lowerdir=$config_layer:/odm/etc/camera" /odm/etc/camera
+fi
+setprop ctl.restart vendor.camera-provider || echo "PROVIDER_RESTART_FAILED"
+sleep 2
+last=
+attempts=0
+ready_since=0
+degraded=0
+checks=0
+retry_after=0
+setprop sys.leica_camera.runtime pending
+# Keep operational races out of errexit; integrity/setup failures still fail closed.
+while [ ! -f "$MODDIR/disable" ] && [ ! -f "$MODDIR/remove" ]; do
+  gallery_holder_monitor
+  now=$(cut -d. -f1 /proc/uptime)
+  setprop sys.leica_camera.heartbeat "$now" || true
+  checks=$((checks + 1))
+  if [ "$checks" -ge 20 ] && [ ! -d /data/adb/modules_update/leica_camera_nezha28 ]; then
+    checks=0
+    if ! state_check; then
+      echo 'disabled:state-check:reinstall-and-reboot' > "$RUNDIR/status"
+      exit 1
+    fi
+  fi
+  if [ -f "$RUNDIR/recover-request" ]; then
+    rm -f "$RUNDIR/recover-request"
+    echo "RECOVERY_REQUEST $(date)"
+    # Retained scripts cannot be safely reloaded into a partly initialized PID.
+    last=$(pidof vendor.qti.camera.provider-service_64 || true)
+    ready_since=0
+    setprop sys.leica_camera.runtime pending || true
+    if setprop ctl.restart vendor.camera-provider; then
+      attempts=0; degraded=0; retry_after=0
+      echo waiting-provider > "$RUNDIR/status"
+    else
+      degraded=1
+      setprop sys.leica_camera.runtime degraded || true
+      echo 'degraded:provider-restart:tap-module-action-or-reboot' > "$RUNDIR/status"
+      echo 'RECOVERY_REQUEST_RESTART_FAILED'
+    fi
+  fi
+  target=$(pidof vendor.qti.camera.provider-service_64 || true)
+  if [ "$degraded" = 1 ] && [ "$retry_after" -gt 0 ] && [ "$now" -ge "$retry_after" ]; then
+    active_clients=$(/system/bin/dumpsys media.camera </dev/null 2>/dev/null | awk '/^Active Camera Clients:/ {a=1;next} a && /^Allowed user IDs:/ {a=0} a {print}' | tr -d '[:space:]')
+    if [ "$active_clients" != '[]' ]; then
+      retry_after=$((now + 30))
+      sleep 3
+      continue
+    fi
+    # Bounded bursts separated by a quiet period; never reload a partial PID.
+    echo "RECOVERY_COOLDOWN_RETRY $(date)"
+    last=$target
+    if setprop ctl.restart vendor.camera-provider; then
+      attempts=0; degraded=0; ready_since=0; retry_after=0
+      echo waiting-provider > "$RUNDIR/status"
+    else
+      retry_after=$((now + 120))
+    fi
+  fi
+  if [ -n "$last" ] && [ "$target" = "$last" ] && [ "$ready_since" -gt 0 ] && [ $((now - ready_since)) -ge 60 ]; then
+    attempts=0
+  fi
+  if [ "$target" != "$last" ] || [ -z "$target" ]; then
+    setprop sys.leica_camera.runtime pending || true
+    if [ "$degraded" = 0 ]; then
+      if [ "$attempts" -ge 3 ]; then
+        degraded=1
+        retry_after=$((now + 120))
+        echo 'degraded:recovery-budget:tap-module-action' > "$RUNDIR/status"
+        setprop sys.leica_camera.runtime degraded || true
+        setprop ctl.start cameraserver || true
+        echo "RECOVERY_DEGRADED $(date) target=$target attempts=$attempts"
+      elif [ -z "$target" ]; then
+        echo waiting-provider > "$RUNDIR/status"
+      else
+        echo "loading:$target" > "$RUNDIR/status"
+        echo "RECOVERY_LOAD $(date) previous=$last target=$target attempt=$((attempts + 1))"
+        am force-stop --user 0 com.android.camera </dev/null >/dev/null 2>&1 || true
+        if setprop ctl.stop cameraserver; then
+          sleep 1
+          target=$(pidof vendor.qti.camera.provider-service_64 || true)
+          if [ -n "$target" ]; then
+            attempts=$((attempts + 1))
+            if /system/bin/sh "$MODDIR/session.sh" "$target" "$PROFILE_DIR" 9>&- && [ "$(pidof vendor.qti.camera.provider-service_64 || true)" = "$target" ]; then
+              last=$target
+              ready_since=$(cut -d. -f1 /proc/uptime)
+              setprop sys.leica_camera.heartbeat "$ready_since" || true
+              setprop sys.leica_camera.runtime "ready:$target" || true
+              echo "ready:$target:0.118" > "$RUNDIR/status"
+              echo "READY $(date) provider=$target"
+              rm -f "$RUNDIR/failure-last.txt"
+            else
+              echo "RECOVERY_FAILED $(date) target=$target attempts=$attempts"
+              /system/bin/sh "$MODDIR/diagnostics.sh" export 9>&- >/dev/null 2>&1 || true
+              setprop ctl.restart vendor.camera-provider || echo 'PROVIDER_RESTART_FAILED'
+            fi
+          else
+            echo 'PROVIDER_DISAPPEARED before=session'
+            echo waiting-provider > "$RUNDIR/status"
+          fi
+        else
+          attempts=$((attempts + 1))
+          echo 'CAMERASERVER_STOP_FAILED'
+        fi
+      fi
+    else
+      setprop sys.leica_camera.runtime degraded || true
+    fi
+  fi
+  sleep 3
+done

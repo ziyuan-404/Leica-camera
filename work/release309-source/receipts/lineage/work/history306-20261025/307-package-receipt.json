@@ -1,0 +1,20 @@
+{
+  "versionCode": 307,
+  "versionName": "0.307",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.307-build307-Editor-Task-History-Test-KernelSU.zip",
+  "zipSHA256": "a486e92cf0ea0ce16e1eb081155bb6049fcdd18257149161256b3079d65f8c4a",
+  "zipBytes": 909591921,
+  "zipMemberCount": 245,
+  "runtimeIndexSHA256": "53bdb6e4c1315c3398c8cad7232d93bd9fca510f8f1c277cd3b529c43e2edf5a",
+  "module": "/Volumes/d/18pm_camera/work/history306-20261025/candidate307/module",
+  "moduleTreeSHA256": "66cef6a8cefb677db8448d5f84b0023447963489ae14afe2cb37e1b7db45c371",
+  "finalSelection": "/Volumes/d/18pm_camera/work/history306-20261025/final-selection-307.json",
+  "finalSelectionSHA256": "acb49bcf2c9fdad5c63f2506d6b4ea7f760dc2e10c9470dab68e7e57f57d0ea2",
+  "deviceResultSHA256": "08f29c38da85dff86e1f147ae28f36504067a7b856c562e7ed0bb7294ff907a4",
+  "allMembersVerified": true,
+  "zipHardlinkedToEvidence": true,
+  "phoneVerified": true,
+  "zipBuilt": true,
+  "verifiedDevice": "pandora",
+  "otherDevicesNotPhysicallyVerified": true
+}

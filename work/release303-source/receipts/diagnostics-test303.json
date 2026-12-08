@@ -1,0 +1,14 @@
+{
+  "status": "PASS_HOST_ONLY",
+  "candidateSHA256": "22344468657c97763072114675eb57609d726731539036b2e028c369a446f3e2",
+  "realTombstones": {
+    "provider": 27,
+    "app": 0,
+    "server": 0,
+    "excluded": 5
+  },
+  "javaNativeMix": true,
+  "exactProcessNames": true,
+  "componentRetentionCaps": true,
+  "phoneAccessed": false
+}

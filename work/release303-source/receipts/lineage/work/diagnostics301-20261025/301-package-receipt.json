@@ -1,0 +1,29 @@
+{
+  "status": "PASS_HOST_ONLY",
+  "versionCode": 301,
+  "versionName": "0.301",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.301-build301-Diagnostics-Test-KernelSU.zip",
+  "zipSHA256": "109faa4f1ce56aeaab6d6a49e5239465222c7414d8d8a6cd3d3e76ee974eaa0a",
+  "zipBytes": 909583726,
+  "zipMemberCount": 245,
+  "zipHardlinkedToEvidence": true,
+  "changedModuleFiles": [
+    ".guard-proof",
+    "README.md",
+    "controls.zip",
+    "customize.sh",
+    "diagnostics.sh",
+    "install.sha256",
+    "module.prop",
+    "runtime.sha256",
+    "service.sh"
+  ],
+  "imagingFilesPreserved": true,
+  "frozen300Unchanged": true,
+  "runtimeIndexSHA256": "46b701c9c43b51e791f4c8fe08f805fa1acc4c6759772770101d93cc338e1d65",
+  "pCheck": "",
+  "diagnosticsSHA256": "24b6c3242b5762bbfff07c450f0a8df26a0bd4ae58a5733aa4e50a6b481b8562",
+  "phoneAccessed": false,
+  "deviceVerified": false,
+  "nativeCrashFixed": false
+}

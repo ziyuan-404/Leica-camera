@@ -1,0 +1,61 @@
+{
+  "versionCode": 308,
+  "versionName": "0.308",
+  "variant": "full",
+  "apk": "/Volumes/d/18pm_camera/work/myron4050-20261026/build-output-308/308/leica-camera-0.308-build308.apk",
+  "apkSHA256": "3bed091d32612d52e560592737edfe264f2c43f539a7eef3ac978ee0e169d323",
+  "apkBytes": 164759,
+  "sourceDir": "/Volumes/d/18pm_camera/work/myron4050-20261026/app-src308",
+  "sourceTreeSHA256": "0ef0be6bc6dcdb36aa59cd1ce445b52433b7e708ba7307d2d6d25087bb59af88",
+  "sourceFreeze": "/Volumes/d/18pm_camera/work/myron4050-20261026/source-freeze-308.json",
+  "sourceFreezeSHA256": "3d60028a04b5c0153cfae0914f3aae3d803dbc42e0da8de8a9f4647c98b68df6",
+  "sourceFreezeManifest": "/Volumes/d/18pm_camera/work/history306-20261025/app-src307.SHA256SUMS",
+  "sourceFreezeManifestSHA256": "9c6880c2a2d362e401aa50b13da05f6d8ff434328a33327e32a1c3e2092b82cc",
+  "baselineVersionCode": 307,
+  "baselineVersionName": "0.307",
+  "baselineApk": "/Volumes/d/18pm_camera/work/history306-20261025/build-output-307/307/leica-camera-0.307-build307.apk",
+  "baselineApkSHA256": "91b227939b7aaeca4f1730bf24ce0faf555611b34d6b130b2a84a4c4ffa3746b",
+  "baselineBuildReceiptSHA256": "9057afcbe8c34d5ac914225e7b45a09b20a397fd4e46dc482fb7cf10de2904db",
+  "preR8ClassDeltaVs307": {
+    "classes307TreeSHA256": "99e5850ad5d40920200f08e04138ac0db4975face70b2dc0782b124ba908b35f",
+    "classes308TreeSHA256": "39597a7c3c8c8828aa02cac608c8725e20d636a58ac9127a82d5d92712b5e419",
+    "onlyVersionMarkerClassChanged": [
+      "com/kobbin/leicaflavor/LeicaFlavor.class"
+    ]
+  },
+  "normalizedDexMatches307AfterVersionMarker": true,
+  "apkMemberDeltaVs307": {
+    "sameMemberInventory": true,
+    "changedMembers": [
+      "AndroidManifest.xml",
+      "META-INF/ANDROIDD.RSA",
+      "META-INF/ANDROIDD.SF",
+      "META-INF/MANIFEST.MF",
+      "classes.dex"
+    ],
+    "nonRuntimeAndSignatureMembersByteIdentical": true
+  },
+  "launcherIconsByteIdenticalTo307": true,
+  "generatedBuilderSHA256": "4ff8da8246e6ae7c8b337adecb60ee33e8e274bdefbfecc850324a5e3b28f28b",
+  "buildStdoutLog": "/Volumes/d/18pm_camera/work/myron4050-20261026/build-stdout-308.log",
+  "buildStdoutLogSHA256": "38feaf8dd669a3dd18b99c0617341b926ffed911a9ca45959ddf6369d7f9344a",
+  "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+  "signingPublicKeySHA256": "93e0a6dea6fcf461c8fd3255198d7179b47cc64a9565a4a0235291fb2c2b318e",
+  "applicationLabel": "Leica camera",
+  "launcherLabel": "Leica camera",
+  "scope": [
+    "com.android.camera",
+    "com.miui.mediaeditor"
+  ],
+  "editorTaskHistoryMainSelfCheck": {
+    "status": "PASS",
+    "stdout": "PASS: editor task history scope, nested context, gate consumption and thread isolation checks",
+    "returnCode": 0,
+    "checks": [
+      "EditorTaskHistory.main source self-check"
+    ]
+  },
+  "phoneVerified": false,
+  "zipBuilt": false,
+  "sourceFileCount": 37
+}

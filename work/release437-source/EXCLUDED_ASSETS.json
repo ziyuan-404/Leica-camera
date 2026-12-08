@@ -1,0 +1,429 @@
+[
+  {
+    "destination": "app-src/assets/m10r-legendary/r4-bottom-resource-container.zip",
+    "origin": "work/camera-update437-20261114/app-src/assets/m10r-legendary/r4-bottom-resource-container.zip",
+    "bytes": 96460666,
+    "sha256": "ad227a08ac54737652257a47c250de539b728fb26062ad096dec9be9b862ce53",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/.guard-proof",
+    "origin": "work/camera-update437-20261114/candidate-437/module/.guard-proof",
+    "bytes": 72,
+    "sha256": "a8510f077b006a822d2751ad4860cd2c08daaa7db703b8a772f192cdf6788fb7",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/Leica-camera-0.437-build437.apk",
+    "origin": "work/camera-update437-20261114/candidate-437/module/Leica-camera-0.437-build437.apk",
+    "bytes": 96732155,
+    "sha256": "bf2af5f0ace10929620df7de42aa53bb9b27316ffad0a28a90a3f6051509d030",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/bin/frida-server",
+    "origin": "work/camera-update437-20261114/candidate-437/module/bin/frida-server",
+    "bytes": 59171616,
+    "sha256": "4849f595c79dd2e81e026b4a05dd4b282da77ea262eff4812fb734e87fedd91f",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/bin/leica-loader",
+    "origin": "work/camera-update437-20261114/candidate-437/module/bin/leica-loader",
+    "bytes": 72743200,
+    "sha256": "fc02221c1acd6d452040df4b18d7c66e47b418273a2552c6651652a69b8bfaff",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/bin/leica-socket-label.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/bin/leica-socket-label.so",
+    "bytes": 7800,
+    "sha256": "0e86137ae99c7eb5f1fd53ce3efaef093dba867070279eaea816dea56da33f4e",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/chi-override.so",
+    "bytes": 7877920,
+    "sha256": "c34b98c3e3477912a1d3facf9d8ee670afe897d29e189e3694bfbe40089a3161",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/controls.zip",
+    "origin": "work/camera-update437-20261114/candidate-437/module/controls.zip",
+    "bytes": 31007,
+    "sha256": "4cadeedec66e44b86237634bb7ddc136185eb1aa0553a6244883e51abba1c8a2",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_o1_sr_tone.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_o1_sr_tone.minn",
+    "bytes": 42623996,
+    "sha256": "de220877f5edd773a68c990f78e909c8c581d5217b03109310c33fd48f3a642d",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_ai2x.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_ai2x.minn",
+    "bytes": 2710806,
+    "sha256": "a553300dc80b7775fab6ab9833b2e089192129c2d010481f3b950a4611c25d56",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_binning_2x_14frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_binning_2x_14frame.minn",
+    "bytes": 9515470,
+    "sha256": "857574946b656e3b38eb0068080b2476705144ffb68ea5aef91aa4e22fab4a31",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_binning_2x_8frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_binning_2x_8frame.minn",
+    "bytes": 2764332,
+    "sha256": "ac67edf6ea7f7d60db0af815c9310ea3afff98d5c6046ee08043daa986ce1aac",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_fullsizequad_4frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_fullsizequad_4frame.minn",
+    "bytes": 2715518,
+    "sha256": "8d9f8cdf005c67edca3624a93a3a2d301659f5a0c3e5fca859c686d0d4e5a8c2",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_fullsizequad_4frame_moire.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_fullsizequad_4frame_moire.minn",
+    "bytes": 2960964,
+    "sha256": "788a12153205508c47cceaa9c6ebbf4410093b757eefce2ea7311f1c0e12cf68",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_iszquad_10frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_iszquad_10frame.minn",
+    "bytes": 10367756,
+    "sha256": "74c606d88a16348c5599ab1bb3a02ce2a6f4896f9a3e30f93aca314ce6ea9533",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_iszquad_1frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_iszquad_1frame.minn",
+    "bytes": 2997598,
+    "sha256": "867ad2ae1305e228495374b546d80e87c5c9ae98673b878ba5705fad9a6edf2c",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_iszquad_2x_10frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_iszquad_2x_10frame.minn",
+    "bytes": 11546046,
+    "sha256": "f4cb83770c433604a70ef3648a23278e09abee4f91e46d02440f655a98a2d9f2",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_iszquad_2x_14frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_iszquad_2x_14frame.minn",
+    "bytes": 9248142,
+    "sha256": "050ee5ac71beb70bd2c4e29b94b9fb8ab944706405ea03dd900b5802d3d7893e",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_iszquad_4x_10frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_iszquad_4x_10frame.minn",
+    "bytes": 9646542,
+    "sha256": "0980bd66a2fff52351e86292b80eac50c8c845359b261eb9bd8fa7a466656334",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_iszquad_4x_14frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_iszquad_4x_14frame.minn",
+    "bytes": 9384252,
+    "sha256": "fbcd5c04bd824c2ef3b3345a3074e13626c4e99ba7711e4ce5692a0a04762b10",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_iszquad_8frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_iszquad_8frame.minn",
+    "bytes": 7876014,
+    "sha256": "41aaff6635188bf28a4c2bc57c5fcf761d295543dc7c39dd782d6a9da2332d90",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_tele_quad_2x_4frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_tele_quad_2x_4frame.minn",
+    "bytes": 4992486,
+    "sha256": "e947bbba425b59851da22f23c0dc166f54e0b2d323dc5bbad2dfc9b16ec1fc24",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_wide_fullsizequad_4frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_wide_fullsizequad_4frame.minn",
+    "bytes": 2895342,
+    "sha256": "208182d553ec1db7707888a25dc65de6d6931aebc645af220e20cebd36916a45",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_wide_iszquad_1frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_wide_iszquad_1frame.minn",
+    "bytes": 3026374,
+    "sha256": "f67c0101722920d22aaa0338e96ff4087c289de7b00b888a673dd8888e030d44",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/harbo/harbo_sr_p1_wide_iszquad_4frame.minn",
+    "origin": "work/camera-update437-20261114/candidate-437/module/harbo/harbo_sr_p1_wide_iszquad_4frame.minn",
+    "bytes": 4730366,
+    "sha256": "ed8a471fb0f3b11d9d4af582b304850d22597a6eeec24a765855b81f3259de18",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/original-camera.apk",
+    "origin": "work/camera-update437-20261114/candidate-437/module/original-camera.apk",
+    "bytes": 194104651,
+    "sha256": "a53caba631d2e76510546e351f2cd24c5259c08383a9825d59a19e845fb3e7b0",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/original-editor.apk",
+    "origin": "work/camera-update437-20261114/candidate-437/module/original-editor.apk",
+    "bytes": 221862902,
+    "sha256": "92049bff99de111fd59d3838d461019ea0c4b3b58a024ba9bf8da68df40c7e07",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/payload.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/payload.tar",
+    "bytes": 719523840,
+    "sha256": "67aec412080074befdb6e1318bc24d22cd2855cd268429a94d69b30cf5d4df66",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/myron-os4040/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/myron-os4040/chi-override.so",
+    "bytes": 7845480,
+    "sha256": "7e9a868185a65de8f47b16ed18534e7190449ad622a2a0fb3865f184afcc64ed",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/myron-os4040/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/myron-os4040/payload-extra.tar",
+    "bytes": 31866880,
+    "sha256": "316f3fcb68c94e6e1f77a78167659eb338dc9775d186fba7f9b5f93fc6affa3c",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/myron-os4050/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/myron-os4050/chi-override.so",
+    "bytes": 7861864,
+    "sha256": "a721835132619273a12d9f37d9de9f69760317a8f37440862345e2c5eae06376",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/myron-os4050/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/myron-os4050/payload-extra.tar",
+    "bytes": 31866880,
+    "sha256": "c3310f60f658e796fe3f2a529641137ccec836345990652df7bd3675638b7fd7",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/myron-os4060/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/myron-os4060/chi-override.so",
+    "bytes": 7861864,
+    "sha256": "9c519cd676c5e9cca91cb5949504a5dfea4ab3d54759e3070c98f039cadbc878",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/myron-os4060/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/myron-os4060/payload-extra.tar",
+    "bytes": 31866880,
+    "sha256": "a6d9184f0c3c0c5b8a1401d03fa4ce574c7e8bb6b3443dfc9b812793332e4f4f",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pandora/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pandora/chi-override.so",
+    "bytes": 7877920,
+    "sha256": "c34b98c3e3477912a1d3facf9d8ee670afe897d29e189e3694bfbe40089a3161",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pandora-os4020/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pandora-os4020/chi-override.so",
+    "bytes": 7878248,
+    "sha256": "6786defbd149e48c2a535923ae99ac18a6da27f693bc972a1e5ce83feee0fa46",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pandora-os4020/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pandora-os4020/payload-extra.tar",
+    "bytes": 44748800,
+    "sha256": "8a2e8edcd356b918c5a05da581b3002e0037a811c33bc593aa884c5559ac1fbf",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pandora-os4050/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pandora-os4050/chi-override.so",
+    "bytes": 7845480,
+    "sha256": "b6a5f26f59ec39f5a81a93b512f663ba51c3d4568590f036bfd2c8ada79d8d6a",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pandora-os4050/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pandora-os4050/payload-extra.tar",
+    "bytes": 44748800,
+    "sha256": "26d92fe681d81bf50eb85c754d999e1f809ad8dfee06ca32ae3951e6ae797af5",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pandora-os4060/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pandora-os4060/chi-override.so",
+    "bytes": 7845480,
+    "sha256": "7e2f1d566236c114bb8eebbd2d4d233a4266d1c7d6365cb8f0ec72eedc7900cf",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pandora-os4060/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pandora-os4060/payload-extra.tar",
+    "bytes": 44748800,
+    "sha256": "e45f856c4633e010eacffa1e15a43eaa2dbc0c263e0a5248b4d3e87c397b30de",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/popsicle/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/popsicle/chi-override.so",
+    "bytes": 7845480,
+    "sha256": "d8511840243d01d5bad59106bdd6ad0dbbe8cd6b7689f803db157242db7eac00",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/popsicle/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/popsicle/payload-extra.tar",
+    "bytes": 42178560,
+    "sha256": "a2ed6b68405b6b01395925542dd674fb52159b3b945f9d912891f94e6b3fe824",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/popsicle-os4020/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/popsicle-os4020/chi-override.so",
+    "bytes": 7878248,
+    "sha256": "4da5f06db28839b02a5954d30e1c87d68c7d8ff95fa649dd82caaac9bfbdc239",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/popsicle-os4020/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/popsicle-os4020/payload-extra.tar",
+    "bytes": 42178560,
+    "sha256": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/popsicle-os4050/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/popsicle-os4050/chi-override.so",
+    "bytes": 7845480,
+    "sha256": "a74bc941df1709b1024ead010de6ac760ce363b2e4fac9e5994175bf4c7993b1",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/popsicle-os4050/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/popsicle-os4050/payload-extra.tar",
+    "bytes": 42178560,
+    "sha256": "9fae81fbb02741700e644042495cef9b55a252b18251b4e85ddcfbb0f4851e75",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/popsicle-os4060/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/popsicle-os4060/chi-override.so",
+    "bytes": 7878248,
+    "sha256": "5d46f524aca260f9095acb3032553bc6be87b13c06423a48837923cd5f7c7916",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/popsicle-os4060/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/popsicle-os4060/payload-extra.tar",
+    "bytes": 42178560,
+    "sha256": "7509c13f0da6171efbbc7fddaa04e065aff173e12d8432ae3da3df25e02b3641",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pudding/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pudding/chi-override.so",
+    "bytes": 7845480,
+    "sha256": "192aa21941777b9af9857a532bb54c53807c506b8c2e174a7014ec80e6cbb355",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pudding/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pudding/payload-extra.tar",
+    "bytes": 51865600,
+    "sha256": "0990628f78a46f2af0c779781691fe37126b4a66b7ad634ea96e2c2df511a681",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pudding-os4020/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pudding-os4020/chi-override.so",
+    "bytes": 7878248,
+    "sha256": "22b0ed096d0a322a07163006cf58abdc6bdf39a2338809740c5aa2a2d962901c",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pudding-os4020/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pudding-os4020/payload-extra.tar",
+    "bytes": 51865600,
+    "sha256": "bd930168632f69ef3360d7719837f9a7768f9c822dcac85f63c4ea502cc4daf3",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pudding-os4040/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pudding-os4040/chi-override.so",
+    "bytes": 7845480,
+    "sha256": "fddebf88b240f27b98262465c542490c503c479ca72bafabd4a98427b6ede1e4",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pudding-os4040/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pudding-os4040/payload-extra.tar",
+    "bytes": 51865600,
+    "sha256": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pudding-os4050/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pudding-os4050/chi-override.so",
+    "bytes": 7845480,
+    "sha256": "4717e4ff73b77d7a1282940f0afa24c5184b85c6d4c3350ca47f0ad5f11e919b",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pudding-os4050/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pudding-os4050/payload-extra.tar",
+    "bytes": 51865600,
+    "sha256": "909a82d0f02412c9888e882644c60a37712587bdd4f8fda5f0e901c236831210",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pudding-os4060/chi-override.so",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pudding-os4060/chi-override.so",
+    "bytes": 7845480,
+    "sha256": "52b7eb9b22413218eb884dd1d321b013cda8185152ba8bd3e6a2d622d68681ef",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "module-source/profiles/pudding-os4060/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/candidate-437/module/profiles/pudding-os4060/payload-extra.tar",
+    "bytes": 51865600,
+    "sha256": "43508bcf85155740507b14e4f1d7a4702e8be2c7f8fd7ec5aa558b4feb0081e5",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "build-recipes/patches/profiles/pudding-os4060/payload-extra.tar",
+    "origin": "work/camera-update437-20261114/patches/profiles/pudding-os4060/payload-extra.tar",
+    "bytes": 51865600,
+    "sha256": "43508bcf85155740507b14e4f1d7a4702e8be2c7f8fd7ec5aa558b4feb0081e5",
+    "reason": "binary, archive, model, or generated signature; retained only in source workspace"
+  },
+  {
+    "destination": "release/Leica-camera-0.437-build437-Color-Video-Diagnostics-Test-KernelSU.zip",
+    "origin": "zip/Leica-camera-0.437-build437-Color-Video-Diagnostics-Test-KernelSU.zip",
+    "bytes": 990007322,
+    "sha256": "0e1dd7a5bb9194307c2e87ac2d891a0f9b6605f5da9855a58e97e28494dbbf51",
+    "reason": "release binary kept in original workspace"
+  }
+]

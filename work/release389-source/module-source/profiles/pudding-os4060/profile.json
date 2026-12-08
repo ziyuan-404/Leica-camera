@@ -1,0 +1,48 @@
+{
+  "device": "pudding-os4060",
+  "experimental": true,
+  "deviceTested": false,
+  "identity": "exact OS4.0.6.0 stock core and native/config manifests; core/CHI/engine entry guards host-checked; offline HAL/EI layout comparison passed for experiment only; runtime not tested",
+  "manualProColorCalibrationCopied": false,
+  "m9MainGainFactors": null,
+  "inheritedProfile": "pudding-os4050",
+  "newFirmware": "OS4.0.6.0.XPCCNXM",
+  "candidate": true,
+  "runtimeTested": false,
+  "sourceFirmware": "nezha OS4.0.0.28 source payload/strategy",
+  "sourceStrategy": "Nezha OS4.0.0.28 M3/M9 strategy; 304 shared M9 AWB curves are absent after rollback in 317; main AEC -0.55 EV remains an unverified shared experiment; use this device's own 4060 stock non-policy tuning and retain only its selected frozen381 policy records.",
+  "calibration": "OS4.0.6.0.XPCCNXM stock ODM supplies this device tuning headers and non-policy hardware records; selected same-device frozen381 pudding-os4050 policy records are retained. 304 shared M9 AWB curves were rolled back in 317 and are absent. Main AEC -0.55 EV remains an unverified shared experiment; tele AEC is original; CFA is unchanged. Runtime and saved-image calibration are unverified. The inherited AEC this+0x8484 byte is retained for offline experiment only; its semantic meaning is unproven in both 4050 and 4060.",
+  "runtimeVerified": false,
+  "imageVerified": false,
+  "manualColorCalibration": true,
+  "m9TeleGainFactors": null,
+  "m9NominalAEStops": {
+    "main": -0.55,
+    "tele": null
+  },
+  "enginePorted": true,
+  "coreChiPorted": true,
+  "payload4060Ported": true,
+  "firmware": "OS4.0.6.0.XPCCNXM",
+  "inheritedFirmware": "OS4.0.5.0.XPCCNXM",
+  "sourceOtaSha256": "47addf1094f61d2983a2ca9ab1e36f74eb26721e8c320434ab116b2e32e88e93",
+  "sourceOtaName": "pudding-ota_full-OS4.0.6.0.XPCCNXM-user-17.0-5d79a7942c.zip",
+  "firmwareBuildIncremental": "OS4.0.6.0.XPCCN",
+  "firmwareBuildFingerprint": "Xiaomi/pudding/pudding:16/BQ2A.260225.001-BP2A.250705.008/OS4.0.6.0.XPCCN:user/release-keys",
+  "firmwareAndroidRelease": "16",
+  "firmwareSdk": "36",
+  "calibrationBasis": "this device's OS4.0.6.0 stock tuning headers/non-policy records plus only the selected same-device frozen381 strategy policy records",
+  "offlineReadyForModule": false,
+  "deploymentStatus": "PASS_OFFLINE_EXPERIMENTAL_COMPATIBILITY",
+  "deploymentBlockers": [
+    "Offline experimental compatibility only; not ready for module/device deployment or image claims.",
+    "AEC slot 29 still inherits the semantically unproven this+0x8484 byte from the 4050 route."
+  ],
+  "knownLimits": [
+    "this+0x8484 semantic meaning is unproven in both 4050 and 4060; retain the inherited byte read only for an offline experiment",
+    "no constructor, allocator size, complete C++ type, or full vtable identity was recovered; same high-offset callback accesses establish expected receiver span, not the exact allocation contract",
+    "receiver-relative comparison is limited to the paired HAL/EI FDE bodies and statically tracked register/stack aliases; it is not whole-core data-flow proof",
+    "no Pudding runtime, module deployment, saved-image validation, or same-request standard-antibanding value was observed",
+    "this does not establish whole-core or whole-algorithm ABI equivalence"
+  ]
+}

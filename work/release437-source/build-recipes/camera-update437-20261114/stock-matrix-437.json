@@ -1,0 +1,107 @@
+[
+  {
+    "profile": "myron-os4040",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/release231-20261018/myron/odm",
+    "native": 858,
+    "config": 564,
+    "result": "compatible"
+  },
+  {
+    "profile": "myron-os4050",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/myron4050-20261026/stock/odm",
+    "native": 858,
+    "config": 564,
+    "result": "compatible"
+  },
+  {
+    "profile": "myron-os4060",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/series4060-20261103/myron/stock/odm",
+    "native": 858,
+    "config": 564,
+    "result": "compatible"
+  },
+  {
+    "profile": "pandora-os4020",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/install-20261015/os4020-pandora/odm",
+    "native": 295,
+    "config": 582,
+    "result": "compatible"
+  },
+  {
+    "profile": "pandora-os4050",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/os4050-20261023/pandora/odm",
+    "native": 295,
+    "config": 582,
+    "result": "compatible"
+  },
+  {
+    "profile": "pandora-os4060",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/pandora4060-20261103/stock/odm",
+    "native": 295,
+    "config": 582,
+    "result": "compatible"
+  },
+  {
+    "profile": "popsicle",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/install-20261011/device-bundles/popsicle/odm",
+    "native": 295,
+    "config": 584,
+    "result": "compatible"
+  },
+  {
+    "profile": "popsicle-os4020",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/os4040-20261017/firmware/popsicle/odm",
+    "native": 295,
+    "config": 584,
+    "result": "compatible"
+  },
+  {
+    "profile": "popsicle-os4050",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/os4050-20261023/popsicle/odm",
+    "native": 295,
+    "config": 584,
+    "result": "compatible"
+  },
+  {
+    "profile": "popsicle-os4060",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/series4060-20261103/popsicle/stock/odm",
+    "native": 295,
+    "config": 584,
+    "result": "compatible"
+  },
+  {
+    "profile": "pudding",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/install-20261011/device-bundles/pudding/odm",
+    "native": 302,
+    "config": 566,
+    "result": "compatible"
+  },
+  {
+    "profile": "pudding-os4020",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/install-20261015/os4020-pudding/odm",
+    "native": 302,
+    "config": 566,
+    "result": "compatible"
+  },
+  {
+    "profile": "pudding-os4040",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/os4040-20261017/firmware/pudding/odm",
+    "native": 863,
+    "config": 566,
+    "result": "compatible"
+  },
+  {
+    "profile": "pudding-os4050",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/os4050-20261023/pudding/odm",
+    "native": 863,
+    "config": 566,
+    "result": "compatible"
+  },
+  {
+    "profile": "pudding-os4060",
+    "firmwareFixture": "/Volumes/d/18pm_camera/work/series4060-20261103/pudding/stock/odm",
+    "native": 863,
+    "config": 566,
+    "result": "compatible"
+  }
+]

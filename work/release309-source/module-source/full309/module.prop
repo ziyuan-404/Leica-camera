@@ -1,0 +1,6 @@
+id=leica_camera_nezha28
+name=Leica camera
+version=0.309
+versionCode=309
+author=酷安kobbin
+description=309测试版：修正K90PM OS4.0.5.0 RAW脚本旧核心库指纹导致的加载拒绝；严格校验保留，完整运行与成片待本机验证。

@@ -1,0 +1,40 @@
+--- baseline/GalleryMomentEntry.java
++++ full-readiness/GalleryMomentEntry.java
+@@ -19,6 +19,16 @@
+         if ("method_is_legend_available".equals(method)) return "key_common_is_available";
+         return null;
+     }
++    private static Bundle galleryReadyProbe(int callingUid,int providerPid) {
++        if(!galleryReadyCallerAllowed(callingUid))return null;
++        Bundle result=new Bundle();
++        result.putBoolean("leica_gallery_ready",true);
++        result.putInt("provider_pid",providerPid);
++        return result;
++    }
++    private static boolean galleryReadyCallerAllowed(int callingUid) {
++        return callingUid==0;
++    }
+     static void install(ClassLoader loader) {
+         XposedBridge.hookAllMethods(android.app.Activity.class,"onResume",new XC_MethodHook(){
+             @Override protected void afterHookedMethod(MethodHookParam p) {
+@@ -35,6 +45,10 @@
+         XposedHelpers.findAndHookMethod("com.miui.mediaeditor.provider.MediaEditorProviderForGallery",loader,
+                 "call",String.class,String.class,Bundle.class,new XC_MethodHook(){
+             @Override protected void beforeHookedMethod(MethodHookParam p) {
++                if("leica_camera_gallery_ready_v1".equals((String)p.args[0])) {
++                    p.setResult(galleryReadyProbe(android.os.Binder.getCallingUid(),android.os.Process.myPid()));
++                    return;
++                }
+                 if(key((String)p.args[0])!=null)report((String)p.args[0],"phase=request thread="+Thread.currentThread().getId());
+             }
+             @Override protected void afterHookedMethod(MethodHookParam p) {
+@@ -74,6 +88,8 @@
+                 || !"other".equals(callerKind("PRIVATE_CALLER")) || !"other".equals(schemeKind("PRIVATE_SCHEME"))
+                 || key("method_is_xm_legend_available")!=null || key(null)!=null || key("")!=null)
+             throw new AssertionError("Gallery provider contract whitelist");
+-        System.out.println("Gallery provider contract whitelist passed");
++        if(!galleryReadyCallerAllowed(0)||galleryReadyCallerAllowed(1000)||galleryReadyCallerAllowed(2000))
++            throw new AssertionError("non-root Gallery readiness must fail closed");
++        System.out.println("Gallery provider contract and root-only caller gate checks passed");
+     }
+ }

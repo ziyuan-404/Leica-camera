@@ -1,0 +1,7 @@
+# Private signing inputs remain local.
+**/private.pem
+**/issuer-private.pk8
+*.keystore
+*.jks
+*.p12
+*.pfx

@@ -1,0 +1,15 @@
+{
+  "status": "PASS_EXPERIMENTAL_ZIP",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.389-build389-Four-Device-Experimental-KernelSU.zip",
+  "sha256": "631b81a9831c630bec948d8d33f2dfdb0c895c5fec09d9153e35887fb4ce9224",
+  "bytes": 995566601,
+  "entries": 348,
+  "version": 389,
+  "moduleTree": "bf0ca80cc4c23b3d85fc43b313d8f25a19bc83a5320094dd713323c8cd39181d",
+  "warnings": [
+    "389 M9 bokeh RAW attachments missing",
+    "Other three devices offline only",
+    "M10R derived from M9"
+  ],
+  "phoneVerifiedComplete": false
+}

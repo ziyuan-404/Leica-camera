@@ -1,0 +1,30 @@
+{
+  "device": "myron-os4040",
+  "experimental": true,
+  "deviceTested": false,
+  "identity": "actual ELF and configuration fingerprints",
+  "manualProColorCalibrationCopied": false,
+  "m9MainGainFactors": {
+    "red": 0.95,
+    "blue": 1.1
+  },
+  "baseVersion": 230,
+  "manualColorCalibration": true,
+  "sourceStrategy": "Nezha OS4.0.0.28 M3/M9; shared experimental M9 WB/main-AE compensation; per-device hardware calibration retained",
+  "rawProcessingMethod": "shared 17Pro guarded continuous phase trial",
+  "savedOutputContractsVerified": false,
+  "teleSpecialQueryModeRemapEnabled": false,
+  "phoneVerified": false,
+  "calibration": "304 all-device offline experiment: M9 main AWB R0.95/B1.10 and main AE -0.55 EV; M9 tele AWB R0.95/B1.05; tele AE null (original AEC unchanged); CFA unchanged; device/runtime/image not verified.",
+  "m9TeleGainFactors": {
+    "red": 0.95,
+    "blue": 1.05
+  },
+  "m9NominalAEStops": {
+    "main": -0.55,
+    "tele": null
+  },
+  "runtimeTested": false,
+  "runtimeVerified": false,
+  "imageVerified": false
+}

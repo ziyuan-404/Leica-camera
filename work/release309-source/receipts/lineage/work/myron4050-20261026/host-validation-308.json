@@ -1,0 +1,72 @@
+{
+  "status": "PASS_HOST_ONLY",
+  "buildReceiptSHA256": "aa6f94cbd0c8cd4575d0e7303ebe42c1d99d5b3cb6c74d37a7960b829f3c0760",
+  "sourceReceiptSHA256": "3d60028a04b5c0153cfae0914f3aae3d803dbc42e0da8de8a9f4647c98b68df6",
+  "apkSHA256": "3bed091d32612d52e560592737edfe264f2c43f539a7eef3ac978ee0e169d323",
+  "versionCode": 308,
+  "versionName": "0.308",
+  "applicationLabel": "Leica camera",
+  "launcherLabel": "Leica camera",
+  "scope": [
+    "com.android.camera",
+    "com.miui.mediaeditor"
+  ],
+  "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+  "apkVerification": {
+    "versionCode": 308,
+    "versionName": "0.308",
+    "apkSHA256": "3bed091d32612d52e560592737edfe264f2c43f539a7eef3ac978ee0e169d323",
+    "apkBytes": 164759,
+    "certificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "label": "Leica camera",
+    "launcherLabel": "Leica camera",
+    "scope": [
+      "com.android.camera",
+      "com.miui.mediaeditor"
+    ],
+    "badgingVersionLabelVerified": true
+  },
+  "preR8ClassDeltaPassed": true,
+  "normalizedDexMatches307AfterVersionMarker": true,
+  "apkMemberDeltaPassed": true,
+  "launcherIconsByteIdenticalTo307": true,
+  "editorTaskHistoryMainSelfCheck": {
+    "status": "PASS",
+    "stdout": "PASS: editor task history scope, nested context, gate consumption and thread isolation checks",
+    "returnCode": 0,
+    "checks": [
+      "EditorTaskHistory.main source self-check"
+    ]
+  },
+  "phoneAccessed": false,
+  "deviceVerified": false,
+  "phoneVerified": false,
+  "zipBuilt": false,
+  "sourceDir": "/Volumes/d/18pm_camera/work/myron4050-20261026/app-src308",
+  "sourceTreeSHA256": "0ef0be6bc6dcdb36aa59cd1ce445b52433b7e708ba7307d2d6d25087bb59af88",
+  "sourceFileCount": 37,
+  "sourceFreezeManifest": "/Volumes/d/18pm_camera/work/history306-20261025/app-src307.SHA256SUMS",
+  "sourceFreezeManifestSHA256": "9c6880c2a2d362e401aa50b13da05f6d8ff434328a33327e32a1c3e2092b82cc",
+  "apk": "/Volumes/d/18pm_camera/work/myron4050-20261026/build-output-308/308/leica-camera-0.308-build308.apk",
+  "apkBytes": 164759,
+  "baselineApk": "/Volumes/d/18pm_camera/work/history306-20261025/build-output-307/307/leica-camera-0.307-build307.apk",
+  "baselineApkSHA256": "91b227939b7aaeca4f1730bf24ce0faf555611b34d6b130b2a84a4c4ffa3746b",
+  "preR8ClassDeltaVs307": {
+    "classes307TreeSHA256": "99e5850ad5d40920200f08e04138ac0db4975face70b2dc0782b124ba908b35f",
+    "classes308TreeSHA256": "39597a7c3c8c8828aa02cac608c8725e20d636a58ac9127a82d5d92712b5e419",
+    "onlyVersionMarkerClassChanged": [
+      "com/kobbin/leicaflavor/LeicaFlavor.class"
+    ]
+  },
+  "apkMemberDeltaVs307": {
+    "sameMemberInventory": true,
+    "changedMembers": [
+      "AndroidManifest.xml",
+      "META-INF/ANDROIDD.RSA",
+      "META-INF/ANDROIDD.SF",
+      "META-INF/MANIFEST.MF",
+      "classes.dex"
+    ],
+    "nonRuntimeAndSignatureMembersByteIdentical": true
+  }
+}

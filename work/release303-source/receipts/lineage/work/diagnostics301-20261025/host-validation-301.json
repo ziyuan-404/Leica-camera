@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "buildReceiptSHA256": "2dcfcedb517c11fc3f049c7fa806121d50c89f23d07d6b09f50c1b0fd4e3e074",
+  "sourceReceiptSHA256": "ca25d476c34ed930674755b2e06a7ad8f95ccc3c4f129cbe7a1c5f33389eae1f",
+  "apkVerification": {
+    "versionCode": 301,
+    "versionName": "0.301",
+    "apkSHA256": "2b1695a568e552541715976a6279e8c388103ba23218e9d8ec497097307a85cd",
+    "apkBytes": 160663,
+    "certificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "label": "Leica camera",
+    "launcherLabel": "Leica camera",
+    "scope": [
+      "com.android.camera",
+      "com.miui.mediaeditor"
+    ],
+    "badgingVersionLabelVerified": true
+  },
+  "versionMarker301Count": 2,
+  "preR8OnlyLeicaFlavorMarkersChanged": true,
+  "apkMemberDelta": {
+    "sameMemberInventory": true,
+    "changedMembers": [
+      "AndroidManifest.xml",
+      "META-INF/ANDROIDD.RSA",
+      "META-INF/ANDROIDD.SF",
+      "META-INF/MANIFEST.MF",
+      "classes.dex"
+    ],
+    "onlyManifestDexAndSignatureChanged": true,
+    "allOtherMembersByteIdentical": true,
+    "iconResourceSHA256": {
+      "res/mipmap-anydpi-v26/ic_launcher.xml": "016690dcceaba85850c270aae1c10090518a5c5acafef0460998b1dd40fcb388"
+    },
+    "launcherIconsByteIdentical": true,
+    "dexMarkerCount": 2,
+    "normalizedDexEquals300": true,
+    "dex300SHA256": "6e1139eddd6ba26cf156762249ae817e8d09134f1b040b3e3545b4234684ebd7",
+    "dex301SHA256": "e4f10fa083d43a4e9fc8464665f4bac771dea25bf9bfd29bbee637ae23ebddc1",
+    "normalizedDexSHA256": "6e1139eddd6ba26cf156762249ae817e8d09134f1b040b3e3545b4234684ebd7"
+  },
+  "signerMatchesFrozen300": true,
+  "labelAndLauncherVerified": true,
+  "scopeMatchesFrozen300": true,
+  "sharedBuildAndSigningStateUnchanged": true,
+  "processEnvironmentRestored": true,
+  "source300Unchanged": true,
+  "phoneAccessed": false,
+  "zipBuilt": false
+}

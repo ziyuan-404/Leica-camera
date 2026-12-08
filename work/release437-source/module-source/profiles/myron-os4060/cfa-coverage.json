@@ -1,0 +1,470 @@
+{
+  "device": "myron",
+  "runtimeVerified": false,
+  "imageVerified": false,
+  "releaseReady": false,
+  "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+  "sourceConfigSHA256": "79dc31095a5988dda9798e09020d3893acd033d9233ba4d926f871cd56690f69",
+  "actualConfigSHA256": "3ea21c6aa583b66f093264d8bf2008bc23ece153a23666ee0030294b7cc54df1",
+  "coreSHA256": "821f643b84d3a37e102de68905dc29ca2fe099bfaf73b2e9c1a7573f7117a497",
+  "scriptSHA256": "33ff4f5ff3af1ce05101195df64d85535b83168ca5ae1d80d21572f4e03dd33d",
+  "summary": {
+    "enabledForDeviceTrial": 2,
+    "targetModeMissing": 10,
+    "runtimeVerified": 0,
+    "imageVerified": 0,
+    "unknownSensorModes": "skipped and logged",
+    "otherShapes": "skipped and logged",
+    "modeMapping": "Static same-mode configuration match only; real StartParam routing remains to be verified"
+  },
+  "savedOutputContracts": [],
+  "rows": [
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 0,
+      "sensorModeList": [
+        1,
+        11
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "userAuthorized17ProMethodTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 15,
+      "sensorModeList": [
+        2,
+        12
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": false,
+      "status": "savedOutputContractUnverified",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 2,
+      "sensorModeList": [
+        3,
+        13
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": false,
+      "status": "savedOutputContractUnverified",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 5,
+      "sensorModeList": [
+        4,
+        14
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": false,
+      "status": "savedOutputContractUnverified",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 4,
+      "sensorModeList": [
+        6,
+        16
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": false,
+      "status": "savedOutputContractUnverified",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 10,
+      "sensorModeList": [
+        5,
+        15
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": false,
+      "status": "savedOutputContractUnverified",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "ultra",
+      "sensorType": 2,
+      "physicalId": 3,
+      "sensorMode": 0,
+      "sensorModeList": [
+        1,
+        4,
+        7,
+        9
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 1,
+      "targetBayer": 1,
+      "conversions": {
+        "BGGR": "phase-shift-y"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "userAuthorized17ProMethodTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "ultra",
+      "sensorType": 2,
+      "physicalId": 3,
+      "sensorMode": 4,
+      "sensorModeList": [
+        8
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 1,
+      "targetBayer": 1,
+      "conversions": {
+        "BGGR": "phase-shift-y"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": false,
+      "status": "savedOutputContractUnverified",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "tele",
+      "sensorType": 3,
+      "physicalId": 5,
+      "sensorMode": 0,
+      "sensorModeList": [
+        1,
+        9
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 3,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": false,
+      "status": "savedOutputContractUnverified",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": [
+        4096,
+        4096
+      ],
+      "configuredHeights": [
+        3072,
+        2304
+      ],
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "tele",
+      "sensorType": 3,
+      "physicalId": 5,
+      "sensorMode": 15,
+      "sensorModeList": [
+        2,
+        10
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 3,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": false,
+      "status": "savedOutputContractUnverified",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": [
+        4096,
+        4096
+      ],
+      "configuredHeights": [
+        3072,
+        2304
+      ],
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "tele",
+      "sensorType": 3,
+      "physicalId": 5,
+      "sensorMode": 4,
+      "sensorModeList": [
+        4,
+        12
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 3,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": false,
+      "status": "savedOutputContractUnverified",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": [
+        8192,
+        8192
+      ],
+      "configuredHeights": [
+        6144,
+        4608
+      ],
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    },
+    {
+      "role": "tele",
+      "sensorType": 3,
+      "physicalId": 5,
+      "sensorMode": 10,
+      "sensorModeList": [
+        3,
+        11
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 3,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": false,
+      "status": "savedOutputContractUnverified",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": [
+        4096,
+        4096
+      ],
+      "configuredHeights": [
+        3072,
+        2304
+      ],
+      "limitation": "Engineering target hypothesis only; same guarded Nezha SDK/MIPI10 method as 17 Pro; tele and other modes skipped",
+      "savedOutputVerified": false
+    }
+  ],
+  "userAuthorized17ProMethodTrial": true,
+  "savedOutputVerified": false
+}

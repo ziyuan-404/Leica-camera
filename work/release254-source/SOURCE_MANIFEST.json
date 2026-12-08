@@ -1,0 +1,188 @@
+{
+  "source_only": true,
+  "description": "Source-only snapshot of the build254 app source, including the M9 post-cloud neutral correction with tele capture strength 0.7 (70% of the previous correction strength); non-source PNG and all APK/ZIP/runtime binaries excluded.",
+  "source_snapshot": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254",
+  "source_snapshot_freeze": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254-freeze.json",
+  "source_file_count": 35,
+  "excluded_files": [
+    "branding/leica-camera-icon.png"
+  ],
+  "files": [
+    {
+      "path": "CameraStartup.java",
+      "sha256": "63f3e495c5d36ee4d980f859d2f4c8e0dfb17f39781be0db188ca34487cdd8b3",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/CameraStartup.java"
+    },
+    {
+      "path": "EditorLeicaIdentity.java",
+      "sha256": "a0314eb15eafa73246bec10bbe3f967efab328bba937d326218afcc7aa6609e6",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/EditorLeicaIdentity.java"
+    },
+    {
+      "path": "GalleryDiagnostics.java",
+      "sha256": "dbfeb78a3eea38b1af5015507ccdf0a7e546640e9a763782056c22c52fd9be60",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/GalleryDiagnostics.java"
+    },
+    {
+      "path": "GalleryMomentEntry.java",
+      "sha256": "a2caeea5f37e4c028718f2e167852a251be811247cad90277a6f8c13d1a58d36",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/GalleryMomentEntry.java"
+    },
+    {
+      "path": "LegacyEntry.java",
+      "sha256": "df45dae84677dfbb8c74126ef1e248b326bbaa9efd13276691eb467e19dfe902",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/LegacyEntry.java"
+    },
+    {
+      "path": "LeicaFlavor.java",
+      "sha256": "0f900cc73dfaa81242ffdee3a883979e48d1a53de37c9daa49cc025c27edbd3c",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/LeicaFlavor.java"
+    },
+    {
+      "path": "M9NeutralCorrection.java",
+      "sha256": "47fd8be51ef4057f2b41f41bb1704575f7cbe2fcac2e53c7e6cfc40055f93776",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/M9NeutralCorrection.java"
+    },
+    {
+      "path": "M9NeutralPostprocess.java",
+      "sha256": "4a0921ab51d892bc3d835744005f6e527ab5bdb56cb231d49102a740f351c8e6",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/M9NeutralPostprocess.java"
+    },
+    {
+      "path": "ModernEntry.java",
+      "sha256": "ee40b2526eb9c5171fde0cb12cea3c40fd492788e9e9d0bf999be1e27f173e2f",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/ModernEntry.java"
+    },
+    {
+      "path": "MomentActivation.java",
+      "sha256": "889c31d34013f61a898eaf43282461ae3e8b2d9f84e3478f9cdf18ff5d7841d6",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/MomentActivation.java"
+    },
+    {
+      "path": "MomentLicense.java",
+      "sha256": "8ff7ae8ccea653046147394cad7e70038811835f3262c60b0f182043cca2a717",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/MomentLicense.java"
+    },
+    {
+      "path": "MomentTrial.java",
+      "sha256": "0bab48278bccb4cec374a65b58762b1d2de3e9be540cdd49685b7f834176d3ef",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/MomentTrial.java"
+    },
+    {
+      "path": "NativeControls.java",
+      "sha256": "389dd89fee852b6b87d0b17ef8e6c1b9763cd6f968ead999b9fbae545b4c4301",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/NativeControls.java"
+    },
+    {
+      "path": "P.java",
+      "sha256": "aa74521b76100595a141ccf965be2fb1f7162e57c0ccfbedb218a3ef94bbbaa1",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/P.java"
+    },
+    {
+      "path": "PortraitCompatibility.java",
+      "sha256": "c58c7c68bec30a653693fed5440b6f9087fc0a818f5e45e7e4685e748241b860",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/PortraitCompatibility.java"
+    },
+    {
+      "path": "RearDevice.java",
+      "sha256": "0753b90fc33f3dfbb17cb4e88579d4f82b78e4f2689baeb2ceddf6ba7960314a",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/RearDevice.java"
+    },
+    {
+      "path": "RearMenu.java",
+      "sha256": "ca2caeba5c4c8c6af3cadc9e4e480123fae1a668d1283d2d4a36b56e7163066f",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/RearMenu.java"
+    },
+    {
+      "path": "branding/generate.swift",
+      "sha256": "3d5fb98a53aadc21c81f049d743fcb5bac15ba947116b18e6d4e7ec65ccdc185",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/branding/generate.swift"
+    },
+    {
+      "path": "branding/leica-camera-icon.svg",
+      "sha256": "2c730bda2b297746d119b83d92f2f5ac4c4c102f4ab767c7b6726da30fdb96da",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/branding/leica-camera-icon.svg"
+    },
+    {
+      "path": "branding/res/drawable/leica_legacy.xml",
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/branding/res/drawable/leica_legacy.xml"
+    },
+    {
+      "path": "branding/res/drawable/leica_mark.xml",
+      "sha256": "72c2d1e735ea01e516ae49becd9f2fc0325057bb912fd31883bc74523f77e853",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/branding/res/drawable/leica_mark.xml"
+    },
+    {
+      "path": "branding/res/mipmap-anydpi/ic_launcher.xml",
+      "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/branding/res/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+      "path": "branding/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "ed36ed0483295fedbda348ceb88e5fa35a35445a92860781386f85ad291e47d2",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/branding/res/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+      "path": "branding/res/values/branding.xml",
+      "sha256": "f0e2523017e0be9447412c5f83a13f1a27188a9ee003af599b69f1fd6cd8354f",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/branding/res/values/branding.xml"
+    },
+    {
+      "path": "compat/Bridge.java",
+      "sha256": "ab68606e4f6097527ddb97a44f4c48272f69c83c2ae56d1c31de606378d47863",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/compat/Bridge.java"
+    },
+    {
+      "path": "compat/HookBackend.java",
+      "sha256": "1895f10a9c57dc29a7899728480c2bc0eaec46fe321e10138e36901088fa31e0",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/compat/HookBackend.java"
+    },
+    {
+      "path": "compat/IXposedHookLoadPackage.java",
+      "sha256": "1b9034b45352a726be65a29b94e5e80ce522e2fffafa8bac4368a38b6159fa84",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/compat/IXposedHookLoadPackage.java"
+    },
+    {
+      "path": "compat/LegacyBackend.java",
+      "sha256": "a58168f6f66cc87f4691ab0b368b99e4117ed74307dab156d689c39edf33d4ab",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/compat/LegacyBackend.java"
+    },
+    {
+      "path": "compat/ModernBackend.java",
+      "sha256": "fc56a45d50b3ade4aa1dc6d3d2768c18e94c5e5e2cba8e2f832ff89815576711",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/compat/ModernBackend.java"
+    },
+    {
+      "path": "compat/XC_MethodHook.java",
+      "sha256": "67799f3212ba82ae57c9d8ed5e7217a5c3f185cb6ec7678af64f6fe3aa00c361",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/compat/XC_MethodHook.java"
+    },
+    {
+      "path": "compat/XC_MethodReplacement.java",
+      "sha256": "c8799542d809f6f5e62296f09de4bfb87dcbdcf7edff4467f3c22f80e7000964",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/compat/XC_MethodReplacement.java"
+    },
+    {
+      "path": "compat/XposedBridge.java",
+      "sha256": "b268af171f8a12969a62520f73f67d5bd3536129de83295f5ee0a7ff7ca35408",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/compat/XposedBridge.java"
+    },
+    {
+      "path": "compat/XposedHelpers.java",
+      "sha256": "1d5ba942de887f1302f30389a78271ceae24f948aa835d4f07f9c08806c1c498",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/compat/XposedHelpers.java"
+    },
+    {
+      "path": "compat/callbacks/XC_LoadPackage.java",
+      "sha256": "73d7202da7c909f16c958522ad96834596e13350010eca1fdda5828321b35b84",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/compat/callbacks/XC_LoadPackage.java"
+    },
+    {
+      "path": "local_only_variant.py",
+      "sha256": "7e08b02b0e86328a1853a564a03e6c87ec7958ee177a53c9c82bc8ea8886050b",
+      "source": "/Volumes/d/18pm_camera/work/repair254-20261020/app-src254/local_only_variant.py"
+    }
+  ],
+  "build": "Leica camera 0.254 / build254 source snapshot"
+}

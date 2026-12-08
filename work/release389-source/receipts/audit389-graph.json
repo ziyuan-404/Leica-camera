@@ -1,0 +1,10 @@
+{
+  "status": "PASS_INDEPENDENT_GRAPH_REVIEW",
+  "reviewer": "/root/audit380",
+  "graphReceiptSHA256": "9f7f346186787b7d2ebb682c48b84f464145ac4b915e0985517618cfff839eb0",
+  "graphCount": 8,
+  "changes": "Remove RAW tee and its main output edge; restore AnchorForMFNR to OEM fanout; route existing DepthA input1 RAW10 from unused fanout port2. Other graph fields unchanged.",
+  "cycles": false,
+  "deviceVerified": false,
+  "evidence": "agent review message 2026-11-04 current session"
+}

@@ -1,0 +1,24 @@
+{
+  "device": "pandora-os4060",
+  "experimental": true,
+  "deviceTested": false,
+  "identity": "exact OS4.0.6.0 core SHA256 + stock-native/config manifests",
+  "manualProColorCalibrationCopied": false,
+  "m9MainGainFactors": null,
+  "inheritedProfile": "pandora-os4050",
+  "newFirmware": "OS4.0.6.0.XBLCNXM",
+  "candidate": true,
+  "runtimeTested": false,
+  "sourceFirmware": "nezha OS4.0.0.28 source payload/strategy",
+  "sourceStrategy": "Frozen381 Nezha28 M3/M9 source strategy retained; target4060 core/CHI/engine ABI mapped offline; local serial and OFF faults unresolved",
+  "calibration": "304 shared M9 AWB curves (main R0.95/B1.10; tele R0.95/B1.05) were rolled back in 317 and remain absent; base/hardware AWB calibration is unchanged. Nominal AEC experiments remain main -0.55 EV and tele -0.20 EV; these are unverified shared experiments, not physical calibration. CFA unchanged; runtime/image not verified.",
+  "runtimeVerified": false,
+  "imageVerified": false,
+  "m9TeleGainFactors": null,
+  "m9NominalAEStops": {
+    "main": -0.55,
+    "tele": -0.2
+  },
+  "enginePorted": true,
+  "coreChiPorted": true
+}

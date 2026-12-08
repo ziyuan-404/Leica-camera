@@ -1,0 +1,29 @@
+{
+  "status": "PASS_HOST_M10R_ASD_EXPERIMENTAL_MODULE",
+  "candidateVersion": 394,
+  "baselineVersion": 393,
+  "candidateModule": "/Volumes/d/18pm_camera/work/m10r-asd394-20261104/candidate/module",
+  "candidateTreeSHA256": "f7a8bba8fae9b65bedd5bbe22dac63711ff2fcc3fa9c8fcf620f8f9d0d28ff0b",
+  "changed": [
+    ".guard-proof",
+    "Leica-camera-0.393-build393.apk",
+    "Leica-camera-0.394-build394.apk",
+    "README.md",
+    "controls.zip",
+    "customize.sh",
+    "install.sha256",
+    "module.prop",
+    "profiles/myron-os4060/scripts/awb-live.js",
+    "profiles/popsicle-os4060/scripts/awb-live.js",
+    "profiles/pudding-os4050/scripts/awb-live.js",
+    "profiles/pudding-os4060/scripts/awb-live.js",
+    "runtime.sha256",
+    "service.sh",
+    "source-scripts.json"
+  ],
+  "pCheck": "",
+  "apkSHA256": "506b943275ee2a3d1ef49d05d14f47217ec5c2d5961e3b3e2f1101a49c2a77ff",
+  "phoneVerified": false,
+  "colorResolvedOnDevice": false,
+  "bokeh75CrashFixed": false
+}

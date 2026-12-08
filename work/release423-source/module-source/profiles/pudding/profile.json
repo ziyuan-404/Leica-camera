@@ -1,0 +1,11 @@
+{
+  "device": "pudding",
+  "experimental": true,
+  "deviceTested": false,
+  "identity": "actual ELF and configuration fingerprints",
+  "manualProColorCalibrationCopied": true,
+  "m9MainGainFactors": {
+    "red": 0.99,
+    "blue": 1.06
+  }
+}

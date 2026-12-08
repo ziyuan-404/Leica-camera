@@ -1,0 +1,716 @@
+{
+  "identity": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.0 shift=0,0 tone=true\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "exposure70": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.0 shift=0,0 tone=true\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.3,
+        "median_abs_after_deg": 0.3,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.38,
+        "median_abs_after_deg": 0.38,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.15,
+        "median_abs_after_deg": 0.15,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.34,
+        "median_abs_after_deg": 0.34,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.24,
+        "median_abs_after_deg": 0.24,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "gamma12": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.0 shift=0,0 tone=true\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 1.11,
+        "median_abs_after_deg": 1.11,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.03,
+        "median_abs_after_deg": 0.03,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.7,
+        "median_abs_after_deg": 0.7,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.14,
+        "median_abs_after_deg": 0.14,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.09,
+        "median_abs_after_deg": 0.09,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "gamma08": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.0 shift=0,0 tone=true\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 1.12,
+        "median_abs_after_deg": 1.12,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.05,
+        "median_abs_after_deg": 0.05,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.75,
+        "median_abs_after_deg": 0.75,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.15,
+        "median_abs_after_deg": 0.15,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.1,
+        "median_abs_after_deg": 0.1,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "crop_2pct": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.48553583718442983 shift=-2,-4 tone=false\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.42,
+        "median_abs_after_deg": 0.42,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.04,
+        "median_abs_after_deg": 0.04,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.02,
+        "median_abs_after_deg": 0.02,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.04,
+        "median_abs_after_deg": 0.04,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.05,
+        "median_abs_after_deg": 0.05,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "gamma12_warm": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=12 alignment=0.9976784666131371 shift=0,0 tone=false\napplied=true correctedPixels=0 teleCorrected=201072",
+    "changedPixels": 201072,
+    "maxChannelChange": 0.0353,
+    "meanAbsRgbChange": 0.00525,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 3.58,
+        "median_abs_after_deg": 3.13,
+        "improved_gt2_fraction": 0.2449,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 3.93,
+        "median_abs_after_deg": 3.86,
+        "improved_gt2_fraction": 0.0081,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 9.8,
+        "median_abs_after_deg": 8.29,
+        "improved_gt2_fraction": 0.3722,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 10.53,
+        "median_abs_after_deg": 8.57,
+        "improved_gt2_fraction": 0.5122,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65337,
+        "median_abs_before_deg": 7.23,
+        "median_abs_after_deg": 5.06,
+        "improved_gt2_fraction": 0.3475,
+        "worsened_gt2_fraction": 0.0002
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 14.62,
+        "median_abs_after_deg": 11.35,
+        "improved_gt2_fraction": 0.5328,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "shift_y1": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.0 shift=0,0 tone=true\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.33,
+        "median_abs_after_deg": 0.33,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.01,
+        "median_abs_after_deg": 0.01,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "shift_y3": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.3361544643707481 shift=0,-2 tone=false\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.33,
+        "median_abs_after_deg": 0.33,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.02,
+        "median_abs_after_deg": 0.02,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.01,
+        "median_abs_after_deg": 0.01,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.02,
+        "median_abs_after_deg": 0.02,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.02,
+        "median_abs_after_deg": 0.02,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "shift_y8": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.13443053116392753 shift=0,-4 tone=false\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.32,
+        "median_abs_after_deg": 0.32,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.05,
+        "median_abs_after_deg": 0.05,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.02,
+        "median_abs_after_deg": 0.02,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.06,
+        "median_abs_after_deg": 0.06,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.05,
+        "median_abs_after_deg": 0.05,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "shift_y16": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.18133036746897982 shift=0,4 tone=false\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.25,
+        "median_abs_after_deg": 0.25,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.11,
+        "median_abs_after_deg": 0.11,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.04,
+        "median_abs_after_deg": 0.04,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.13,
+        "median_abs_after_deg": 0.13,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.1,
+        "median_abs_after_deg": 0.1,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "shift_x1": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.0 shift=0,0 tone=true\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "shift_x3": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.8416147220183274 shift=-2,0 tone=false\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.32,
+        "median_abs_after_deg": 0.32,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.01,
+        "median_abs_after_deg": 0.01,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "shift_x8": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.7914124267572878 shift=-6,0 tone=false\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.46,
+        "median_abs_after_deg": 0.46,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.01,
+        "median_abs_after_deg": 0.01,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.24,
+        "median_abs_after_deg": 0.24,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.03,
+        "median_abs_after_deg": 0.03,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.02,
+        "median_abs_after_deg": 0.02,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "shift_x16": {
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.7695008319205948 shift=-2,0 tone=false\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 32768,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 32768,
+        "median_abs_before_deg": 0.42,
+        "median_abs_after_deg": 0.42,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 32768,
+        "median_abs_before_deg": 0.04,
+        "median_abs_after_deg": 0.04,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 98304,
+        "median_abs_before_deg": 0.27,
+        "median_abs_after_deg": 0.27,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 65536,
+        "median_abs_before_deg": 0.06,
+        "median_abs_after_deg": 0.06,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 131072,
+        "median_abs_before_deg": 0.06,
+        "median_abs_after_deg": 0.06,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  }
+}

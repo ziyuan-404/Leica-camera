@@ -1,0 +1,13 @@
+# 389 live result, 2026-11-04 morning
+
+389 installed ready13080. First M9/35/ON IMG_20261104_071949.jpg is 3717837 bytes / 3072x4096 / not smallPicture, SHA c87a09ac04ff51c5e8ee799a3da86b0eb4e05db8d1f6f921db1592ee4786f0a4. Strict M9 attachment check fails; Home completion still fails. Repeat same-session IMG_20261104_072929.jpg similarly lacks attachments; second IMG_20261104_072946.jpg starts as smallPicture but completes to3915823 bytes after Home about10s, same provider13080, still missing attachments. Continuous replay did not crash in this test, but release acceptance FAIL.
+
+Main algorithm now receives actual requested4 frames (daylight SmartAE), mergeInputNum4. Do not hardcode the prior nighttime8 frames. PreRawEmbeder converter is enabled at initial preProcess, then disabled during rebuild; resulting virtual0 -> RawEmbeder edge bypasses conversion. RawEmbedder reports stride2560 wrong/BAD_ARG and SDK1041903. Logs in phone-tests/serial35-v389-M9 and serial35-v389-diagnostic-M9; Home receipts in home-replay389-M9 / home-replay389-repeat-M9.
+
+Exact source proof: Nezha28 offcamformatconvertor BuildID50a4ba45bedc612fcfe1596d99e2dedd, needEnable+0x22c3c. ELF string0xfcad is com.xiaomi.sessionparams.legendMode; 0x22f28..0x22f34 passes it to MiMetadata::find; 22f4c reads byte,22f5c stores stack3c. 23460 compares string0x1278b=FormatConvertorInstancePreRawEmbeder,23474 skips mismatch;23478 reads saved legend,2347c skips zero. Source assembly saved needEnable-source.asm. This directly confirms missing legend suppresses conversion.
+
+389 hal30292 feature-pipeline-result has module256 but legendMode missing(type6/count0). Prior387 success hal18245 has legend1; preAnchor/storage both missing on first; second175622 has legend1, preAnchor1/storage1. An agent's earlier2/2 claim was incorrect and withdrawn. Do not synthesize any of these tags from baseline values.
+
+389 App main submission already has legend1: app.log207 COLOR_CAPTURE intent2 camera5. Later camera7 submission at697 lacks it, but occurs after this failure and is not itself proof of its cause. No App-tag repair is justified. LeicaFlavor.installNezhaSessionRepair restores original session config with owner/manager/lifecycle guards; LegendBokehControl.applyExactCaptureBokeh binds task/builder and sets only real bokeh request bytes; M10RStyleMarkerPreserver is save-side read/binding, not a request writer.
+
+Remaining: identify same-request original metadata -> rebuild metadata relationship, then restore actual session mode through that proven relationship. No global default, no blind needEnable return override, no preAnchor/storage edits, no cloud tests. Native change not implemented. 389 must not be shipped as complete.

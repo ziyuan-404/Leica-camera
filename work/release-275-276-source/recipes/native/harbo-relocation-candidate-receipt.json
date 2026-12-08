@@ -1,0 +1,208 @@
+{
+  "candidateOnly": true,
+  "profilePatched": "pandora-os4020",
+  "otherProfilesModified": [],
+  "baseline": {
+    "path": "/Volumes/d/18pm_camera/work/perf274-20261022/package274-candidate/module/profiles/pandora-os4020/scripts/native.js",
+    "sha256": "4f975e9dc815a668e3a57f14489e07201fb0ce7bf8ae0f1d3910fdad40c974b8"
+  },
+  "output": {
+    "path": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/native-split-candidate/pandora-os4020-native.js",
+    "sha256": "11e589070aba5d1da03e2e885bc88d1b2c86538ced24ef217a029134a9bff1e8"
+  },
+  "runtimeEvidence": {
+    "scriptSha256": "582586ce896065b80d98e8d385a18b294337299873cf0fed9384ec1aeb54b1bd",
+    "pid": 27208,
+    "module": {
+      "path": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+      "name": "libmialgo_hdsr_sr.so",
+      "base": "0x6f0661a000",
+      "size": 7503872,
+      "buildId": "9981c82ca9f85707d462979a94594ce2bb0803f2"
+    },
+    "harboPath": "/odm/etc/camera/harbo_sr_config.json",
+    "harboRva": "0x2b0b99",
+    "harboProtection": "r--",
+    "existingHdsrPath": "leica_sr_config.json",
+    "existingHdsrRva": "0x18a5fc",
+    "selinuxEnforcing": "Enforcing",
+    "cleanupErrors": []
+  },
+  "allProfilesAudited": [
+    {
+      "profile": "myron-os4040",
+      "nativeSha256": "03a06510f93696d84fbcd096bb08491d9082a30b86c9009e8b08f55ba6ed673c",
+      "hdsrPath": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+      "hdsrBuildId": "9981c82ca9f85707d462979a94594ce2bb0803f2",
+      "hdsrSha256": "f323c95e7ddcf420a27b6ddb13b2651f64176498f0c88990013103f5c82676e4",
+      "bootstrapCount": 1,
+      "hdsrBranchCount": 1,
+      "existingLeicaSrConfigGuardCount": 1,
+      "loaderBlock": [
+        "   if(group.name==='raw_original_100'&&file.file==='libmialgo_hdsr_sr.so'){",
+        "    const p=m.base.add(0x18a5fc),old='mialgo_hdsr_config.json';",
+        "    if(p.readCString()!==old)throw Error('SR config basename guard');",
+        "    const page=p.and(ptr(-Process.pageSize)),protection=Process.findRangeByAddress(p).protection;",
+        "    if(!Memory.protect(page,Process.pageSize,'rw-'))throw Error('SR config protection');",
+        "    try{p.writeUtf8String('leica_sr_config.json');}finally{Memory.protect(page,Process.pageSize,protection);}",
+        "    send({event:'private-sr-original-config',file:'leica_sr_config.json',targetNoiseCalibration:true});"
+      ]
+    },
+    {
+      "profile": "pandora",
+      "nativeSha256": "a07fdcf1281d2f3d1a5748b00445e748891a7b27130e253b82cec02387a61296",
+      "hdsrPath": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+      "hdsrBuildId": "9981c82ca9f85707d462979a94594ce2bb0803f2",
+      "hdsrSha256": "f323c95e7ddcf420a27b6ddb13b2651f64176498f0c88990013103f5c82676e4",
+      "bootstrapCount": 1,
+      "hdsrBranchCount": 1,
+      "existingLeicaSrConfigGuardCount": 1,
+      "loaderBlock": [
+        "   if(group.name==='raw_original_100'&&file.file==='libmialgo_hdsr_sr.so'){",
+        "    const p=m.base.add(0x18a5fc),old='mialgo_hdsr_config.json';",
+        "    if(p.readCString()!==old)throw Error('SR config basename guard');",
+        "    const page=p.and(ptr(-Process.pageSize)),protection=Process.findRangeByAddress(p).protection;",
+        "    if(!Memory.protect(page,Process.pageSize,'rw-'))throw Error('SR config protection');",
+        "    try{p.writeUtf8String('leica_sr_config.json');}finally{Memory.protect(page,Process.pageSize,protection);}",
+        "    send({event:'private-sr-original-config',file:'leica_sr_config.json',targetNoiseCalibration:true});"
+      ]
+    },
+    {
+      "profile": "pandora-os4020",
+      "nativeSha256": "4f975e9dc815a668e3a57f14489e07201fb0ce7bf8ae0f1d3910fdad40c974b8",
+      "hdsrPath": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+      "hdsrBuildId": "9981c82ca9f85707d462979a94594ce2bb0803f2",
+      "hdsrSha256": "f323c95e7ddcf420a27b6ddb13b2651f64176498f0c88990013103f5c82676e4",
+      "bootstrapCount": 1,
+      "hdsrBranchCount": 1,
+      "existingLeicaSrConfigGuardCount": 1,
+      "loaderBlock": [
+        "   if(group.name==='raw_original_100'&&file.file==='libmialgo_hdsr_sr.so'){",
+        "    const p=m.base.add(0x18a5fc),old='mialgo_hdsr_config.json';",
+        "    if(p.readCString()!==old)throw Error('SR config basename guard');",
+        "    const page=p.and(ptr(-Process.pageSize)),protection=Process.findRangeByAddress(p).protection;",
+        "    if(!Memory.protect(page,Process.pageSize,'rw-'))throw Error('SR config protection');",
+        "    try{p.writeUtf8String('leica_sr_config.json');}finally{Memory.protect(page,Process.pageSize,protection);}",
+        "    send({event:'private-sr-original-config',file:'leica_sr_config.json',targetNoiseCalibration:true});"
+      ]
+    },
+    {
+      "profile": "popsicle",
+      "nativeSha256": "7ce9d8cfa32aea07f23cf83c1fa9ad77f6c9421f3bd0b662abd8802271f7c85c",
+      "hdsrPath": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+      "hdsrBuildId": "9981c82ca9f85707d462979a94594ce2bb0803f2",
+      "hdsrSha256": "f323c95e7ddcf420a27b6ddb13b2651f64176498f0c88990013103f5c82676e4",
+      "bootstrapCount": 1,
+      "hdsrBranchCount": 1,
+      "existingLeicaSrConfigGuardCount": 1,
+      "loaderBlock": [
+        "   if(group.name==='raw_original_100'&&file.file==='libmialgo_hdsr_sr.so'){",
+        "    const p=m.base.add(0x18a5fc),old='mialgo_hdsr_config.json';",
+        "    if(p.readCString()!==old)throw Error('SR config basename guard');",
+        "    const page=p.and(ptr(-Process.pageSize)),protection=Process.findRangeByAddress(p).protection;",
+        "    if(!Memory.protect(page,Process.pageSize,'rw-'))throw Error('SR config protection');",
+        "    try{p.writeUtf8String('leica_sr_config.json');}finally{Memory.protect(page,Process.pageSize,protection);}",
+        "    send({event:'private-sr-original-config',file:'leica_sr_config.json',targetNoiseCalibration:true});"
+      ]
+    },
+    {
+      "profile": "popsicle-os4020",
+      "nativeSha256": "a7e7c28fce5b8eb912c890c671413e45466cce084262584b4acecd77aafcc6d9",
+      "hdsrPath": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+      "hdsrBuildId": "9981c82ca9f85707d462979a94594ce2bb0803f2",
+      "hdsrSha256": "f323c95e7ddcf420a27b6ddb13b2651f64176498f0c88990013103f5c82676e4",
+      "bootstrapCount": 1,
+      "hdsrBranchCount": 1,
+      "existingLeicaSrConfigGuardCount": 1,
+      "loaderBlock": [
+        "   if(group.name==='raw_original_100'&&file.file==='libmialgo_hdsr_sr.so'){",
+        "    const p=m.base.add(0x18a5fc),old='mialgo_hdsr_config.json';",
+        "    if(p.readCString()!==old)throw Error('SR config basename guard');",
+        "    const page=p.and(ptr(-Process.pageSize)),protection=Process.findRangeByAddress(p).protection;",
+        "    if(!Memory.protect(page,Process.pageSize,'rw-'))throw Error('SR config protection');",
+        "    try{p.writeUtf8String('leica_sr_config.json');}finally{Memory.protect(page,Process.pageSize,protection);}",
+        "    send({event:'private-sr-original-config',file:'leica_sr_config.json',targetNoiseCalibration:true});"
+      ]
+    },
+    {
+      "profile": "pudding",
+      "nativeSha256": "dd693b42f8c3e3482fdede4e87df1df18b5c2c8f143bcd2fb05cad359a95198a",
+      "hdsrPath": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+      "hdsrBuildId": "9981c82ca9f85707d462979a94594ce2bb0803f2",
+      "hdsrSha256": "f323c95e7ddcf420a27b6ddb13b2651f64176498f0c88990013103f5c82676e4",
+      "bootstrapCount": 1,
+      "hdsrBranchCount": 1,
+      "existingLeicaSrConfigGuardCount": 1,
+      "loaderBlock": [
+        "   if(group.name==='raw_original_100'&&file.file==='libmialgo_hdsr_sr.so'){",
+        "    const p=m.base.add(0x18a5fc),old='mialgo_hdsr_config.json';",
+        "    if(p.readCString()!==old)throw Error('SR config basename guard');",
+        "    const page=p.and(ptr(-Process.pageSize)),protection=Process.findRangeByAddress(p).protection;",
+        "    if(!Memory.protect(page,Process.pageSize,'rw-'))throw Error('SR config protection');",
+        "    try{p.writeUtf8String('leica_sr_config.json');}finally{Memory.protect(page,Process.pageSize,protection);}",
+        "    send({event:'private-sr-original-config',file:'leica_sr_config.json',targetNoiseCalibration:true});"
+      ]
+    },
+    {
+      "profile": "pudding-os4020",
+      "nativeSha256": "74816b442e993bf15e47dac3bbcde09e72db2ced336d57507a6376de90d38819",
+      "hdsrPath": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+      "hdsrBuildId": "9981c82ca9f85707d462979a94594ce2bb0803f2",
+      "hdsrSha256": "f323c95e7ddcf420a27b6ddb13b2651f64176498f0c88990013103f5c82676e4",
+      "bootstrapCount": 1,
+      "hdsrBranchCount": 1,
+      "existingLeicaSrConfigGuardCount": 1,
+      "loaderBlock": [
+        "   if(group.name==='raw_original_100'&&file.file==='libmialgo_hdsr_sr.so'){",
+        "    const p=m.base.add(0x18a5fc),old='mialgo_hdsr_config.json';",
+        "    if(p.readCString()!==old)throw Error('SR config basename guard');",
+        "    const page=p.and(ptr(-Process.pageSize)),protection=Process.findRangeByAddress(p).protection;",
+        "    if(!Memory.protect(page,Process.pageSize,'rw-'))throw Error('SR config protection');",
+        "    try{p.writeUtf8String('leica_sr_config.json');}finally{Memory.protect(page,Process.pageSize,protection);}",
+        "    send({event:'private-sr-original-config',file:'leica_sr_config.json',targetNoiseCalibration:true});"
+      ]
+    },
+    {
+      "profile": "pudding-os4040",
+      "nativeSha256": "e490c18218abb3b7187b6a9ac50ae12e810a9df345b6b9f527ebd88c2644e08a",
+      "hdsrPath": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+      "hdsrBuildId": "9981c82ca9f85707d462979a94594ce2bb0803f2",
+      "hdsrSha256": "f323c95e7ddcf420a27b6ddb13b2651f64176498f0c88990013103f5c82676e4",
+      "bootstrapCount": 1,
+      "hdsrBranchCount": 1,
+      "existingLeicaSrConfigGuardCount": 1,
+      "loaderBlock": [
+        "   if(group.name==='raw_original_100'&&file.file==='libmialgo_hdsr_sr.so'){",
+        "    const p=m.base.add(0x18a5fc),old='mialgo_hdsr_config.json';",
+        "    if(p.readCString()!==old)throw Error('SR config basename guard');",
+        "    const page=p.and(ptr(-Process.pageSize)),protection=Process.findRangeByAddress(p).protection;",
+        "    if(!Memory.protect(page,Process.pageSize,'rw-'))throw Error('SR config protection');",
+        "    try{p.writeUtf8String('leica_sr_config.json');}finally{Memory.protect(page,Process.pageSize,protection);}",
+        "    send({event:'private-sr-original-config',file:'leica_sr_config.json',targetNoiseCalibration:true});"
+      ]
+    }
+  ],
+  "profileScopeReason": "Only the live pandora-os4020 profile is emitted; the other seven exact-match profiles remain untouched pending their own device validation.",
+  "patchContract": {
+    "rva": "0x2b0b99",
+    "old": "/odm/etc/camera/harbo_sr_config.json",
+    "new": "/data/vendor/lc/harbo.json",
+    "modulePath": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+    "buildId": "9981c82ca9f85707d462979a94594ce2bb0803f2",
+    "sourceSha256": "f323c95e7ddcf420a27b6ddb13b2651f64176498f0c88990013103f5c82676e4",
+    "protectionBeforeAndAfter": "r--",
+    "strictReadback": true,
+    "existingLeicaSrConfigRoutePreserved": true,
+    "toneOrServiceChanges": false,
+    "diff": "single insertion immediately after the exact HDSR module is synchronously loaded, before provider alias setup; top-level privateFactoryLoad completes before camera algorithm initialization.",
+    "constructorBoundary": "android_dlopen_ext has returned before this patch; DSO constructors have run. No existing evidence says they read the Harbo path. This patch precedes camera algorithm initialization, not ELF constructors."
+  },
+  "checks": {
+    "all8ProfilesSameExactHdsrIdentity": true,
+    "all8ProfilesSameLoaderBranchAndTopLevelBootstrap": true,
+    "liveProbeScriptShaBound": true,
+    "liveOldAndExistingTargetStringsObserved": true,
+    "baselineUnmodified": true,
+    "onlyLiveProfileCandidateWritten": true
+  }
+}

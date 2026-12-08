@@ -1,0 +1,477 @@
+{
+  "device": "pudding",
+  "runtimeVerified": false,
+  "imageVerified": false,
+  "releaseReady": false,
+  "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+  "sourceConfigSHA256": "79dc31095a5988dda9798e09020d3893acd033d9233ba4d926f871cd56690f69",
+  "actualConfigSHA256": "708899f3f4b7ae25898437be59415965f61a39e3f9f25842b4ca73af7b248eb9",
+  "coreSHA256": "aed559c82afb2ae6414bcf43625bbb79321741fb1a6db0250be31c739a623a43",
+  "scriptSHA256": "7965bbdc3c4cf39c245f640699fce535a318728290d6a86d6786357814a529f5",
+  "summary": {
+    "enabledForDeviceTrial": 13,
+    "targetModeMissing": 0,
+    "runtimeVerified": 0,
+    "imageVerified": 0,
+    "unknownSensorModes": "skipped and logged",
+    "otherShapes": "skipped and logged",
+    "modeMapping": "Static same-mode configuration match only; real StartParam routing remains to be verified"
+  },
+  "savedOutputContracts": [
+    {
+      "sensorType": 3,
+      "sensorMode": 0,
+      "rawType": 3,
+      "width": 4096,
+      "height": 3072,
+      "savedOutputBayer": 2,
+      "transform": "horizontal"
+    }
+  ],
+  "rows": [
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 0,
+      "sensorModeList": [
+        1,
+        11,
+        21
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 15,
+      "sensorModeList": [
+        2,
+        12
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 2,
+      "sensorModeList": [
+        3,
+        13
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 5,
+      "sensorModeList": [
+        4,
+        14
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 4,
+      "sensorModeList": [
+        6,
+        16
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 9,
+      "sensorModeList": [
+        26,
+        27
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "main",
+      "sensorType": 1,
+      "physicalId": 1,
+      "sensorMode": 10,
+      "sensorModeList": [
+        5,
+        15
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 2,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "ultra",
+      "sensorType": 2,
+      "physicalId": 3,
+      "sensorMode": 0,
+      "sensorModeList": [
+        1,
+        4,
+        7,
+        9
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 1,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "ultra",
+      "sensorType": 2,
+      "physicalId": 3,
+      "sensorMode": 4,
+      "sensorModeList": [
+        8
+      ],
+      "inputBayers": [
+        2
+      ],
+      "sourceInputBayer": 1,
+      "targetBayer": 2,
+      "conversions": {
+        "BGGR": "identity"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        2
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "tele",
+      "sensorType": 3,
+      "physicalId": 2,
+      "sensorMode": 0,
+      "sensorModeList": [
+        1,
+        9
+      ],
+      "inputBayers": [
+        3
+      ],
+      "sourceInputBayer": 3,
+      "targetBayer": 2,
+      "conversions": {
+        "GBRG": "horizontal"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        3
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "tele",
+      "sensorType": 3,
+      "physicalId": 2,
+      "sensorMode": 15,
+      "sensorModeList": [
+        2,
+        10
+      ],
+      "inputBayers": [
+        3
+      ],
+      "sourceInputBayer": 3,
+      "targetBayer": 2,
+      "conversions": {
+        "GBRG": "horizontal"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        3
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "tele",
+      "sensorType": 3,
+      "physicalId": 2,
+      "sensorMode": 4,
+      "sensorModeList": [
+        4,
+        12
+      ],
+      "inputBayers": [
+        3
+      ],
+      "sourceInputBayer": 3,
+      "targetBayer": 2,
+      "conversions": {
+        "GBRG": "horizontal"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        3
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    },
+    {
+      "role": "tele",
+      "sensorType": 3,
+      "physicalId": 2,
+      "sensorMode": 10,
+      "sensorModeList": [
+        3,
+        11
+      ],
+      "inputBayers": [
+        3
+      ],
+      "sourceInputBayer": 3,
+      "targetBayer": 2,
+      "conversions": {
+        "GBRG": "horizontal"
+      },
+      "userRequestedSavedOutputPolicy": "per-lens measured overrides; unverified routes remain trials",
+      "targetHasSameMode": true,
+      "candidateEnabled": true,
+      "status": "enabledForDeviceTrial",
+      "runtimeVerified": false,
+      "imageVerified": false,
+      "guardedShape": [
+        4096,
+        3072
+      ],
+      "rawTypes": [
+        3
+      ],
+      "configuredWidths": null,
+      "configuredHeights": null,
+      "limitation": "Requires real StartParam, physical Bayer and audited RAW16/MIPI10 ownership contract; all other dimensions/modes skipped"
+    }
+  ]
+}

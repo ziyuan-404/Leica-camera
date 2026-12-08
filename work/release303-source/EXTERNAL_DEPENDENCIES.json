@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "scope": "external inputs referenced by the 303 recipe chain and native-loader source",
+  "note": "Metadata only. These dependencies are not copied. Hashes are recorded only for available non-secret files; omitted module binary hashes are in EXCLUDED_MODULE_ASSETS.json.",
+  "dependencies": [
+    {
+      "label": "303 parent app source",
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/app-src302",
+      "kind": "source-tree",
+      "included": false,
+      "exists": true,
+      "fileCount": 36,
+      "treeSHA256": "65287e9f0de7a9362fb92e3567c55757a43ba31135fc02d9b3fdb035f2432602"
+    },
+    {
+      "label": "303 parent source freeze",
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/source-freeze-302.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 6615,
+      "sha256": "50fd140e25e60427c10f30bd113a4f010e0146c39fefc7445a99ee7a856d57dc"
+    },
+    {
+      "label": "303 parent build receipt",
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/build-receipt-302.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 2842,
+      "sha256": "b83508e4784af2a82e107afad77cc62dbdf360ba8a6c5eca2bba3c74a2cedfb0"
+    },
+    {
+      "label": "303 parent host validation",
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/host-validation-302.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 3106,
+      "sha256": "1c52fea1f1ef495d98a8d5ecffabce3892a795394d0e1da7ac062d32e2180e2d"
+    },
+    {
+      "label": "303 parent APK",
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/build-output-302/302/leica-camera-0.302-build302.apk",
+      "kind": "APK",
+      "included": false,
+      "exists": true,
+      "size": 160663,
+      "sha256": "a4c9564a0e02366c7620f49552b19fe2e8cb4266a648fc5123ce98770eb4aa37"
+    },
+    {
+      "label": "303 parent APK report",
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/build-output-302/302/report.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 1384,
+      "sha256": "a5cb94a11b4c6f7993fa1c47b6261211db60c36a8c80b896ed23125f06f47509"
+    },
+    {
+      "label": "303 parent APK state",
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/build-output-302/302/build-state.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 1384,
+      "sha256": "a5cb94a11b4c6f7993fa1c47b6261211db60c36a8c80b896ed23125f06f47509"
+    },
+    {
+      "label": "303 parent pre-R8 classes",
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/build-output-302/302/classes",
+      "kind": "class-tree",
+      "included": false,
+      "exists": true,
+      "fileCount": 117,
+      "treeSHA256": "cc59cfeb0704c1fbcee78800e3544a40a1ef84f16b6c4b8ffd429ccf51106d59"
+    },
+    {
+      "label": "302 module source baseline",
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/candidate302/module",
+      "kind": "module-tree",
+      "included": false,
+      "exists": true,
+      "receipt": "/Volumes/d/18pm_camera/work/callerfix302-20261025/302-package-receipt.json",
+      "receiptSHA256": "b634ac94019aa954a0f8ff99625114853ee531bb2e1b7f2e5f3101ab020015f6"
+    },
+    {
+      "label": "302 overlay review input",
+      "source": "/Volumes/d/18pm_camera/work/callerfix302-20261025/root-overlay-review302.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 404,
+      "sha256": "016ce974ee5f475e029763bc53be06cf5bca232edc17049d6636ef54de2cba95"
+    },
+    {
+      "label": "301 profile caller audit",
+      "source": "/Volumes/d/18pm_camera/work/diagnostics301-return-20261025/caller-guard-audit.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 5923,
+      "sha256": "fdd20431eed9ea0beeb4e78bcab27ec32a5241ece3e7bd18f6d04505840bead7"
+    },
+    {
+      "label": "300 module assembly baseline",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr280-20261023/package280-final/module",
+      "kind": "proprietary-module-tree",
+      "included": false,
+      "exists": true
+    },
+    {
+      "label": "280 runtime build state",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261008/lsposed/build-state.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 1397,
+      "sha256": "481015305c88d80df41d81563bf2e605b4684cae804aa3d8b716dc4f17d2e730"
+    },
+    {
+      "label": "activation issuer build state",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/activation-issuer/build-state.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 1072,
+      "sha256": "ea7befd7a9846ad1eeff264d960326c61cb199c8bdd898c3a7c61e5145529630"
+    },
+    {
+      "label": "279 build receipt",
+      "source": "/Volumes/d/18pm_camera/work/startup279-20261023/full279-build-result.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 1369,
+      "sha256": "633b5cd8207af4dba2d43da3238a097ebbbca89dab498286b21d75e9f4998d82"
+    },
+    {
+      "label": "280 build receipt",
+      "source": "/Volumes/d/18pm_camera/work/ai-sdsr280-20261023/full280-build-result.json",
+      "kind": "receipt",
+      "included": false,
+      "exists": true,
+      "size": 1624,
+      "sha256": "e72610a669a5e63fcaa8b38f34dcaaa20603adbfd59a0106362ff843e4c8aece"
+    },
+    {
+      "label": "LSPosed API 82 JAR",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/runtime/lsposed/xposed-api-82.jar",
+      "kind": "JAR",
+      "included": false,
+      "exists": true,
+      "size": 25478,
+      "sha256": "f48c635f1c7469fdec0e00ad2ea0b7a6b2f5b55065784a35b7ca3a84615e8e25"
+    },
+    {
+      "label": "Modern API 102 JAR",
+      "source": "/Volumes/d/18pm_camera/work/release231-20261018/api102/api-102.0.0-classes.jar",
+      "kind": "JAR",
+      "included": false,
+      "exists": true,
+      "size": 17065,
+      "sha256": "a515dd7a53cd7a47c05e101dff77d61acb3091a97b20a885b9ea3494412db985"
+    },
+    {
+      "label": "public signing identity",
+      "source": "/Volumes/d/18pm_camera/sh/.leica-signing/public.der",
+      "kind": "public-key",
+      "included": false,
+      "exists": true,
+      "size": 91,
+      "sha256": "93e0a6dea6fcf461c8fd3255198d7179b47cc64a9565a4a0235291fb2c2b318e"
+    },
+    {
+      "label": "Frida Android header",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/runtime/frida-core-android/frida-core.h",
+      "kind": "header",
+      "included": false,
+      "exists": true,
+      "size": 2997865,
+      "sha256": "5e9685350482c0fbb2ac55dadce1797d71ec8e596f1e9a84fb145cbe60ff9b64"
+    },
+    {
+      "label": "Frida Android static library",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/runtime/frida-core-android/libfrida-core.a",
+      "kind": "static-library",
+      "included": false,
+      "exists": true,
+      "size": 299583620,
+      "sha256": "ee9514bd896debf2399f16cf312923def5d8606e8d70be40aae4c2ea56679d75"
+    },
+    {
+      "label": "Frida devkit archive",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/runtime/frida-core-android/devkit.tar.xz",
+      "kind": "archive",
+      "included": false,
+      "exists": true,
+      "size": 52089584,
+      "sha256": "2135bce74a2337c419290f3cae35f25ac0d91bc22dc76259a65bcc355443139a"
+    },
+    {
+      "label": "300 M9 payload container",
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/payload.tar",
+      "kind": "archive",
+      "included": false,
+      "exists": true,
+      "size": 719523840,
+      "sha256": "67aec412080074befdb6e1318bc24d22cd2855cd268429a94d69b30cf5d4df66"
+    },
+    {
+      "label": "Nezha target ELF evidence",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/phone-integration",
+      "kind": "firmware-elf-directory",
+      "included": false,
+      "exists": true
+    },
+    {
+      "label": "Nezha source ELF evidence",
+      "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/nezha28-native/odm/lib64",
+      "kind": "firmware-elf-directory",
+      "included": false,
+      "exists": true
+    },
+    {
+      "label": "303 module loader runtime",
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/bin/leica-loader",
+      "kind": "executable",
+      "included": false,
+      "exists": true,
+      "size": 72743200,
+      "sha256": "fc02221c1acd6d452040df4b18d7c66e47b418273a2552c6651652a69b8bfaff"
+    },
+    {
+      "label": "303 module Frida runtime",
+      "source": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module/bin/frida-server",
+      "kind": "executable",
+      "included": false,
+      "exists": true,
+      "size": 59171616,
+      "sha256": "4849f595c79dd2e81e026b4a05dd4b282da77ea262eff4812fb734e87fedd91f"
+    },
+    {
+      "label": "JDK 17 host installation",
+      "source": "/Users/kobbin/.local/jdk/jdk-17.0.2.jdk/Contents/Home",
+      "kind": "host-toolchain",
+      "included": false,
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Android SDK build-tools 34.0.0",
+      "source": "/Users/kobbin/.local/android-sdk/build-tools/34.0.0",
+      "kind": "host-toolchain",
+      "included": false,
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Android NDK r27d",
+      "source": "/Users/kobbin/.local/ffmpeg-build/android-ndk-r27d",
+      "kind": "host-toolchain",
+      "included": false,
+      "exists": true,
+      "sha256": null
+    },
+    {
+      "label": "Frida SDK/devkit and compiled runtime libraries",
+      "source": "work/18pro-to-17pro-ksu/runtime/frida-core-android",
+      "kind": "external-native-dependency",
+      "included": false,
+      "sha256": null
+    },
+    {
+      "label": "Private signing material",
+      "source": "withheld",
+      "kind": "secret",
+      "included": false,
+      "sha256": null,
+      "note": "Not copied or hashed; no key contents are present in this snapshot."
+    },
+    {
+      "label": "Debug signing keystore",
+      "source": "withheld",
+      "kind": "secret",
+      "included": false,
+      "sha256": null,
+      "note": "Not copied or hashed."
+    },
+    {
+      "label": "OEM camera firmware/profile payloads/photos",
+      "source": "external user/device inputs",
+      "kind": "proprietary-assets",
+      "included": false,
+      "sha256": null,
+      "note": "Not part of the source snapshot; 303 host validation does not establish device acceptance."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+-keep class com.kobbin.leicaflavor.LegacyEntry { *; }
+-keep class com.kobbin.leicaflavor.ModernEntry { *; }
+-keep class com.kobbin.leicaflavor.compat.** { *; }
+-keep class com.kobbin.leicaflavor.LeicaFlavor { public <init>(); public void handleLoadPackage(...); }
+-keep class com.kobbin.leicaflavor.LeicaFlavor$Launch { *; }
+-keep class com.kobbin.leicaflavor.P { public static void main(java.lang.String[]); }
+-keepattributes InnerClasses,EnclosingMethod
+-printmapping mapping.txt

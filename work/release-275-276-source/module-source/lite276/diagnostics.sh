@@ -1,0 +1,125 @@
+#!/system/bin/sh
+# 作者：酷安kobbin。相机限定诊断，自动导出；不上传、不读取照片。
+set -eu
+MODDIR=${0%/*}
+. "$MODDIR/root-runtime.sh"
+RUNDIR=/data/adb/leica-camera-runtime
+mkdir -p "$RUNDIR"
+umask 077
+# Called under the existing diagnostics export lock; replace stale files each time.
+export_abi_report() {
+ {
+  echo 'schema=leica-abi-diagnostic/v1'
+  echo 'source=device-export; collection does not imply ABI success'
+  date -u '+collectedUTC=%Y-%m-%dT%H:%M:%SZ'
+  sed -n '/^version=/p;/^versionCode=/p' "$MODDIR/module.prop"
+  for key in ro.product.device ro.build.version.incremental sys.leica_camera.guard sys.leica_camera.runtime; do
+   echo "$key=$(getprop "$key")"
+  done
+  if [ -f "$MODDIR/status" ]; then cat "$MODDIR/status"; else echo 'moduleStatus=missing'; fi
+ } > "$folder/abi-context.txt" 2>&1
+ if logcat -b all -d -v threadtime -t 800 -s LeicaABI:V LeicaScopeAudit:I LeicaToneRoute:I '*:S' > "$folder/abi-events.log" 2> "$folder/abi-logcat-error.txt"; then
+  if [ ! -s "$folder/abi-events.log" ]; then echo 'No retained ABI tag events; not evidence of successful initialization.' > "$folder/abi-events.log"; fi
+ else
+  echo 'ABI logcat collection failed; see abi-logcat-error.txt.' > "$folder/abi-events.log"
+ fi
+}
+
+export_report() {
+ folder=$RUNDIR/diagnostic-report
+ mkdir -p "$folder"
+ # Only this exporter's copies; missing sources must not leave old evidence.
+ rm -f "$folder/module.prop" "$folder/compatibility.log" "$folder/status" "$folder/service-recent.log" "$folder/load-results.log" "$folder/provider-maps.txt" "$folder/failure-last.txt" "$folder"/camera-events.log*
+ [ ! -f "$RUNDIR/failure-last.txt" ] || cp "$RUNDIR/failure-last.txt" "$folder/"
+ for name in camera-preload.log camera-install-pending.log; do
+  rm -f "$folder/$name"
+  [ ! -f "$MODDIR/$name" ] || cp "$MODDIR/$name" "$folder/$name"
+ done
+ {
+  echo "ROOT_RUNTIME framework=$ROOT_FRAMEWORK busybox=$ROOT_BUSYBOX"
+  for path in "$MODDIR"/*.sh "$MODDIR"/Leica-camera-*.apk; do
+   [ ! -f "$path" ] || sha256sum "$path"
+  done
+  (cd "$MODDIR" && awk '$2 ~ /\.sh$/ || $2 ~ /^Leica-camera-/ {print}' runtime.sha256 | sha256sum -c - 2>&1 | sed -n '/FAILED/p') || true
+ } > "$folder/runtime-integrity.txt"
+ for path in "$MODDIR/module.prop" "$MODDIR/compatibility.log" "$RUNDIR/status"; do
+  [ ! -f "$path" ] || cp "$path" "$folder/${path##*/}"
+ done
+ if [ -f "$RUNDIR/service.log" ]; then
+  tail -c 524288 "$RUNDIR/service.log" > "$folder/service-recent.log"
+ grep -E 'START|READY|LOADER_|__leica_failed__|SESSION_FAILED|AGENT_CHECK|AGENT_READONLY|CAMERA_SOCKET_CONTEXT|Error|failed|Timeout|Alarm clock|unsupported' "$RUNDIR/service.log" | tail -n 800 > "$folder/load-results.log" || true
+ fi
+ for path in "$RUNDIR"/camera-events.log*; do
+  [ ! -f "$path" ] || cp "$path" "$folder/${path##*/}"
+ done
+ # Compact metadata-only color report; older rotation first, current last.
+ { echo '偏色诊断：新拍M9/M3的1倍、2倍、5倍；约20秒后发送本诊断包及新拍原图。'
+   echo '高倍率失效：分别拍M3的10倍、19.9倍、20倍，并发送最终原图。unsupported:camera-abi表示底层尚未适配，本包不会注入算法。'
+   echo '字段为空表示原请求未提供；无M3 RAW记录不等于没有拍摄。'
+   for path in "$folder/camera-events.log.2" "$folder/camera-events.log.1" "$folder/camera-events.log"; do
+     [ ! -f "$path" ] || sed -n '/COLOR_/p;/raw-cfa-/p' "$path"
+   done | tail -n 500
+ } > "$folder/color-diagnostics.txt"
+ for name in server1.log server2.log; do
+  rm -f "$folder/$name"
+  [ ! -f "$RUNDIR/$name" ] || tail -c 65536 "$RUNDIR/$name" > "$folder/$name"
+ done
+ {
+  echo "REPORT_TIME $(date)"
+  uname -a
+  cat /proc/sys/kernel/random/boot_id /proc/uptime
+  for key in ro.product.device ro.product.model ro.soc.model ro.mi.os.version.name ro.build.version.incremental sys.boot_completed sys.user.0.ce_available sys.leica_camera.guard sys.leica_camera.runtime sys.leica_camera.heartbeat; do echo "$key=$(getprop "$key")"; done
+  getenforce
+  id
+  ls -Zd /data/vendor/lcaec /data/vendor/lcpref /data/vendor/lcawb /data/vendor/lc "$MODDIR" 2>/dev/null || true
+  ps -AZ | sed -n '/vendor.qti.camera.provider-service_64/p;/frida-server/p' || true
+  ps -A -o PID,PPID,ARGS | sed -n '/leica_camera_nezha28\/service.sh/p;/leica_camera_nezha28\/session.sh/p;/vendor.qti.camera.provider-service_64/p' || true
+  for pkg in com.android.camera com.kobbin.leicaflavor com.sukisu.ultra me.weishu.kernelsu com.rifsxd.ksunext com.bmax.apatch; do
+   echo "PACKAGE:$pkg"
+   pm path "$pkg" </dev/null 2>/dev/null | cat || true
+   dumpsys package "$pkg" </dev/null 2>/dev/null | sed -n '/versionCode=/p;/versionName=/p'
+  done
+ } > "$folder/device-and-app.txt"
+ dmesg | awk '/camera-provider|frida|avc:.*hal_camera|avc:.*ksu|avc:.*apd/ {print}' | tail -n 160 > "$folder/kernel-camera-errors.log" 2>/dev/null || true
+ provider=$(pidof vendor.qti.camera.provider-service_64 || true)
+ {
+  echo "THREAD_SNAPSHOT $(date) boot_id=$(cat /proc/sys/kernel/random/boot_id) provider=$provider"
+  case "$provider" in ''|*[!0-9]*) ;; *)
+   count=0
+   for thread in /proc/"$provider"/task/*; do
+    [ "$count" -lt 64 ] || break
+    count=$((count + 1))
+    echo "THREAD ${thread##*/}"
+    cat "$thread/comm" "$thread/wchan" 2>/dev/null || true
+    echo
+   done;;
+  esac
+ } > "$folder/provider-threads.txt"
+ case "$provider" in ''|*[!0-9]*) echo 'provider未运行' > "$folder/provider-maps.txt";; *) cat /proc/$provider/maps > "$folder/provider-maps.txt" 2>/dev/null || true;; esac
+ # Bounded crash records establish native failure even if filtered events miss it.
+ logcat -b crash -d -v threadtime -t 250 | awk '/Cmdline: / {camera=($0 ~ /Cmdline: vendor.qti.camera.provider-service_64/)} camera' > "$folder/crash-recent.log" 2>&1 || true
+ export_abi_report
+ target=/sdcard/Download/Leica-camera-diagnostics-latest.tar.gz
+ mkdir -p /sdcard/Download
+ tar -czf "$RUNDIR/diagnostic-export.tar.gz" -C "$RUNDIR" diagnostic-report
+ cp "$RUNDIR/diagnostic-export.tar.gz" "$target.tmp"
+ chmod 644 "$target.tmp"
+ mv -f "$target.tmp" "$target"
+}
+if [ "${1:-}" = snapshot ]; then export_report; echo '已导出：/sdcard/Download/Leica-camera-diagnostics-latest.tar.gz'; exit 0; fi
+if [ "${1:-}" = export ]; then exec "$ROOT_BUSYBOX" flock "$RUNDIR/diagnostics-export.lock" /system/bin/sh "$0" snapshot; fi
+if [ "${1:-}" != locked ]; then
+ exec "$ROOT_BUSYBOX" flock -n "$RUNDIR/diagnostics.lock" /system/bin/sh "$0" locked
+fi
+logcat -b all -v threadtime -f "$RUNDIR/camera-events.log" -r 1024 -n 2 -s LeicaFlavor:I LeicaToneRoute:I LeicaGammaAudit:I LeicaNativeEvents:I LeicaColorDiag:I '*:S' &
+logger=$!
+trap 'kill "$logger" 2>/dev/null || true' EXIT
+trap 'exit 0' HUP INT TERM
+while [ -d "$MODDIR" ] && [ ! -f "$MODDIR/disable" ] && [ ! -f "$MODDIR/remove" ]; do
+ if ! kill -0 "$logger" 2>/dev/null; then
+  logcat -b all -v threadtime -f "$RUNDIR/camera-events.log" -r 1024 -n 2 -s LeicaFlavor:I LeicaToneRoute:I LeicaGammaAudit:I LeicaNativeEvents:I LeicaColorDiag:I '*:S' &
+  logger=$!
+ fi
+ /system/bin/sh "$0" export >/dev/null || echo '自动诊断导出失败，下一轮重试' >&2
+ sleep 20
+done

@@ -1,0 +1,26 @@
+{
+  "status": "PASS_HOST_FOUR4060_390_MODULE",
+  "candidateVersion": 390,
+  "baselineVersion": 389,
+  "candidateModule": "/Volumes/d/18pm_camera/work/remote-uid390-20261104/candidate/module",
+  "candidateTreeSHA256": "02e74e6a27735794465ee928fda0e45c71df25e141bc98263a665c8d9a58fd0d",
+  "changed": [
+    ".guard-proof",
+    "Leica-camera-0.389-build389.apk",
+    "Leica-camera-0.390-build390.apk",
+    "README.md",
+    "action.sh",
+    "controls.zip",
+    "customize.sh",
+    "install.sha256",
+    "module.prop",
+    "runtime.sha256",
+    "service.sh",
+    "source-scripts.json"
+  ],
+  "profileCount": 16,
+  "pCheck": "",
+  "apkSHA256": "4618ee274ec72173a191abf14436d91b670852519e5ef1eb98f80f9411c9c5f5",
+  "phoneVerified": false,
+  "releaseZipBuilt": false
+}

@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "elapsed": 0.984,
+    "stdout": "samples=22883 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\napplied=false correctedPixels=0\n",
+    "time": "        0.97 real         0.69 user         0.56 sys\n           477163520  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n              119314  page reclaims\n                   0  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   1  signals received\n                  69  voluntary context switches\n                2898  involuntary context switches\n          4796253594  instructions retired\n          3981488013  cycles elapsed\n           458858496  peak memory footprint\n"
+  },
+  "candidate": {
+    "elapsed": 4.871,
+    "stdout": "samples=22883 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=3 alignment=0.9024556498936618 shift=0,0 tone=false\napplied=true correctedPixels=0 teleCorrected=16440554\n",
+    "time": "        4.86 real         4.96 user         0.61 sys\n           695263232  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n              178193  page reclaims\n                   0  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   4  signals received\n                 274  voluntary context switches\n                8378  involuntary context switches\n         28602163163  instructions retired\n         18058068060  cycles elapsed\n           676868096  peak memory footprint\n"
+  }
+}

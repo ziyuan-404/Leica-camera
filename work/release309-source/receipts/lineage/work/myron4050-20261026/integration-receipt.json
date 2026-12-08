@@ -1,0 +1,71 @@
+{
+  "status": "SEALED_ENGINEERING_INTEGRATION",
+  "module": "/Volumes/d/18pm_camera/work/myron4050-20261026/integration/module",
+  "baseline": "/Volumes/d/18pm_camera/work/history306-20261025/candidate307/module",
+  "sharedFilesChanged": [
+    ".guard-proof",
+    "controls.zip",
+    "runtime.sha256",
+    "service.sh",
+    "session.sh",
+    "source-scripts.json"
+  ],
+  "profiles": [
+    [
+      "myron-os4050",
+      "036b42b5a9155fed51f841f9ce8c3e291063d3ca39081f7419786ee00ff81cec"
+    ],
+    [
+      "pandora-os4050",
+      "6fcf9cc41fd44d057f771ebf1ec07f7d2b8f29de349349647c0e9738d8cdb0f9"
+    ],
+    [
+      "popsicle-os4050",
+      "5121fc667bc30c27f8359f41be069fe183738ce1b9d2088ad912631b50764767"
+    ],
+    [
+      "pudding-os4040",
+      "f572f77efbe2c912b8b2c5541c47aa013d6cf9befa76a58793caa1b49dc1faf6"
+    ],
+    [
+      "pandora-os4020",
+      "8801045d95b738b427c70789a3e6c08b0a1608a49655c39e8785dd0005acddc2"
+    ],
+    [
+      "popsicle-os4020",
+      "7f8cfccd86f76784218c5c82f41af21f34bfbdf5978e12c223499d82f2ff4c9e"
+    ],
+    [
+      "pudding",
+      "6e23f0b0cb89bcdae0042fcd33351d971195157d1ea32f2d763ee50b5832c65f"
+    ],
+    [
+      "pandora",
+      "07578081d35ae6e038e2accf85f52cb6eac788a2c1b188791db28b64a9f64f0a"
+    ],
+    [
+      "pudding-os4050",
+      "fe959bed55aadf9d534ffaf2524164659cd5e442cf455852867fa2d149b4af95"
+    ],
+    [
+      "myron-os4040",
+      "85ffbc63c91b33121818f4fa9295ec02d503242f3608808248700257efd8398d"
+    ],
+    [
+      "pudding-os4020",
+      "fe5b36c328f61e60dc85c0a258dcfbb933d7f5633e1fab941a0e9d6efa9c8b34"
+    ],
+    [
+      "popsicle",
+      "be4bdd94740895ccedcfba56ca6708935017c10d0022a9456cf65742512e8a6a"
+    ]
+  ],
+  "newProfile": "myron-os4050",
+  "baselineUnmodified": true,
+  "newBuildCreated": false,
+  "releaseZipCreated": false,
+  "installTested": false,
+  "apkVersion": 307,
+  "runtimeTested": false,
+  "limitation": "Engineering candidate only; a distributable next release must increment APK/module version and revalidate."
+}

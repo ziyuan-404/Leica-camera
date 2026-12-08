@@ -1,0 +1,49 @@
+{
+  "status": "OFFLINE_ADAPTATION_CANDIDATE_REVIEWED",
+  "profile": "myron-os4050",
+  "baseline": "full307",
+  "runtimeVerified": false,
+  "imageVerified": false,
+  "newReleaseZipCreated": false,
+  "newBuildNumberAllocated": false,
+  "engineeringApkVersion": 307,
+  "baseline307Unmodified": true,
+  "moduleIndexSignatureVerified": true,
+  "targetedCoreAuditUnknowns": [],
+  "engineBodySemanticEquivalenceProven": false,
+  "engineBodyResidualInstructionSites": {
+    "MiaNode::init": [
+      132,
+      144
+    ],
+    "MiaOfflineSession::selectPipeline": [
+      2528
+    ]
+  },
+  "engineInternalUnknowns": [
+    "MiaNode init old0x1dca04/new0x1dc4ec BSS runtime values and object identity not proven",
+    "selectPipeline memcmp old0x2e24a/new0x2e083 runtime length unknown; prefix is not whole-memory comparison proof"
+  ],
+  "admissionRationale": "Offline ABI candidate only: exact current firmware fingerprints; mapped exported entry identities/sizes/guards; all1041 branch edges resolved; remaining3 instruction sites are target-owned internal data references not consumed by our scripts, with no identified change to receiver/parameter field offsets. New OEM native code retains ownership of these reads; full semantic and device behavior remain unverified.",
+  "nextStep": "K90PM OS4050 device validation; any distributable release must allocate >307 and rebuild/verify actual APK version before packaging.",
+  "phoneAccessed": false,
+  "cloudSubmissions": 0,
+  "currentPhoneLockState": "not observed",
+  "receipts": {
+    "source-identity.json": "ceb725699336bdec65dcb9029ffc8db06c4915cce31ad9fde5aab83547d0005b",
+    "partition-receipt.json": "b2ba9b97d50bf3f292a839182ecee46c50b2d08e91c6da473b5bf2c5342422ba",
+    "baseline307-zip-verification.json": "bb1f3d687c090e7f4e473b1bd1c5bc2fc170a57016728c2c1f7bfc521b3b58a8",
+    "stock-comparison.json": "50f7ae66c07e6cc1b35db441cfab9fe96b5b4eb1cf4fa3437c4d93df4eaee6de",
+    "library-abi-comparison.json": "5ab3d65874522f55e1b68606c7a01e93649dc2fe5dbe7cfb7ae4432787564cbc",
+    "audit_core.json": "921c490b7cb8e23651716702bdd575f1fcb737c1664955d61b67b4c86c0677db",
+    "engine-audit.json": "b8ee10351f4d18ffd7d32c31e9b766ab6ec93fc909f72b58c755a038289de62e",
+    "engine-body-audit.json": "2f6a706f0cb2393a1c0596ad2b16a5513f06f38420c92fa57b576fbf1be6249d",
+    "payload-preparation.json": "923a81090aca110395d60443d74a04c052e91103d31fd2e95abcf4dc56c50fd1",
+    "profile-preparation.json": "58e28badb409d282d7ce0d39fc35a7db51c60758ddc0f562029f9a91fb836884",
+    "integration-receipt.json": "2327e01325084c7a2dee9d70a9470c8884d8530db83b30812de4a98382ef8262",
+    "selection-validation.json": "16f7fbd2c0c67c6779c2e88f291ebe7b74041a3f5b70b48e7feee3b6d84b02a8",
+    "whitelist-validation.json": "f1c9ec5656e91430aedd1c0043287f72362715f77f1cb1fa754e2d2ae89c0f51",
+    "final-route-validation.json": "9dee380cb06af34e3801f3a700bf83a73c42f21afa6f87ff75e972d1ef35a11f",
+    "input-storage-receipt.json": "ffcb2581ff77ed1c612cf8ecc0433298d6715f9f485475d6c9033ce2757186e3"
+  }
+}

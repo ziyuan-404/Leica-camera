@@ -1,0 +1,15 @@
+{
+  "status": "PASS_EXPERIMENTAL_ZIP",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.390-build390-Startup-and-UID-Fix-Experimental-KernelSU.zip",
+  "sha256": "25f248da92f311bae0523444e05b5793d1fd5ebb06470805d83fdcbc7d21f30c",
+  "bytes": 995567138,
+  "entries": 348,
+  "version": 390,
+  "moduleTree": "02e74e6a27735794465ee928fda0e45c71df25e141bc98263a665c8d9a58fd0d",
+  "warnings": [
+    "390 M9 bokeh RAW attachments missing",
+    "Other three devices offline only",
+    "M10R derived from M9"
+  ],
+  "phoneVerifiedComplete": false
+}

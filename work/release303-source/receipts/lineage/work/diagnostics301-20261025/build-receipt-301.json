@@ -1,0 +1,63 @@
+{
+  "versionCode": 301,
+  "versionName": "0.301",
+  "variant": "full",
+  "apk": "/Volumes/d/18pm_camera/work/diagnostics301-20261025/build-output-301/301/leica-camera-0.301-build301.apk",
+  "apkSHA256": "2b1695a568e552541715976a6279e8c388103ba23218e9d8ec497097307a85cd",
+  "apkBytes": 160663,
+  "sourceDir": "/Volumes/d/18pm_camera/work/diagnostics301-20261025/app-src301",
+  "sourceTreeSHA256": "65287e9f0de7a9362fb92e3567c55757a43ba31135fc02d9b3fdb035f2432602",
+  "sourceFreeze": "/Volumes/d/18pm_camera/work/diagnostics301-20261025/source-freeze-301.json",
+  "sourceFreezeSHA256": "ca25d476c34ed930674755b2e06a7ad8f95ccc3c4f129cbe7a1c5f33389eae1f",
+  "source300APK": "/Volumes/d/18pm_camera/work/legacy300-20261024/build-output-zoomfix/300/leica-camera-0.300-build300.apk",
+  "source300APK_SHA256": "4c7f9c7622b410769040a695977a4b878e2795d863787a36d82ce0c2c6689826",
+  "source300Freeze": "/Volumes/d/18pm_camera/work/legacy300-20261024/full300-zoomfix-source-freeze.json",
+  "source300FreezeSHA256": "53ecefe870034438bb3552a436b12f5649aa75ad31517671bab42ce0e9556d7d",
+  "builder": "/Volumes/d/18pm_camera/work/diagnostics301-20261025/build_301.py",
+  "builderSHA256": "78dd18eb7a5ce77cd0e4a560f934b9d19332a7c1cc0852e335c2f940f966fdcd",
+  "generatedBuilderSHA256": "6dedf89a2d0cb9cdd38639f26662814874f4b3d9bce077377013bc5439c9505c",
+  "preR8ClassDeltaVs300": {
+    "changedClasses": [
+      "com/kobbin/leicaflavor/LeicaFlavor.class"
+    ],
+    "changedMarkerCount": 2,
+    "onlyVersionMarkerChanges": true,
+    "classes300TreeSHA256": "fba2da957f1a046f8b5b543650d833eabb7e398ef70c7f3390809cee57918263",
+    "classes301TreeSHA256": "e9a64215f23d5628e33e2e96000b8c8765faf6d479aebdc4b9602446b2bf00a1"
+  },
+  "apkMemberDeltaVs300": {
+    "sameMemberInventory": true,
+    "changedMembers": [
+      "AndroidManifest.xml",
+      "META-INF/ANDROIDD.RSA",
+      "META-INF/ANDROIDD.SF",
+      "META-INF/MANIFEST.MF",
+      "classes.dex"
+    ],
+    "onlyManifestDexAndSignatureChanged": true,
+    "allOtherMembersByteIdentical": true,
+    "iconResourceSHA256": {
+      "res/mipmap-anydpi-v26/ic_launcher.xml": "016690dcceaba85850c270aae1c10090518a5c5acafef0460998b1dd40fcb388"
+    },
+    "launcherIconsByteIdentical": true,
+    "dexMarkerCount": 2,
+    "normalizedDexEquals300": true,
+    "dex300SHA256": "6e1139eddd6ba26cf156762249ae817e8d09134f1b040b3e3545b4234684ebd7",
+    "dex301SHA256": "e4f10fa083d43a4e9fc8464665f4bac771dea25bf9bfd29bbee637ae23ebddc1",
+    "normalizedDexSHA256": "6e1139eddd6ba26cf156762249ae817e8d09134f1b040b3e3545b4234684ebd7"
+  },
+  "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+  "signingPublicKeySHA256": "93e0a6dea6fcf461c8fd3255198d7179b47cc64a9565a4a0235291fb2c2b318e",
+  "applicationLabel": "Leica camera",
+  "launcherLabel": "Leica camera",
+  "scope": [
+    "com.android.camera",
+    "com.miui.mediaeditor"
+  ],
+  "iconResourceSHA256": {
+    "res/mipmap-anydpi-v26/ic_launcher.xml": "016690dcceaba85850c270aae1c10090518a5c5acafef0460998b1dd40fcb388"
+  },
+  "originalCameraApkModified": false,
+  "phoneVerified": false,
+  "zipBuilt": false
+}

@@ -1,0 +1,3561 @@
+[
+  {
+    "name": "native",
+    "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/tone-20261012/native.js",
+    "sha256": "8ed4056843257a806ceb7118afac8275b0208bacc04d27989a8b0cfcd4905718",
+    "removedDiagnostics": [
+      "preview-config-v90"
+    ]
+  },
+  {
+    "name": "awb-loader",
+    "source": "work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261009/system-nezha-99/raw-audit/awb-tof3-loader/probe.js",
+    "sha256": "eaaa705df24b181e3dda7c0b1e56814116b6624218fc7ab2156dc7bc7ef64363"
+  },
+  {
+    "name": "awb-live",
+    "source": "work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261009/system-nezha-99/raw-audit/awb-tof3-live/probe.js",
+    "sha256": "8424ff041cbcb8cf597701d402557995bd6909efb0bd268d9998d974a405e9f9"
+  },
+  {
+    "name": "aec-loader",
+    "source": "work/18pro-to-17pro-ksu/evidence/leica-moment-nezha28/resume-20261009/original-aec/original-aec-load.js",
+    "sha256": "e99353ddbcfbb2b87fd7b9077498ac47cb935c01264781db54cd408a8da50394"
+  },
+  {
+    "name": "field",
+    "source": "/Volumes/d/18pm_camera/work/18pro-to-17pro-ksu/src/leica-moment-nezha28/field.js.s1cand",
+    "sha256": "ca0aa4427aab0890b55262340d46143974b499697bca5d6d86940e3eee6a4507"
+  },
+  {
+    "name": "tele-awb",
+    "source": "work/18pro-to-17pro-ksu/src/leica-moment-nezha28/tele_awb_style_key_trial.js",
+    "sha256": "40153cf8acaae4d63333704d5aec8713abac0b321c0f9fcabec6fd843da3a844"
+  },
+  {
+    "name": "native-harbo-private-json-split-280",
+    "candidateNote": "Host-only 0.280 candidate for the eight exact ABI profiles. P1 Harbo JSON is staged privately for HDSR; each profile stock harbo_sr_config.json remains available to its original OEM path. P1 model and tone overlays are retained. Only Pandora has previous OEM runtime/photo evidence; the other seven are unverified.",
+    "payloadExtraSource": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/payload-extra273.tar",
+    "payloadExtraSha256": "8a2e8edcd356b918c5a05da581b3002e0037a811c33bc593aa884c5559ac1fbf",
+    "payloadExtraInputSource": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/package272-candidate/module/profiles/pandora-os4020/payload-extra.tar",
+    "payloadExtraInputSha256": "a7492ba2c05785e890c12fffa30f712b19c37855de4387d8c36df052f5311793",
+    "payloadTransformReceipt": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/AEC_273_PAYLOAD_RECEIPT.json",
+    "payloadTransformReceiptSha256": "f5fded836a7ee8184224accab98694167155ea2e6a9e42e2900a0c4dfdb54fb2",
+    "previousPayloadGeneration272": {
+      "change": "M9 AWBPreference side payloads aligned to the complete main original record",
+      "payloadExtraSource": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/payload-extra272.tar",
+      "payloadExtraSha256": "a7492ba2c05785e890c12fffa30f712b19c37855de4387d8c36df052f5311793",
+      "payloadExtraInputSource": "/Volumes/d/18pm_camera/work/repair266-m9-direct-enhance-20261022/package266-candidate-final/module/profiles/pandora-os4020/payload-extra.tar",
+      "payloadExtraInputSha256": "44217fa6ed3be85778a3ca64ee03371e17532911aa36a7873256f2725fc2f5a3",
+      "payloadTransformReceipt": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/AWB_272_PAYLOAD_RECEIPT.json",
+      "payloadTransformReceiptSha256": "e034c5992128125f1115c2ff752ddcbe9708043fc97776c4907ad0c32199bf2b"
+    },
+    "payloadTransformNote": "Appended four complete original main AEC_Stylization records to each of three side lcaec files; 272 AWBPreference changes are retained.",
+    "previousNative273": {
+      "source": "/Volumes/d/18pm_camera/work/repair267-m9-lens-match-20261022/native272-frozen266-reference.js",
+      "sha256": "79b2fc9c55d841eddac57433c037b853cd265aa33cbd3717feeee9b376360389",
+      "version": "0.273"
+    },
+    "nativeTransformReceipt": "/Volumes/d/18pm_camera/work/perf274-20261022/native274-receipt.json",
+    "nativeTransformReceiptSha256": "ba5e720acdb84a98a041055ae7734fa7e76f985610433503694a08aee3381c64",
+    "supersededNative274Candidate": {
+      "source": "/Volumes/d/18pm_camera/work/perf274-20261022/native274.js",
+      "sha256": "73a25d2d11e207e1e0b2f95199942deeafc561998a9ed3febc6c7c8822b2d667",
+      "status": "superseded before deployment by the Root-reviewed CHI observer removal"
+    },
+    "previousNative274": {
+      "source": "/Volumes/d/18pm_camera/work/perf274-20261022/native274.js",
+      "sha256": "4f975e9dc815a668e3a57f14489e07201fb0ce7bf8ae0f1d3910fdad40c974b8",
+      "version": "0.274"
+    },
+    "nativeSplitReceipt": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/native-split-candidate/harbo-relocation-candidate-receipt.json",
+    "nativeSplitReceiptSha256": "8c150663270c5b0e88c12d0db099d7d8fb48aa1486259cd4aa18a587e71d52f7",
+    "historicalPandoraSource": "/Volumes/d/18pm_camera/work/ai-sdsr274-20261022/native-split-candidate/pandora-os4020-native.js",
+    "historicalPandoraSHA256": "11e589070aba5d1da03e2e885bc88d1b2c86538ced24ef217a029134a9bff1e8",
+    "profiles": [
+      "myron-os4040",
+      "pandora",
+      "pandora-os4020",
+      "popsicle",
+      "popsicle-os4020",
+      "pudding",
+      "pudding-os4020",
+      "pudding-os4040"
+    ],
+    "modulePaths": {
+      "myron-os4040": "profiles/myron-os4040/scripts/native.js",
+      "pandora": "profiles/pandora/scripts/native.js",
+      "pandora-os4020": "profiles/pandora-os4020/scripts/native.js",
+      "popsicle": "profiles/popsicle/scripts/native.js",
+      "popsicle-os4020": "profiles/popsicle-os4020/scripts/native.js",
+      "pudding": "profiles/pudding/scripts/native.js",
+      "pudding-os4020": "profiles/pudding-os4020/scripts/native.js",
+      "pudding-os4040": "profiles/pudding-os4040/scripts/native.js"
+    },
+    "sha256ByProfile": {
+      "myron-os4040": "8d65378740cb2c225afb17c3349ec68f8dcd040407064441ad3c3488954a8626",
+      "pandora": "ebed10ed217204d0ec51405229aaad0fce5b4c9be87c26dde6cc4927c31c4f0d",
+      "pandora-os4020": "39154c373ad6d1b6f495d096a1b832f996aa12f0ed6f4aeac5e9b8b6d8c7c13f",
+      "popsicle": "7109182ef85d977aa07664e0e4c800a5a0aa25a36ef25c5eed8444d28ab84b6e",
+      "popsicle-os4020": "caa4fa6445ac1662d990f86765015058d76a464fa9cc85768ba041cba9790c5c",
+      "pudding": "493e50ecdb6344e5b3a48a1c144d2bdbf42a0763a570dd07e7ab46f51221bd6a",
+      "pudding-os4020": "ffd5c4129c797c6d20d1d4902f2b8b5d44f6c5c82bafc3712f117b8b0f4492ab",
+      "pudding-os4040": "3ad1842e46ed170e4eee0bd5b223825a76442f842c6b42bb064e18446e6d4c2a"
+    },
+    "source": "/Volumes/d/18pm_camera/work/ai-sdsr280-20261023/package280-candidate/module/profiles",
+    "relocationContract": {
+      "oldPath": "/odm/etc/camera/harbo_sr_config.json",
+      "privatePath": "/data/vendor/lc/harbo.json",
+      "rva": "0x2b0b99",
+      "hdsrPath": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/libmialgo_hdsr_sr.so",
+      "buildId": "9981c82ca9f85707d462979a94594ce2bb0803f2",
+      "sourceSHA256": "f323c95e7ddcf420a27b6ddb13b2651f64176498f0c88990013103f5c82676e4",
+      "privateP1JsonSHA256": "a2be1f124b95c3af028f353d53557c669b64123e26eee828ef8b73de4a44e85f",
+      "stockHarboConfigSHA256ByProfile": {
+        "myron-os4040": "4adc6f94a4efc12876ad30dd8edd08a94db690cde5ef04f929d3db20bdf03b3f",
+        "pandora": "6d87902393451786a14e99860c90b1b420845fabb8750c38d4b0d3a4fcae712a",
+        "pandora-os4020": "6d87902393451786a14e99860c90b1b420845fabb8750c38d4b0d3a4fcae712a",
+        "popsicle": "fe0bb259ad1a95c3d3d9e263403e649afa40c7068c3696dd514da79f9702e54e",
+        "popsicle-os4020": "fe0bb259ad1a95c3d3d9e263403e649afa40c7068c3696dd514da79f9702e54e",
+        "pudding": "83c71a017c90e9dcadc717ac4214f7ef7d885b59a90f71fbb030af171b139a53",
+        "pudding-os4020": "83c71a017c90e9dcadc717ac4214f7ef7d885b59a90f71fbb030af171b139a53",
+        "pudding-os4040": "83c71a017c90e9dcadc717ac4214f7ef7d885b59a90f71fbb030af171b139a53"
+      }
+    }
+  },
+  {
+    "name": "profile-os4050-forward-port-300",
+    "candidateNote": "Host-only OS4.0.5.0 profile forward-ports generated from frozen280 Nezha OS4.0.0.28 behavior; 17Pro/Pandora device status is recorded in the final release receipt. Pudding inherits its frozen280 OS4.0.0.40 compatibility profile. Other devices remain offline candidates until independently installed and captured.",
+    "sourceBaseline": {
+      "module": "/Volumes/d/18pm_camera/work/ai-sdsr280-20261023/package280-final/module",
+      "moduleTreeSHA256": "1fc0a5bd628506f34a7ddbbc5db6108a736691a1a16b64595aa7190a349f6d37",
+      "firmware": "Nezha OS4.0.0.28"
+    },
+    "targetManifest": {
+      "path": "/Volumes/d/18pm_camera/work/legacy300-20261024/candidate300/profile-manifest.json",
+      "sha256": "fbbedcfe618a764f5256e4a0e3319c896ba645aeba8df35f816a4bebd4b7b92f"
+    },
+    "profiles": {
+      "pandora-os4050": {
+        "sourceProfile": {
+          "profile": "pandora-os4020",
+          "firmware": "nezha OS4.0.0.28 source / Pandora OS4.0.2.0 target",
+          "directory": "work/ai-sdsr280-20261023/package280-final/module/profiles/pandora-os4020",
+          "nativeSha256": "39154c373ad6d1b6f495d096a1b832f996aa12f0ed6f4aeac5e9b8b6d8c7c13f",
+          "fieldSha256": "2288b235a292b6b770f4004b25ed0790cee577916d341e2422aa550377887d64",
+          "awbLiveSha256": "e89535b584916e9385f9be0dc54b201cbda4c1e1f0dc049f247acc7708fb76d6",
+          "payloadExtraSha256": "8a2e8edcd356b918c5a05da581b3002e0037a811c33bc593aa884c5559ac1fbf",
+          "privateCustomEngineBuildId": "30642adbe0c90d1e7786bf5ed493b1bc",
+          "privateCustomEngineSha256": "515972608e35302dc12bddbe99d9e4b2831b73c957ef1e8c063ad516f27dd500"
+        },
+        "targetABI": {
+          "directory": "work/nezha4050-port-20261023/target-profiles/pandora-os4050",
+          "coreBuildId": "0790aae22d4c0df1c6e9887d92ce056f",
+          "coreSha256": "6fcf9cc41fd44d057f771ebf1ec07f7d2b8f29de349349647c0e9738d8cdb0f9",
+          "engineBuildId": "91569c01fd81f806ba5aa4d9738daeda",
+          "targetCustomEngineBuildId": "641a521bda896be10d6be9e93d9caa7c",
+          "payloadExtraSha256": "8a2e8edcd356b918c5a05da581b3002e0037a811c33bc593aa884c5559ac1fbf",
+          "stockNativeManifestSha256": "63632be0f198e541096b69309e1086c885d511a6cd9ff47d2615a13424afae4d",
+          "stockConfigManifestSha256": "bc6fb0c3abfc3d34627ef49f3aa9ed3158fcfd17997884685f35b8aecbedd1b5"
+        },
+        "auditStatus": "PASS_STATIC_AUDIT_UNVERIFIED_RUNTIME",
+        "receipt": {
+          "path": "/Volumes/d/18pm_camera/work/legacy300-20261024/candidate300/profiles/pandora-os4050/receipt.json",
+          "sha256": "654bd960af38ae41eb9fd2615945a32e710c8c9288c18501120c531d1d35652c"
+        },
+        "runtimeFiles": [
+          {
+            "path": "profiles/pandora-os4050/chi-override.so",
+            "bytes": 7845480,
+            "sha256": "b6a5f26f59ec39f5a81a93b512f663ba51c3d4568590f036bfd2c8ada79d8d6a"
+          },
+          {
+            "path": "profiles/pandora-os4050/core.sha256",
+            "bytes": 65,
+            "sha256": "25a9c0a05afa48b74ff00f013944b15a063eb8e0d01e4358f45996f2e6458ff0"
+          },
+          {
+            "path": "profiles/pandora-os4050/payload-extra.tar",
+            "bytes": 44748800,
+            "sha256": "54f8c85f23e288228cd3731e1fa232ef3f814f83250852ec954502dda3e12d29"
+          },
+          {
+            "path": "profiles/pandora-os4050/profile.json",
+            "bytes": 931,
+            "sha256": "e2e201433c76e9fc319d96a5a5e7f9201092294c0f5c75a54c5f13f32120c5c2"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/aec-loader.js",
+            "bytes": 7910,
+            "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/awb-live.js",
+            "bytes": 45405,
+            "sha256": "d73d5568d729ffd262055f14374ad8eb296706613951ebbccf28216d7db71eaf"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/awb-loader.js",
+            "bytes": 10125,
+            "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/awb-ready.js",
+            "bytes": 819,
+            "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/color-diagnostics.js",
+            "bytes": 3526,
+            "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/field.js",
+            "bytes": 53850,
+            "sha256": "19985e201c296e5f470b1008a6fe05bfad49fb985af2aec077d3b84efc060424"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/native.js",
+            "bytes": 257950,
+            "sha256": "7fdbbceb77847d105df3e7a08a1ce56376be7150b8354f9e08542a5ee15f6c83"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/prime.js",
+            "bytes": 48,
+            "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/raw-cfa.js",
+            "bytes": 17455,
+            "sha256": "0295ff6309e09ef2226f454df3cdd7825128e047ba25f9b85a79500d0188bf13"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/readonly.js",
+            "bytes": 630,
+            "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+          },
+          {
+            "path": "profiles/pandora-os4050/scripts/tele-awb.js",
+            "bytes": 3200,
+            "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+          },
+          {
+            "path": "profiles/pandora-os4050/stock-config.sha256",
+            "bytes": 55611,
+            "sha256": "bc6fb0c3abfc3d34627ef49f3aa9ed3158fcfd17997884685f35b8aecbedd1b5"
+          },
+          {
+            "path": "profiles/pandora-os4050/stock-native.sha256",
+            "bytes": 34206,
+            "sha256": "63632be0f198e541096b69309e1086c885d511a6cd9ff47d2615a13424afae4d"
+          }
+        ],
+        "runtimeVerified": false,
+        "imageVerified": false,
+        "calibrationIncluded": false
+      },
+      "popsicle-os4050": {
+        "sourceProfile": {
+          "profile": "popsicle-os4020",
+          "firmware": "nezha OS4.0.0.28 source / popsicle-os4020 target",
+          "directory": "work/ai-sdsr280-20261023/package280-final/module/profiles/popsicle-os4020",
+          "nativeSha256": "caa4fa6445ac1662d990f86765015058d76a464fa9cc85768ba041cba9790c5c",
+          "fieldSha256": "a33f971c139d53708224b2d4427b4b833c3b12557a2730678d1d7e028d6f45be",
+          "awbLiveSha256": "8004762844440970bcdba4d531eb72f5eeca911d8866112bb23fb81de4844b78",
+          "payloadExtraSha256": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b",
+          "privateCustomEngineBuildId": "30642adbe0c90d1e7786bf5ed493b1bc",
+          "privateCustomEngineSha256": "515972608e35302dc12bddbe99d9e4b2831b73c957ef1e8c063ad516f27dd500"
+        },
+        "targetABI": {
+          "directory": "work/nezha4050-port-20261023/target-profiles/popsicle-os4050",
+          "coreBuildId": "9ca306c5138f38903f02d1766a8c6aed",
+          "coreSha256": "5121fc667bc30c27f8359f41be069fe183738ce1b9d2088ad912631b50764767",
+          "engineBuildId": "6a2cbd2411115890cb59730eacaefb8a",
+          "targetCustomEngineBuildId": "7ac73aba0f3aa01c2e11ecde9b1ca3be",
+          "payloadExtraSha256": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b",
+          "stockNativeManifestSha256": "128fdc0b7bc2eeb7294e68f36f783cf3659bf07454cd7ff905c330470d737b34",
+          "stockConfigManifestSha256": "950fe895ff605130fdc9159d9182784fd69f0fc7f53bc2119ce7282e8de941a7"
+        },
+        "auditStatus": "PASS_STATIC_AUDIT_UNVERIFIED_RUNTIME",
+        "receipt": {
+          "path": "/Volumes/d/18pm_camera/work/legacy300-20261024/candidate300/profiles/popsicle-os4050/receipt.json",
+          "sha256": "1e88ecebf2113a1cc81d8712fde97f9e1dc59c98dee11c6f87a549a58a2abb43"
+        },
+        "runtimeFiles": [
+          {
+            "path": "profiles/popsicle-os4050/cfa-coverage.json",
+            "bytes": 15754,
+            "sha256": "d3f68a36ed2c25faca0d03e041fd0f22d1d2082f06f3ba7c00a4bf9a1b83327e"
+          },
+          {
+            "path": "profiles/popsicle-os4050/chi-override.so",
+            "bytes": 7845480,
+            "sha256": "a74bc941df1709b1024ead010de6ac760ce363b2e4fac9e5994175bf4c7993b1"
+          },
+          {
+            "path": "profiles/popsicle-os4050/core.sha256",
+            "bytes": 65,
+            "sha256": "b893f8d96e84e7e962c8597297b01873f23ea18d9436cc2d6f023437c3c95e2c"
+          },
+          {
+            "path": "profiles/popsicle-os4050/payload-extra.tar",
+            "bytes": 42178560,
+            "sha256": "e65a4c61c17a8fe845dd96d9903791bb4e7f383a12a981a9467cf7011d8c5ad0"
+          },
+          {
+            "path": "profiles/popsicle-os4050/profile.json",
+            "bytes": 1030,
+            "sha256": "32d4eeb4ec781d20944f1591c2601065f02c04d1ab5d5d4241d7ea0b57a7b2f0"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/aec-loader.js",
+            "bytes": 7910,
+            "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/awb-live.js",
+            "bytes": 45415,
+            "sha256": "5a9db55be59760636343b26887823f30ade4ce032b535a05b0ad06089e1dac1c"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/awb-loader.js",
+            "bytes": 10125,
+            "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/awb-ready.js",
+            "bytes": 819,
+            "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/color-diagnostics.js",
+            "bytes": 3526,
+            "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/field.js",
+            "bytes": 53855,
+            "sha256": "56840ac313f75daed8e88532574ade4261dce2f796f90023c30374cfbabeb352"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/native.js",
+            "bytes": 274890,
+            "sha256": "6941321d76e90a0f25c47d79494821879b5d788978ba8c0c49d61b49ba1211d8"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/prime.js",
+            "bytes": 48,
+            "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/raw-cfa.js",
+            "bytes": 28931,
+            "sha256": "500b5eff247ffd412ed3f3a003d8254f9fb6e04e6e52deb6b0523cf003b10d40"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/readonly.js",
+            "bytes": 630,
+            "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+          },
+          {
+            "path": "profiles/popsicle-os4050/scripts/tele-awb.js",
+            "bytes": 3200,
+            "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+          },
+          {
+            "path": "profiles/popsicle-os4050/stock-config.sha256",
+            "bytes": 55799,
+            "sha256": "950fe895ff605130fdc9159d9182784fd69f0fc7f53bc2119ce7282e8de941a7"
+          },
+          {
+            "path": "profiles/popsicle-os4050/stock-native.sha256",
+            "bytes": 34234,
+            "sha256": "128fdc0b7bc2eeb7294e68f36f783cf3659bf07454cd7ff905c330470d737b34"
+          }
+        ],
+        "runtimeVerified": false,
+        "imageVerified": false,
+        "calibrationIncluded": false
+      },
+      "pudding-os4050": {
+        "sourceProfile": {
+          "profile": "pudding-os4040",
+          "firmware": "nezha OS4.0.0.28 source / pudding OS4.0.0.40 target lineage",
+          "directory": "work/ai-sdsr280-20261023/package280-final/module/profiles/pudding-os4040",
+          "nativeSha256": "3ad1842e46ed170e4eee0bd5b223825a76442f842c6b42bb064e18446e6d4c2a",
+          "fieldSha256": "ce67f7c054582a54e7c9e7cfe24733015e68639c86a92fa0a3ca3f296b0dbc4f",
+          "awbLiveSha256": "e8fc0bf60b80dd5da748189605b0c38791f479cd7248a550f248b67235f62f66",
+          "payloadExtraSha256": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84",
+          "privateCustomEngineBuildId": "30642adbe0c90d1e7786bf5ed493b1bc",
+          "privateCustomEngineSha256": "515972608e35302dc12bddbe99d9e4b2831b73c957ef1e8c063ad516f27dd500",
+          "lineageReason": "pudding-os4040 contains frozen280 Pudding compatibility changes: privateFactoryLegendNames/resolver, 131072-byte native color state and expanded query bounds; target4050 profile inherited Pudding4040; its payload-extra equals pristine 4050 target payload",
+          "pudding4040CompatibilityRetained": [
+            "privateFactoryLegendNames and privateFactoryResolveScope",
+            "131072-byte native color state",
+            "expanded query/state bounds",
+            "puddingTrial233Marker (already present in frozen280 source)"
+          ],
+          "pudding4040PayloadExtraMatches4050": true,
+          "candidate286SourceOnlyLineageNotImported": true
+        },
+        "targetABI": {
+          "directory": "work/nezha4050-port-20261023/target-profiles/pudding-os4050",
+          "coreBuildId": "b1924b762c8cec49a8b1a3307f0887fa",
+          "coreSha256": "fe959bed55aadf9d534ffaf2524164659cd5e442cf455852867fa2d149b4af95",
+          "engineBuildId": "cb9cfcf815e5f986f7e27b2261edcf27",
+          "targetCustomEngineBuildId": "3c5d938f7bb9877b50fc83b8e3d2ddf4",
+          "payloadExtraSha256": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84",
+          "stockNativeManifestSha256": "48b93020aaaebc60cc282fa7758d7e9247e58678d894fb7e538e71c045046ed3",
+          "stockConfigManifestSha256": "c330cdb4b63335c2a85d116ca1a1b25e98d6bacdeb978874db05b85d2137a152"
+        },
+        "auditStatus": "PASS_STATIC_AUDIT_UNVERIFIED_RUNTIME",
+        "receipt": {
+          "path": "/Volumes/d/18pm_camera/work/legacy300-20261024/candidate300/profiles/pudding-os4050/receipt.json",
+          "sha256": "0dcd0116483160f911638b7a4a3b55f3150f6261b2f79d05bbc86dcdf8713100"
+        },
+        "runtimeFiles": [
+          {
+            "path": "profiles/pudding-os4050/cfa-coverage.json",
+            "bytes": 12778,
+            "sha256": "01407bcc824a64fc5b77ee860f2414c2f2c7a7639478afd71a73f90540e5a476"
+          },
+          {
+            "path": "profiles/pudding-os4050/chi-override.so",
+            "bytes": 7845480,
+            "sha256": "4717e4ff73b77d7a1282940f0afa24c5184b85c6d4c3350ca47f0ad5f11e919b"
+          },
+          {
+            "path": "profiles/pudding-os4050/core.sha256",
+            "bytes": 65,
+            "sha256": "e5fbe2f12a5e4dc082b5c3e61aec3b7f9b431c6d2330a2fe1de312fa2cb8d852"
+          },
+          {
+            "path": "profiles/pudding-os4050/payload-extra.tar",
+            "bytes": 51865600,
+            "sha256": "dbd613af97f3b04787dad98e1278b1914d4d2bfdc62bf3bafd64b8eb5aefdc64"
+          },
+          {
+            "path": "profiles/pudding-os4050/profile.json",
+            "bytes": 1028,
+            "sha256": "fd96c3ec308a7c20556cf52fa9c8839695c12d5805d247d74371c1dc5b841a4e"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/aec-loader.js",
+            "bytes": 7910,
+            "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/awb-live.js",
+            "bytes": 45462,
+            "sha256": "5c69df3d12a9b4e2d5428b843b85c9df6682e942f54b331ee4728c8d1c50ba02"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/awb-loader.js",
+            "bytes": 10125,
+            "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/awb-ready.js",
+            "bytes": 819,
+            "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/color-diagnostics.js",
+            "bytes": 3526,
+            "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/field.js",
+            "bytes": 53879,
+            "sha256": "7dc7b12ade2797d106d9a4948877544445175fa64af01736a355b1b8d41d514e"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/native.js",
+            "bytes": 275335,
+            "sha256": "c768a94aa3485e5969c7ac43c1ea0283855be82f7d8482a55bded842feb58958"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/prime.js",
+            "bytes": 48,
+            "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/raw-cfa.js",
+            "bytes": 23838,
+            "sha256": "7965bbdc3c4cf39c245f640699fce535a318728290d6a86d6786357814a529f5"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/readonly.js",
+            "bytes": 630,
+            "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+          },
+          {
+            "path": "profiles/pudding-os4050/scripts/tele-awb.js",
+            "bytes": 3200,
+            "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+          },
+          {
+            "path": "profiles/pudding-os4050/stock-config.sha256",
+            "bytes": 54224,
+            "sha256": "c330cdb4b63335c2a85d116ca1a1b25e98d6bacdeb978874db05b85d2137a152"
+          },
+          {
+            "path": "profiles/pudding-os4050/stock-native.sha256",
+            "bytes": 88769,
+            "sha256": "48b93020aaaebc60cc282fa7758d7e9247e58678d894fb7e538e71c045046ed3"
+          }
+        ],
+        "runtimeVerified": false,
+        "imageVerified": false,
+        "calibrationIncluded": false
+      }
+    },
+    "modulePaths": [
+      "profiles/pandora-os4050/chi-override.so",
+      "profiles/pandora-os4050/core.sha256",
+      "profiles/pandora-os4050/payload-extra.tar",
+      "profiles/pandora-os4050/profile.json",
+      "profiles/pandora-os4050/scripts/aec-loader.js",
+      "profiles/pandora-os4050/scripts/awb-live.js",
+      "profiles/pandora-os4050/scripts/awb-loader.js",
+      "profiles/pandora-os4050/scripts/awb-ready.js",
+      "profiles/pandora-os4050/scripts/color-diagnostics.js",
+      "profiles/pandora-os4050/scripts/field.js",
+      "profiles/pandora-os4050/scripts/native.js",
+      "profiles/pandora-os4050/scripts/prime.js",
+      "profiles/pandora-os4050/scripts/raw-cfa.js",
+      "profiles/pandora-os4050/scripts/readonly.js",
+      "profiles/pandora-os4050/scripts/tele-awb.js",
+      "profiles/pandora-os4050/stock-config.sha256",
+      "profiles/pandora-os4050/stock-native.sha256",
+      "profiles/popsicle-os4050/cfa-coverage.json",
+      "profiles/popsicle-os4050/chi-override.so",
+      "profiles/popsicle-os4050/core.sha256",
+      "profiles/popsicle-os4050/payload-extra.tar",
+      "profiles/popsicle-os4050/profile.json",
+      "profiles/popsicle-os4050/scripts/aec-loader.js",
+      "profiles/popsicle-os4050/scripts/awb-live.js",
+      "profiles/popsicle-os4050/scripts/awb-loader.js",
+      "profiles/popsicle-os4050/scripts/awb-ready.js",
+      "profiles/popsicle-os4050/scripts/color-diagnostics.js",
+      "profiles/popsicle-os4050/scripts/field.js",
+      "profiles/popsicle-os4050/scripts/native.js",
+      "profiles/popsicle-os4050/scripts/prime.js",
+      "profiles/popsicle-os4050/scripts/raw-cfa.js",
+      "profiles/popsicle-os4050/scripts/readonly.js",
+      "profiles/popsicle-os4050/scripts/tele-awb.js",
+      "profiles/popsicle-os4050/stock-config.sha256",
+      "profiles/popsicle-os4050/stock-native.sha256",
+      "profiles/pudding-os4050/cfa-coverage.json",
+      "profiles/pudding-os4050/chi-override.so",
+      "profiles/pudding-os4050/core.sha256",
+      "profiles/pudding-os4050/payload-extra.tar",
+      "profiles/pudding-os4050/profile.json",
+      "profiles/pudding-os4050/scripts/aec-loader.js",
+      "profiles/pudding-os4050/scripts/awb-live.js",
+      "profiles/pudding-os4050/scripts/awb-loader.js",
+      "profiles/pudding-os4050/scripts/awb-ready.js",
+      "profiles/pudding-os4050/scripts/color-diagnostics.js",
+      "profiles/pudding-os4050/scripts/field.js",
+      "profiles/pudding-os4050/scripts/native.js",
+      "profiles/pudding-os4050/scripts/prime.js",
+      "profiles/pudding-os4050/scripts/raw-cfa.js",
+      "profiles/pudding-os4050/scripts/readonly.js",
+      "profiles/pudding-os4050/scripts/tele-awb.js",
+      "profiles/pudding-os4050/stock-config.sha256",
+      "profiles/pudding-os4050/stock-native.sha256"
+    ],
+    "evidenceOnly": true
+  },
+  {
+    "name": "final-caller-route-302",
+    "baselineVersion": "0.301",
+    "modulePaths": [
+      "profiles/pudding-os4050/scripts/native.js",
+      "profiles/popsicle-os4050/scripts/native.js"
+    ],
+    "change": "Use the existing exact guarded engineCaller for selector preparation, source observer and diagnostics",
+    "receiptSHA256": "180b06be05be8d54964e04eceafb0293c2e9f4d673b9f7d7ab5b5de6eeea80d3",
+    "deviceVerified": false
+  },
+  {
+    "name": "color304-policy-trial-a",
+    "versionCode": 304,
+    "versionName": "0.304",
+    "candidateNote": "Pandora OS4.0.5.0 M9 main/tele AWB and AE compensation experiment; not physical calibration. Pudding motion-photo Gallery-return hang remains unlocated and unfixed.",
+    "profile": "pandora-os4050",
+    "base303ModulePath": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module",
+    "base303ModuleTreeSHA256": "16bde79973a2114afd3593476e0d3eb690ccbd8602b9d1fbcad3e733f34ab469",
+    "base303PackageReceiptPath": "/Volumes/d/18pm_camera/work/pmfix303-20261025/303-package-receipt.json",
+    "base303PackageReceiptSHA256": "2a4e2072dab3a84abd55d4920c35979fe44099fc8d34ad06bd364f7cb3c30339",
+    "overlayManifestPath": "/Volumes/d/18pm_camera/work/color304-20261025/policy-trial-a/manifest.json",
+    "overlayManifestSHA256": "d363a7e572a55b46da6f73816a90a4aaa4614f90378472cb401f1a97d7908a70",
+    "overrides": [
+      {
+        "path": "profiles/pandora-os4050/payload-extra.tar",
+        "baseSHA256": "8a2e8edcd356b918c5a05da581b3002e0037a811c33bc593aa884c5559ac1fbf",
+        "sha256": "7a9ff30b9d1499e67ff70b0ebbeaaaecf5b76f7c3fe02d3bbe5678b8a4e6609c",
+        "bytes": 44748800
+      },
+      {
+        "path": "profiles/pandora-os4050/profile.json",
+        "baseSHA256": "ae7bf53310b5f8580055cdefa9190ed5997cbb66eba73bcc1a489195ce6d647e",
+        "sha256": "76f831870479b4ffc220247efa0ec4176e4cce5f30299c26ba9e54031c61d928",
+        "bytes": 931
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/native.js",
+        "baseSHA256": "a42db43b13ea5c0c5c2a42e8ea2c89e95906453c5f277618b599c280ab7a09ca",
+        "sha256": "7fdbbceb77847d105df3e7a08a1ce56376be7150b8354f9e08542a5ee15f6c83",
+        "bytes": 257950
+      }
+    ],
+    "runtimeVerified": false,
+    "imageVerified": false,
+    "physicalCalibrationVerified": false
+  },
+  {
+    "name": "color304-policy-trial-b",
+    "versionCode": 304,
+    "versionName": "0.304",
+    "candidateNote": "Main-only follow-up to trial A: P4050 main M9 AWB R0.95/B1.10 and nominal AE -0.55; tele and native.js are inherited unchanged from A. This remains an experiment, not physical calibration. Xiaomi 17/Pudding motion-photo Gallery-return hang is unresolved.",
+    "profile": "pandora-os4050",
+    "base304aModulePath": "/Volumes/d/18pm_camera/work/color304-20261025/candidate304a/module",
+    "base304aModuleTreeSHA256": "4c4334a719989031c737e6861bb07db17e1dce2517177e0d7081eda23e6876f4",
+    "base304aAssemblyReceiptPath": "/Volumes/d/18pm_camera/work/color304-20261025/assembly-receipt-304a.json",
+    "base304aAssemblyReceiptSHA256": "8422896b4b3e4bcba6cf843428047b3ebc449260621aa020636da9c0458aeb32",
+    "base303ModulePath": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module",
+    "base303ModuleTreeSHA256": "16bde79973a2114afd3593476e0d3eb690ccbd8602b9d1fbcad3e733f34ab469",
+    "base303PackageReceiptPath": "/Volumes/d/18pm_camera/work/pmfix303-20261025/303-package-receipt.json",
+    "base303PackageReceiptSHA256": "2a4e2072dab3a84abd55d4920c35979fe44099fc8d34ad06bd364f7cb3c30339",
+    "overlayManifestPath": "/Volumes/d/18pm_camera/work/color304-20261025/policy-trial-b/manifest.json",
+    "overlayManifestSHA256": "ec68964289a479143efb4f62e5044fbaf143e5a6a82ebc76c1dbf842f3b483c1",
+    "overrides": [
+      {
+        "path": "profiles/pandora-os4050/payload-extra.tar",
+        "baseSHA256": "7a9ff30b9d1499e67ff70b0ebbeaaaecf5b76f7c3fe02d3bbe5678b8a4e6609c",
+        "sha256": "54f8c85f23e288228cd3731e1fa232ef3f814f83250852ec954502dda3e12d29",
+        "bytes": 44748800
+      },
+      {
+        "path": "profiles/pandora-os4050/profile.json",
+        "baseSHA256": "76f831870479b4ffc220247efa0ec4176e4cce5f30299c26ba9e54031c61d928",
+        "sha256": "e2e201433c76e9fc319d96a5a5e7f9201092294c0f5c75a54c5f13f32120c5c2",
+        "bytes": 931
+      }
+    ],
+    "unchangedNativePath": "profiles/pandora-os4050/scripts/native.js",
+    "unchangedNativeSHA256": "7fdbbceb77847d105df3e7a08a1ce56376be7150b8354f9e08542a5ee15f6c83",
+    "runtimeVerified": false,
+    "imageVerified": false,
+    "physicalCalibrationVerified": false
+  },
+  {
+    "name": "color304-pm-mode2-cfa-candidate",
+    "versionCode": 304,
+    "versionName": "0.304",
+    "candidateNote": "Popsicle OS4.0.5.0 exact mode2 saved-output CFA candidate: original RAW favors RGGB; saved output uses XY→BGGR. One cross-device OEM cloud diagnostic passed; PM-local new capture is still required; motion-photo Gallery return is unresolved.",
+    "profile": "popsicle-os4050",
+    "baseCandidate": "candidate304b",
+    "baseCandidatePath": "/Volumes/d/18pm_camera/work/color304-20261025/candidate304b/module",
+    "baseCandidateTreeSHA256": "55d04968f2ce36ac61ebafb023cb514250712c1ac815e6add07c3b121474b6be",
+    "baseAssemblyReceiptPath": "/Volumes/d/18pm_camera/work/color304-20261025/assembly-receipt-304b.json",
+    "baseAssemblyReceiptSHA256": "bbb38231ea2f687f61ec5b8c4b458893c5ab6940db2425b296c7c25236a631c2",
+    "base303ModulePath": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module",
+    "base303ModuleTreeSHA256": "16bde79973a2114afd3593476e0d3eb690ccbd8602b9d1fbcad3e733f34ab469",
+    "overlayManifestPath": "/Volumes/d/18pm_camera/work/color304-20261025/pm-policy-overlay/manifest.json",
+    "overlayManifestSHA256": "c393c7204f647f861b73a20930945d3108c7bcb8643a1e2a70beb802845e115b",
+    "inputsSHA256": {
+      "scripts/raw-cfa.js": "ab9c31dc1dea6f2da20376c81f34999acfcda4c0847057ac4cfa4e38b3a57e63",
+      "cfa-coverage.json": "3e67ab6917e74c7c774c5e4e363ac2deba63744ae96ef658b4b48b2b7a6e41be",
+      "profile.json": "0b9a9e913c317448625d529ad44061a8b48a2f00294769d98eeb802121f9cad2"
+    },
+    "overrides": [
+      {
+        "path": "profiles/popsicle-os4050/cfa-coverage.json",
+        "baseSHA256": "3e67ab6917e74c7c774c5e4e363ac2deba63744ae96ef658b4b48b2b7a6e41be",
+        "sha256": "d3f68a36ed2c25faca0d03e041fd0f22d1d2082f06f3ba7c00a4bf9a1b83327e",
+        "bytes": 15754
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/raw-cfa.js",
+        "baseSHA256": "ab9c31dc1dea6f2da20376c81f34999acfcda4c0847057ac4cfa4e38b3a57e63",
+        "sha256": "500b5eff247ffd412ed3f3a003d8254f9fb6e04e6e52deb6b0523cf003b10d40",
+        "bytes": 28931
+      }
+    ],
+    "hostTestPath": "/Volumes/d/18pm_camera/work/color304-20261025/pm-policy-overlay/tests/check_pm304_contract.js",
+    "hostTestSHA256": "53fb8a959c84710bcfddcb6e606f160cb1a2d38959fc7975f8b293569ca39ead",
+    "pmDiagnosticReceiptPath": "/Volumes/d/18pm_camera/work/color304-20261025/pm304-mode2-xy-submit.json",
+    "pmDiagnosticReceiptSHA256": "f248e46b0341254ae89c6071f18dc3857c7e367446c083d0430b41766588cda6",
+    "pmDiagnosticOutputSHA256": "96298a8401d42a6fa4453adca321def2c2ddb14027f83795424dd1e517e9d252",
+    "oemCloudDiagnosticScope": "one PM-derived diagnostic copy processed by the 17 Pro OEM enhancement; not a PM installed-app new capture",
+    "pmNewShot": false,
+    "oemCloudDiagnosticAccepted": true,
+    "runtimeVerified": false,
+    "imageVerified": false,
+    "physicalCfaVerified": false
+  },
+  {
+    "name": "color304-all-devices",
+    "versionCode": 304,
+    "versionName": "0.304",
+    "candidateNote": "Four-profile M9 WB/main-AE compensation experiment; Pandora captures were validated during 304A/B, Pudding/Popsicle/Myron changes remain offline; PM mode2 CFA is a separate cross-device diagnostic candidate, not a PM new capture; motion-photo Gallery return remains unresolved.",
+    "baseCandidate": "candidate304c",
+    "baseCandidatePath": "/Volumes/d/18pm_camera/work/color304-20261025/candidate304c/module",
+    "baseCandidateTreeSHA256": "5fa3abfa7566e4d1af041fb5c811346db3a596912f583baf8e59b5dd714c16a7",
+    "baseAssemblyReceiptPath": "/Volumes/d/18pm_camera/work/color304-20261025/assembly-receipt-304c.json",
+    "baseAssemblyReceiptSHA256": "ccd6bb78515fdde589f283b36592ac34982edfe92ea5a44e2dd8f04c774bdcc2",
+    "base303ModulePath": "/Volumes/d/18pm_camera/work/pmfix303-20261025/candidate303/module",
+    "base303ModuleTreeSHA256": "16bde79973a2114afd3593476e0d3eb690ccbd8602b9d1fbcad3e733f34ab469",
+    "overlayManifestPath": "/Volumes/d/18pm_camera/work/color304-20261025/policy-all-devices/manifest.json",
+    "overlayManifestSHA256": "013f8304ebc487a8522f014176155835e3e4daf19e0483c6de0f3baf9e6c4122",
+    "sourceAuditPath": "/Volumes/d/18pm_camera/work/color304-20261025/color-all-devices-audit304.json",
+    "sourceAuditSHA256": "03835028681b29af44baaa7f23a5384b3ad9703c9b30ed1ee0c8acaf192c1a60",
+    "policyGeneratorPath": "/Volumes/d/18pm_camera/work/color304-20261025/prepare_color_all304.py",
+    "policyGeneratorSHA256": "2002348e52c364236d000c3b55247802fb754d7ad7ceeff92aa65bd4956a85aa",
+    "targets": [
+      "pudding-os4050",
+      "popsicle-os4050",
+      "myron-os4040"
+    ],
+    "parameters": {
+      "main": {
+        "awbModule": 22,
+        "awbMode": 1,
+        "feature": 7,
+        "awbFactors": {
+          "R": 0.95,
+          "B": 1.1
+        },
+        "aecModule": 550,
+        "aecFeature": 7,
+        "aecRows": 4,
+        "aecFloatsPerRow": 9,
+        "nominalAEStops": -0.55,
+        "aecFloatFactor": 0.6830201283771977
+      },
+      "tele": {
+        "awbModule": 22,
+        "awbMode": 4,
+        "feature": 7,
+        "awbSourceRowSHA256": "1babe32fcc5a687f0c155b6c54cd6df63c598e8f22185412a07cbbc1c3c5aba2",
+        "awbFactors": {
+          "R": 0.95,
+          "B": 1.05
+        },
+        "storedValueOperation": "round(original / factor) for each existing CCT knot; preserve curve shape",
+        "expectedGridR": {
+          "8": [
+            10105,
+            10316,
+            10526
+          ],
+          "10": [
+            10105,
+            10316,
+            10526
+          ],
+          "12": [
+            10105,
+            10316,
+            10526
+          ]
+        },
+        "expectedGridB": {
+          "8": [
+            9143,
+            9333,
+            9524
+          ],
+          "10": [
+            9143,
+            9333,
+            9524
+          ],
+          "12": [
+            9143,
+            9333,
+            9524
+          ]
+        },
+        "teleAEStops": null,
+        "teleAEC": "unchanged original; no M9 EV leaf inferred or added"
+      },
+      "native": {
+        "function": "keep_m9_ltm",
+        "scope": "disable M9 LTM/TMC keep-predicate only; source/ABI/registry and all other code unchanged",
+        "M3UltraAndCCUnchanged": true
+      },
+      "CFA": "unchanged per device and lens contract"
+    },
+    "supersedesRuntimeFiles": [
+      {
+        "profile": "pudding-os4050",
+        "path": "profiles/pudding-os4050/payload-extra.tar",
+        "base303SHA256": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84",
+        "base304cSHA256": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84",
+        "sha256": "dbd613af97f3b04787dad98e1278b1914d4d2bfdc62bf3bafd64b8eb5aefdc64",
+        "bytes": 51865600
+      },
+      {
+        "profile": "pudding-os4050",
+        "path": "profiles/pudding-os4050/scripts/native.js",
+        "base303SHA256": "67120a352f877d8316f4e1c57ea1defab635747c2b37aad2ee25a88705d88d56",
+        "base304cSHA256": "67120a352f877d8316f4e1c57ea1defab635747c2b37aad2ee25a88705d88d56",
+        "sha256": "c768a94aa3485e5969c7ac43c1ea0283855be82f7d8482a55bded842feb58958",
+        "bytes": 275335
+      },
+      {
+        "profile": "pudding-os4050",
+        "path": "profiles/pudding-os4050/profile.json",
+        "base303SHA256": "4d29aeb45923fc200ebf6ba28de4eac417a6d46a868bba7b7610b55ac63a132f",
+        "base304cSHA256": "4d29aeb45923fc200ebf6ba28de4eac417a6d46a868bba7b7610b55ac63a132f",
+        "sha256": "fd96c3ec308a7c20556cf52fa9c8839695c12d5805d247d74371c1dc5b841a4e",
+        "bytes": 1028
+      },
+      {
+        "profile": "popsicle-os4050",
+        "path": "profiles/popsicle-os4050/payload-extra.tar",
+        "base303SHA256": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b",
+        "base304cSHA256": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b",
+        "sha256": "e65a4c61c17a8fe845dd96d9903791bb4e7f383a12a981a9467cf7011d8c5ad0",
+        "bytes": 42178560
+      },
+      {
+        "profile": "popsicle-os4050",
+        "path": "profiles/popsicle-os4050/scripts/native.js",
+        "base303SHA256": "aef23a0adfad45a822328b83d222010d4d2adbd7b8951bfec0c412ccf939a672",
+        "base304cSHA256": "aef23a0adfad45a822328b83d222010d4d2adbd7b8951bfec0c412ccf939a672",
+        "sha256": "6941321d76e90a0f25c47d79494821879b5d788978ba8c0c49d61b49ba1211d8",
+        "bytes": 274890
+      },
+      {
+        "profile": "popsicle-os4050",
+        "path": "profiles/popsicle-os4050/profile.json",
+        "base303SHA256": "0b9a9e913c317448625d529ad44061a8b48a2f00294769d98eeb802121f9cad2",
+        "base304cSHA256": "0b9a9e913c317448625d529ad44061a8b48a2f00294769d98eeb802121f9cad2",
+        "sha256": "32d4eeb4ec781d20944f1591c2601065f02c04d1ab5d5d4241d7ea0b57a7b2f0",
+        "bytes": 1030
+      },
+      {
+        "profile": "myron-os4040",
+        "path": "profiles/myron-os4040/payload-extra.tar",
+        "base303SHA256": "91ed9610e99b568f3b259688182ebbf03919cabb4ed4fa59a7fef5b58f5a290d",
+        "base304cSHA256": "91ed9610e99b568f3b259688182ebbf03919cabb4ed4fa59a7fef5b58f5a290d",
+        "sha256": "2ebca6219562860b0651ef4d3eb239213bd03d52073ce48684cf42f96766b00a",
+        "bytes": 31866880
+      },
+      {
+        "profile": "myron-os4040",
+        "path": "profiles/myron-os4040/scripts/native.js",
+        "base303SHA256": "8d65378740cb2c225afb17c3349ec68f8dcd040407064441ad3c3488954a8626",
+        "base304cSHA256": "8d65378740cb2c225afb17c3349ec68f8dcd040407064441ad3c3488954a8626",
+        "sha256": "99f3b96ef51ecb3a3774bfe84deb18017cc610dab191c137459f9b4549468a0c",
+        "bytes": 273373
+      },
+      {
+        "profile": "myron-os4040",
+        "path": "profiles/myron-os4040/profile.json",
+        "base303SHA256": "16a0492ddd100728ed154b130f564d15eefd6e9f6d9be72d651ad0c9fe99645a",
+        "base304cSHA256": "16a0492ddd100728ed154b130f564d15eefd6e9f6d9be72d651ad0c9fe99645a",
+        "sha256": "5534881c025e5e3202d83f933baa668e2532953b8af70a0df5236e898f39b755",
+        "bytes": 1046
+      }
+    ],
+    "historical300RuntimeFilesUpdated": [
+      {
+        "profile": "pudding-os4050",
+        "path": "profiles/pudding-os4050/payload-extra.tar",
+        "base303SHA256": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84",
+        "base304cSHA256": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84",
+        "sha256": "dbd613af97f3b04787dad98e1278b1914d4d2bfdc62bf3bafd64b8eb5aefdc64",
+        "bytes": 51865600
+      },
+      {
+        "profile": "pudding-os4050",
+        "path": "profiles/pudding-os4050/scripts/native.js",
+        "base303SHA256": "67120a352f877d8316f4e1c57ea1defab635747c2b37aad2ee25a88705d88d56",
+        "base304cSHA256": "67120a352f877d8316f4e1c57ea1defab635747c2b37aad2ee25a88705d88d56",
+        "sha256": "c768a94aa3485e5969c7ac43c1ea0283855be82f7d8482a55bded842feb58958",
+        "bytes": 275335
+      },
+      {
+        "profile": "pudding-os4050",
+        "path": "profiles/pudding-os4050/profile.json",
+        "base303SHA256": "4d29aeb45923fc200ebf6ba28de4eac417a6d46a868bba7b7610b55ac63a132f",
+        "base304cSHA256": "4d29aeb45923fc200ebf6ba28de4eac417a6d46a868bba7b7610b55ac63a132f",
+        "sha256": "fd96c3ec308a7c20556cf52fa9c8839695c12d5805d247d74371c1dc5b841a4e",
+        "bytes": 1028
+      },
+      {
+        "profile": "popsicle-os4050",
+        "path": "profiles/popsicle-os4050/payload-extra.tar",
+        "base303SHA256": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b",
+        "base304cSHA256": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b",
+        "sha256": "e65a4c61c17a8fe845dd96d9903791bb4e7f383a12a981a9467cf7011d8c5ad0",
+        "bytes": 42178560
+      },
+      {
+        "profile": "popsicle-os4050",
+        "path": "profiles/popsicle-os4050/scripts/native.js",
+        "base303SHA256": "aef23a0adfad45a822328b83d222010d4d2adbd7b8951bfec0c412ccf939a672",
+        "base304cSHA256": "aef23a0adfad45a822328b83d222010d4d2adbd7b8951bfec0c412ccf939a672",
+        "sha256": "6941321d76e90a0f25c47d79494821879b5d788978ba8c0c49d61b49ba1211d8",
+        "bytes": 274890
+      },
+      {
+        "profile": "popsicle-os4050",
+        "path": "profiles/popsicle-os4050/profile.json",
+        "base303SHA256": "0b9a9e913c317448625d529ad44061a8b48a2f00294769d98eeb802121f9cad2",
+        "base304cSHA256": "0b9a9e913c317448625d529ad44061a8b48a2f00294769d98eeb802121f9cad2",
+        "sha256": "32d4eeb4ec781d20944f1591c2601065f02c04d1ab5d5d4241d7ea0b57a7b2f0",
+        "bytes": 1030
+      }
+    ],
+    "native300LineageReconciled": [
+      {
+        "profile": "pudding-os4050",
+        "path": "profiles/pudding-os4050/scripts/native.js",
+        "original300Module": "/Volumes/d/18pm_camera/work/legacy300-20261024/candidate300/module",
+        "original300SHA256": "80114d23eaff355cff2bc15bcba9f80041116e66f950db19cc060f7889b5a8d4",
+        "original300Bytes": 275267,
+        "inherited302Frozen303SHA256": "67120a352f877d8316f4e1c57ea1defab635747c2b37aad2ee25a88705d88d56",
+        "inherited302Frozen303Bytes": 275348,
+        "candidate304cInputSHA256": "67120a352f877d8316f4e1c57ea1defab635747c2b37aad2ee25a88705d88d56",
+        "candidate304cInputBytes": 275348,
+        "finalOutputSHA256": "c768a94aa3485e5969c7ac43c1ea0283855be82f7d8482a55bded842feb58958",
+        "finalOutputBytes": 275335,
+        "lineageNote": "Original 300 runtime row retained for provenance; current 303/C input includes the preserved 302 Final caller fix."
+      },
+      {
+        "profile": "popsicle-os4050",
+        "path": "profiles/popsicle-os4050/scripts/native.js",
+        "original300Module": "/Volumes/d/18pm_camera/work/legacy300-20261024/candidate300/module",
+        "original300SHA256": "9e1d7ee7e9027be20b0b0eb694f9bd05bd4c144c19461cf7289af75672784fa5",
+        "original300Bytes": 274819,
+        "inherited302Frozen303SHA256": "aef23a0adfad45a822328b83d222010d4d2adbd7b8951bfec0c412ccf939a672",
+        "inherited302Frozen303Bytes": 274903,
+        "candidate304cInputSHA256": "aef23a0adfad45a822328b83d222010d4d2adbd7b8951bfec0c412ccf939a672",
+        "candidate304cInputBytes": 274903,
+        "finalOutputSHA256": "6941321d76e90a0f25c47d79494821879b5d788978ba8c0c49d61b49ba1211d8",
+        "finalOutputBytes": 274890,
+        "lineageNote": "Original 300 runtime row retained for provenance; current 303/C input includes the preserved 302 Final caller fix."
+      }
+    ],
+    "myronHistorical280SourcePreserved": true,
+    "finalCaller302HistoryPreserved": true,
+    "pandoraProfileUnchanged": true,
+    "pmCfaCandidatePreserved": true,
+    "pandoraFreshM9CaptureScope": "candidate304a/304b main and tele saves; this 304d assembly is host-only",
+    "otherThreeProfilesOfflineOnly": true,
+    "pmCrossDeviceDiagnosticAccepted": true,
+    "pmNewShotAccepted": false,
+    "runtimeVerified": false,
+    "imageVerified": false,
+    "motionPhotoGalleryReturnFixed": false
+  },
+  {
+    "name": "editor-task-history-307",
+    "versionCode": 307,
+    "versionName": "0.307",
+    "candidateNote": "Scope the stock editor task-history registration predicate to the original fw.d.a registrar frame; preserve the native factory and existing CN, device, and process gates; no DB schema, account, or expiry handling change.",
+    "baseCandidate": "candidate304d",
+    "baseCandidatePath": "/Volumes/d/18pm_camera/work/color304-20261025/candidate304d/module",
+    "baseCandidateTreeSHA256": "26dda7898a4553ddd650138ea1e21a413c044bb8a8d9b2885eb639bf7d0975e3",
+    "baseAssemblyReceiptPath": "/Volumes/d/18pm_camera/work/color304-20261025/assembly-receipt-304d.json",
+    "baseAssemblyReceiptSHA256": "cddc6481c5fd2703a5ab24cdf7d7a66b250bed0c03853032cd668999660c0f60",
+    "sourceFreezePath": "/Volumes/d/18pm_camera/work/history306-20261025/source-freeze-307.json",
+    "sourceFreezeSHA256": "d72afb90051d94588337ac2957c833b1f7bcca1cf36c40241efcbec09a078ae9",
+    "buildReceiptPath": "/Volumes/d/18pm_camera/work/history306-20261025/build-receipt-307.json",
+    "buildReceiptSHA256": "9057afcbe8c34d5ac914225e7b45a09b20a397fd4e46dc482fb7cf10de2904db",
+    "changedSourceFiles": [
+      "GalleryMomentEntry.java",
+      "EditorTaskHistory.java"
+    ],
+    "exactAPKMapping": {
+      "registrationInitializer": "fw.d.a",
+      "registrationPredicate": "rt.a.g",
+      "nativeFactory": "fw.b",
+      "taskFragment": "uv.s",
+      "registry": "s50.j.a",
+      "factoryInterface": "tp0.a",
+      "featureEnum": "s50.i/LEGENDARY"
+    },
+    "threadLocalRegistrarFrameOnly": true,
+    "originalFactoryPathPreserved": true,
+    "mainProcessOnly": true,
+    "fourDeviceGatePreserved": true,
+    "originalChinaRegionGatePreserved": true,
+    "databaseSchemaChanged": false,
+    "accountHandlingChanged": false,
+    "taskExpiryHandlingChanged": false,
+    "profilesUnchanged": true,
+    "nativeAndCfaPayloadsUnchanged": true,
+    "originalCameraAndEditorApksUnchanged": true,
+    "deviceVerified": false,
+    "runtimeVerified": false
+  },
+  {
+    "name": "myron-os4050-offline-adaptation",
+    "source": "work/myron4050-20261026/profiles/myron-os4050",
+    "sourceOtaSha256": "8e53d96b42791863271e695c4c56362184c5f4a53acd6d567bdd3cffdc566d5b",
+    "profileReceiptSha256": "58e28badb409d282d7ce0d39fc35a7db51c60758ddc0f562029f9a91fb836884",
+    "firmware": "OS4.0.5.0.XPMCNXM",
+    "runtimeTested": false,
+    "note": "Engineering integration only; reused307 APK, no new build number or release ZIP."
+  },
+  {
+    "name": "full308-myron-os4050-test",
+    "versionCode": 308,
+    "base": "reviewed full307-derived OS4050 integration",
+    "offlineReviewSHA256": "2e883eac964c2cb053071ccd6a3fba88cb625d7a61e4a736c9e57864b500a067",
+    "buildReceiptSHA256": "aa6f94cbd0c8cd4575d0e7303ebe42c1d99d5b3cb6c74d37a7960b829f3c0760",
+    "hostValidationSHA256": "07d5463b3b37a1a7a3db4d5b345f2508c173778ba23667af33bf4eaeebf71b15",
+    "allProfilesPreserved": true,
+    "deviceVerified": false,
+    "testPackageExplicitlyRequested": true
+  },
+  {
+    "name": "full309-myron-raw-core-guard-fix",
+    "versionCode": 309,
+    "baseline": "frozen full308",
+    "fixReceiptSHA256": "3ddc8dce17d67858a0dcab71158b780be8fafeedd05bbc9788e9f1b896a1b197",
+    "packagedGuardTestSHA256": "dc07325fb672c6588824c349a385b42073839c9946fc4e94c565987c269aeed8",
+    "buildReceiptSHA256": "2192bde8cf406b673044be0dfa86352788926ed32b8e28264775d3227ba23394",
+    "profileChange": "myron-os4050 raw-cfa coreId/scope and coverage script hash only",
+    "deviceVerified": false,
+    "testPackageExplicitlyRequested": true
+  },
+  {
+    "name": "full317-raw-awb-reversion-k90-candidate",
+    "versionCode": 317,
+    "baseline": "frozen full309",
+    "rawManifestSHA256": "a025c190e54d8a29543a1b887783fe085b7f3f1ed5d1c4f80a519b6a7ef6e0b0",
+    "buildReceiptSHA256": "362e804cf47652abb29d2b831805064b4122bf7475b9707ba815bff441c30084",
+    "k90EmptyAwbExtendCandidate": true,
+    "k90DeviceVerified": false,
+    "m10rDualEntryImplemented": false,
+    "deviceVerified": false
+  },
+  {
+    "name": "full318-pandora-mode2-cfa-candidate",
+    "versionCode": 318,
+    "baseline": "frozen full317",
+    "hostRegressionSHA256": "630b02dbc32afa6f3443969f6a5a1907d8789274e601326f36d91762e0130dfb",
+    "buildReceiptSHA256": "b06f1542ce8682ce6d677e3505aa4c240552cc4430a611bb05aeb80fa6c5d8b0",
+    "sampleRuntimeRawTypeKnown": false,
+    "deviceVerified": false,
+    "m10rDualEntryImplemented": false
+  },
+  {
+    "name": "full318-pandora-mode2-cfa-candidate",
+    "versionCode": 318,
+    "baseline": "frozen full317",
+    "hostRegressionSHA256": "630b02dbc32afa6f3443969f6a5a1907d8789274e601326f36d91762e0130dfb",
+    "buildReceiptSHA256": "b06f1542ce8682ce6d677e3505aa4c240552cc4430a611bb05aeb80fa6c5d8b0",
+    "sampleRuntimeRawTypeKnown": false,
+    "deviceVerified": false,
+    "m10rDualEntryImplemented": false
+  },
+  {
+    "name": "full319-test-merge-17pro-candidate",
+    "versionCode": 319,
+    "baseline": "frozen full318",
+    "upstreamCommit": "fdd9071387d0c1653d7e14a98e2bda9c3e58eacb",
+    "mergeReceiptSHA256": "82cf10ddfa17112c12509d0121d0a2dff50c2a5c9504a6c203e9e309adc62b12",
+    "buildReceiptSHA256": "c4c0772578d6fbea02318f87f6477860a508148f993113596e4e1f8ed91b0aac",
+    "baselineAssemblyReceiptSHA256": "84f280afa85e5bd488f3f795013906f6ee3c02dcc4a5d864f6033c434824382a",
+    "sourceModuleRows": [
+      {
+        "path": "README.md",
+        "size": 2485,
+        "sha256": "e8d3bb737cce404581075686b6e2774d79342e556a4508b5fecbf403d45d20cf"
+      },
+      {
+        "path": "action.sh",
+        "size": 1140,
+        "sha256": "d75a25683243cfa3a24687819745e18544cc9256aaf5140209795bf0f79305d8"
+      },
+      {
+        "path": "bin/frida-server",
+        "size": 59171616,
+        "sha256": "4849f595c79dd2e81e026b4a05dd4b282da77ea262eff4812fb734e87fedd91f"
+      },
+      {
+        "path": "bin/leica-loader",
+        "size": 72743200,
+        "sha256": "fc02221c1acd6d452040df4b18d7c66e47b418273a2552c6651652a69b8bfaff"
+      },
+      {
+        "path": "bin/leica-socket-label.so",
+        "size": 7800,
+        "sha256": "0e86137ae99c7eb5f1fd53ce3efaef093dba867070279eaea816dea56da33f4e"
+      },
+      {
+        "path": "camera-install.sh",
+        "size": 5391,
+        "sha256": "4f3c55a05705c666b1ba95609f83e7d1cb2035c3e2f902b76e0a9e6708dda2d1"
+      },
+      {
+        "path": "chi-override.so",
+        "size": 7877920,
+        "sha256": "c34b98c3e3477912a1d3facf9d8ee670afe897d29e189e3694bfbe40089a3161"
+      },
+      {
+        "path": "customize.sh",
+        "size": 5501,
+        "sha256": "cb3ebb673a747ff96044182bc479f049391a02874c494c9a9a840b8a9444182d"
+      },
+      {
+        "path": "diagnostics.sh",
+        "size": 14546,
+        "sha256": "22344468657c97763072114675eb57609d726731539036b2e028c369a446f3e2"
+      },
+      {
+        "path": "editor-install.sh",
+        "size": 7360,
+        "sha256": "31e2ec1798495657b3f54885907a3be0b21d94268af6760370c6ad31e7b7153c"
+      },
+      {
+        "path": "harbo/harbo_o1_sr_tone.minn",
+        "size": 42623996,
+        "sha256": "de220877f5edd773a68c990f78e909c8c581d5217b03109310c33fd48f3a642d"
+      },
+      {
+        "path": "harbo/harbo_sr_config.json",
+        "size": 72325,
+        "sha256": "a2be1f124b95c3af028f353d53557c669b64123e26eee828ef8b73de4a44e85f"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_ai2x.minn",
+        "size": 2710806,
+        "sha256": "a553300dc80b7775fab6ab9833b2e089192129c2d010481f3b950a4611c25d56"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_binning_2x_14frame.minn",
+        "size": 9515470,
+        "sha256": "857574946b656e3b38eb0068080b2476705144ffb68ea5aef91aa4e22fab4a31"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_binning_2x_8frame.minn",
+        "size": 2764332,
+        "sha256": "ac67edf6ea7f7d60db0af815c9310ea3afff98d5c6046ee08043daa986ce1aac"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_fullsizequad_4frame.minn",
+        "size": 2715518,
+        "sha256": "8d9f8cdf005c67edca3624a93a3a2d301659f5a0c3e5fca859c686d0d4e5a8c2"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_fullsizequad_4frame_moire.minn",
+        "size": 2960964,
+        "sha256": "788a12153205508c47cceaa9c6ebbf4410093b757eefce2ea7311f1c0e12cf68"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_iszquad_10frame.minn",
+        "size": 10367756,
+        "sha256": "74c606d88a16348c5599ab1bb3a02ce2a6f4896f9a3e30f93aca314ce6ea9533"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_iszquad_1frame.minn",
+        "size": 2997598,
+        "sha256": "867ad2ae1305e228495374b546d80e87c5c9ae98673b878ba5705fad9a6edf2c"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_iszquad_2x_10frame.minn",
+        "size": 11546046,
+        "sha256": "f4cb83770c433604a70ef3648a23278e09abee4f91e46d02440f655a98a2d9f2"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_iszquad_2x_14frame.minn",
+        "size": 9248142,
+        "sha256": "050ee5ac71beb70bd2c4e29b94b9fb8ab944706405ea03dd900b5802d3d7893e"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_iszquad_4x_10frame.minn",
+        "size": 9646542,
+        "sha256": "0980bd66a2fff52351e86292b80eac50c8c845359b261eb9bd8fa7a466656334"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_iszquad_4x_14frame.minn",
+        "size": 9384252,
+        "sha256": "fbcd5c04bd824c2ef3b3345a3074e13626c4e99ba7711e4ce5692a0a04762b10"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_iszquad_8frame.minn",
+        "size": 7876014,
+        "sha256": "41aaff6635188bf28a4c2bc57c5fcf761d295543dc7c39dd782d6a9da2332d90"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_tele_quad_2x_4frame.minn",
+        "size": 4992486,
+        "sha256": "e947bbba425b59851da22f23c0dc166f54e0b2d323dc5bbad2dfc9b16ec1fc24"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_wide_fullsizequad_4frame.minn",
+        "size": 2895342,
+        "sha256": "208182d553ec1db7707888a25dc65de6d6931aebc645af220e20cebd36916a45"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_wide_iszquad_1frame.minn",
+        "size": 3026374,
+        "sha256": "f67c0101722920d22aaa0338e96ff4087c289de7b00b888a673dd8888e030d44"
+      },
+      {
+        "path": "harbo/harbo_sr_p1_wide_iszquad_4frame.minn",
+        "size": 4730366,
+        "sha256": "ed8a471fb0f3b11d9d4af582b304850d22597a6eeec24a765855b81f3259de18"
+      },
+      {
+        "path": "module.prop",
+        "size": 217,
+        "sha256": "d03b8880e46e40bd91652e55c8c3a51ac4281599112765152fbc60c31afe0129"
+      },
+      {
+        "path": "original-camera.apk",
+        "size": 194104651,
+        "sha256": "a53caba631d2e76510546e351f2cd24c5259c08383a9825d59a19e845fb3e7b0"
+      },
+      {
+        "path": "original-editor.apk",
+        "size": 221862902,
+        "sha256": "92049bff99de111fd59d3838d461019ea0c4b3b58a024ba9bf8da68df40c7e07"
+      },
+      {
+        "path": "payload.sha256",
+        "size": 78,
+        "sha256": "4778833a611dd2fde9537ff4ffab2ec9232f06e3e7e5bad371711c543ae1e2dc"
+      },
+      {
+        "path": "payload.tar",
+        "size": 719523840,
+        "sha256": "67aec412080074befdb6e1318bc24d22cd2855cd268429a94d69b30cf5d4df66"
+      },
+      {
+        "path": "platform.sh",
+        "size": 3057,
+        "sha256": "933581e83d98fae2ff836ae42b67a15af6670e7b51309e25a65051d9c85b22a8"
+      },
+      {
+        "path": "post-fs-data.sh",
+        "size": 1165,
+        "sha256": "2f7b77217a4ae51eaecdec4c2b4098dc7ec0ab80f0664b065f055b1b95e98e92"
+      },
+      {
+        "path": "profiles/myron-os4040/cfa-coverage.json",
+        "size": 12460,
+        "sha256": "aa0a506e866a11f3538299fd7e80a9048f7f6804418359d109ea088a49a69c30"
+      },
+      {
+        "path": "profiles/myron-os4040/chi-override.so",
+        "size": 7845480,
+        "sha256": "7e9a868185a65de8f47b16ed18534e7190449ad622a2a0fb3865f184afcc64ed"
+      },
+      {
+        "path": "profiles/myron-os4040/core.sha256",
+        "size": 65,
+        "sha256": "dfc7fb4dd0070ac2c8e70d414299468cccb2331bcce5c8343e24405b0ad7ee12"
+      },
+      {
+        "path": "profiles/myron-os4040/payload-extra.tar",
+        "size": 31866880,
+        "sha256": "316f3fcb68c94e6e1f77a78167659eb338dc9775d186fba7f9b5f93fc6affa3c"
+      },
+      {
+        "path": "profiles/myron-os4040/profile.json",
+        "size": 1046,
+        "sha256": "5534881c025e5e3202d83f933baa668e2532953b8af70a0df5236e898f39b755"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "a59e0b5c31212d6959e2aa8a6ec39f2fffe1c2bc7db545ddea323fa64e041c81"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/awb-live.js",
+        "size": 45369,
+        "sha256": "9111d7d1054eca36b4815b36c97dcdab93aebdd07054929dc19cc9eab15c6a4f"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/field.js",
+        "size": 53832,
+        "sha256": "f00b064e84abcffca38ffc656a6f80a1b8197afc9568b3e13155c44921a1c825"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/native.js",
+        "size": 273373,
+        "sha256": "99f3b96ef51ecb3a3774bfe84deb18017cc610dab191c137459f9b4549468a0c"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/raw-cfa.js",
+        "size": 27629,
+        "sha256": "8db155e2150a5c6d5990f7d81dd98281cb68e29fc45b51782950288a1effcd70"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/myron-os4040/stock-config.sha256",
+        "size": 53786,
+        "sha256": "2a29bdf96ebd41d47f926678013ac7d4d347765d1bf65664c0af31548733893c"
+      },
+      {
+        "path": "profiles/myron-os4040/stock-native.sha256",
+        "size": 87999,
+        "sha256": "ca7d6c27f3f6c13e85d357c478fd1a34904714a73f9303fd714cd2e6192e2bd7"
+      },
+      {
+        "path": "profiles/myron-os4050/cfa-coverage.json",
+        "size": 12460,
+        "sha256": "0adcfcf5e7f4368f65c6dcc8fe5e79f3fbf44f64d328f3e333504f773e866063"
+      },
+      {
+        "path": "profiles/myron-os4050/chi-override.so",
+        "size": 7861864,
+        "sha256": "a721835132619273a12d9f37d9de9f69760317a8f37440862345e2c5eae06376"
+      },
+      {
+        "path": "profiles/myron-os4050/core.sha256",
+        "size": 65,
+        "sha256": "7401e10e2128b51de196809e2b6e8fa404d5dc396e9409baefc952cfb800e51d"
+      },
+      {
+        "path": "profiles/myron-os4050/payload-extra.tar",
+        "size": 31866880,
+        "sha256": "c3310f60f658e796fe3f2a529641137ccec836345990652df7bd3675638b7fd7"
+      },
+      {
+        "path": "profiles/myron-os4050/profile.json",
+        "size": 1281,
+        "sha256": "165b075a116d8c157382e695702881b603b5b8b90640f69e840664b593128b51"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "a59e0b5c31212d6959e2aa8a6ec39f2fffe1c2bc7db545ddea323fa64e041c81"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/awb-live.js",
+        "size": 47928,
+        "sha256": "03cc84882d1f30139a6daec3d981fdae12122e9ca3704dbda9314cbee97c71da"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/field.js",
+        "size": 53832,
+        "sha256": "130acb8bab7c5782b5ad33dfbd68dad1c697617b91242738d5cbf9c4224357b0"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/native.js",
+        "size": 273383,
+        "sha256": "20f1b86ce43f7a124be5f63c9641597a71a070df7648761723aef3e69d3a4fb4"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/raw-cfa.js",
+        "size": 27629,
+        "sha256": "33ff4f5ff3af1ce05101195df64d85535b83168ca5ae1d80d21572f4e03dd33d"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/myron-os4050/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/myron-os4050/stock-config.sha256",
+        "size": 53786,
+        "sha256": "20e8d7173e53d0fa6ca3e966faee275bda6f5febccd43d06607c26cb29f962a2"
+      },
+      {
+        "path": "profiles/myron-os4050/stock-native.sha256",
+        "size": 87999,
+        "sha256": "bbb2761706f9995db57a8888352fdad84b1c934122ee592c6ab5fc2063457d24"
+      },
+      {
+        "path": "profiles/pandora/chi-override.so",
+        "size": 7877920,
+        "sha256": "c34b98c3e3477912a1d3facf9d8ee670afe897d29e189e3694bfbe40089a3161"
+      },
+      {
+        "path": "profiles/pandora/core.sha256",
+        "size": 65,
+        "sha256": "484e6660ea1713b6c3887a2c63669984587ffc9791ad2392e32e13353f28a6b7"
+      },
+      {
+        "path": "profiles/pandora/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+      },
+      {
+        "path": "profiles/pandora/scripts/awb-live.js",
+        "size": 44825,
+        "sha256": "6cae3c4184113e06691121a32bb5aef19277a20920ec6da43324235963649a31"
+      },
+      {
+        "path": "profiles/pandora/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/pandora/scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "profiles/pandora/scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "profiles/pandora/scripts/field.js",
+        "size": 53356,
+        "sha256": "a2b79f371267ed020b3aa422bd9879e2600719622a20697362d6f95568b335ce"
+      },
+      {
+        "path": "profiles/pandora/scripts/native.js",
+        "size": 273646,
+        "sha256": "ebed10ed217204d0ec51405229aaad0fce5b4c9be87c26dde6cc4927c31c4f0d"
+      },
+      {
+        "path": "profiles/pandora/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/pandora/scripts/raw-cfa.js",
+        "size": 13158,
+        "sha256": "6afb883163aef67365c1e356e5bc2655d52b862fb33c1b36fabe4973f52c1373"
+      },
+      {
+        "path": "profiles/pandora/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/pandora/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/pandora/stock-config.sha256",
+        "size": 55611,
+        "sha256": "ac6fbcf6feef7727c75eafe1eca77b281d1acd05a6211e0644e5cd0b8c89569e"
+      },
+      {
+        "path": "profiles/pandora/stock-native.sha256",
+        "size": 1511,
+        "sha256": "a1b9d70ca947fe0dcea80278aed037bd1f8b81a843d63c2e8910d18629cb87cd"
+      },
+      {
+        "path": "profiles/pandora-os4020/chi-override.so",
+        "size": 7878248,
+        "sha256": "6786defbd149e48c2a535923ae99ac18a6da27f693bc972a1e5ce83feee0fa46"
+      },
+      {
+        "path": "profiles/pandora-os4020/core.sha256",
+        "size": 65,
+        "sha256": "5bd379f212b28a7fc2b87e28b7887a159565be68ee5f5079cb008af99924df6c"
+      },
+      {
+        "path": "profiles/pandora-os4020/payload-extra.tar",
+        "size": 44748800,
+        "sha256": "8a2e8edcd356b918c5a05da581b3002e0037a811c33bc593aa884c5559ac1fbf"
+      },
+      {
+        "path": "profiles/pandora-os4020/profile.json",
+        "size": 214,
+        "sha256": "521838e39fd5249487e4ec677e5fc2732e63b934c021074d25f5d7793a6920b9"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/awb-live.js",
+        "size": 45405,
+        "sha256": "e89535b584916e9385f9be0dc54b201cbda4c1e1f0dc049f247acc7708fb76d6"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/field.js",
+        "size": 53850,
+        "sha256": "2288b235a292b6b770f4004b25ed0790cee577916d341e2422aa550377887d64"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/native.js",
+        "size": 257972,
+        "sha256": "39154c373ad6d1b6f495d096a1b832f996aa12f0ed6f4aeac5e9b8b6d8c7c13f"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/raw-cfa.js",
+        "size": 17432,
+        "sha256": "ad18552c8c9ce3e816895fecf06865b9d53ea2998c6dd12823f9728a1a32c9fa"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/pandora-os4020/stock-config.sha256",
+        "size": 55611,
+        "sha256": "cbd4777e10c83f4ec58f05af0f5a629ebc5dfd8052e9c30cf22754941390a655"
+      },
+      {
+        "path": "profiles/pandora-os4020/stock-native.sha256",
+        "size": 34206,
+        "sha256": "7a1ccfa1b93578b4cc033a9cbd606393b25480e879cb53b448c8822b43f237e4"
+      },
+      {
+        "path": "profiles/pandora-os4050/cfa-coverage.json",
+        "size": 3486,
+        "sha256": "142d572007ef55621f60116f99df86b04ce66a80dd6634d644a9587449902a79"
+      },
+      {
+        "path": "profiles/pandora-os4050/chi-override.so",
+        "size": 7845480,
+        "sha256": "b6a5f26f59ec39f5a81a93b512f663ba51c3d4568590f036bfd2c8ada79d8d6a"
+      },
+      {
+        "path": "profiles/pandora-os4050/core.sha256",
+        "size": 65,
+        "sha256": "25a9c0a05afa48b74ff00f013944b15a063eb8e0d01e4358f45996f2e6458ff0"
+      },
+      {
+        "path": "profiles/pandora-os4050/payload-extra.tar",
+        "size": 44748800,
+        "sha256": "26d92fe681d81bf50eb85c754d999e1f809ad8dfee06ca32ae3951e6ae797af5"
+      },
+      {
+        "path": "profiles/pandora-os4050/profile.json",
+        "size": 931,
+        "sha256": "e2e201433c76e9fc319d96a5a5e7f9201092294c0f5c75a54c5f13f32120c5c2"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/awb-live.js",
+        "size": 45405,
+        "sha256": "d73d5568d729ffd262055f14374ad8eb296706613951ebbccf28216d7db71eaf"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/field.js",
+        "size": 53850,
+        "sha256": "19985e201c296e5f470b1008a6fe05bfad49fb985af2aec077d3b84efc060424"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/native.js",
+        "size": 257950,
+        "sha256": "7fdbbceb77847d105df3e7a08a1ce56376be7150b8354f9e08542a5ee15f6c83"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/raw-cfa.js",
+        "size": 17631,
+        "sha256": "002e561ebcd7b428f0046029e9d7d81c38301451aff993a2f5045b404813004e"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/pandora-os4050/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/pandora-os4050/stock-config.sha256",
+        "size": 55611,
+        "sha256": "bc6fb0c3abfc3d34627ef49f3aa9ed3158fcfd17997884685f35b8aecbedd1b5"
+      },
+      {
+        "path": "profiles/pandora-os4050/stock-native.sha256",
+        "size": 34206,
+        "sha256": "63632be0f198e541096b69309e1086c885d511a6cd9ff47d2615a13424afae4d"
+      },
+      {
+        "path": "profiles/popsicle/chi-override.so",
+        "size": 7845480,
+        "sha256": "d8511840243d01d5bad59106bdd6ad0dbbe8cd6b7689f803db157242db7eac00"
+      },
+      {
+        "path": "profiles/popsicle/core.sha256",
+        "size": 65,
+        "sha256": "61bb35005679882a5758321165f5a895debaef2b8b1a85ab5bc8d7823a5af960"
+      },
+      {
+        "path": "profiles/popsicle/payload-extra.tar",
+        "size": 42178560,
+        "sha256": "a2ed6b68405b6b01395925542dd674fb52159b3b945f9d912891f94e6b3fe824"
+      },
+      {
+        "path": "profiles/popsicle/profile.json",
+        "size": 242,
+        "sha256": "c147621cf2388e35a3b4aab24979384961ec5899574402cbceb9b8fe0a7013f7"
+      },
+      {
+        "path": "profiles/popsicle/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+      },
+      {
+        "path": "profiles/popsicle/scripts/awb-live.js",
+        "size": 45415,
+        "sha256": "1b417e55d886847d1c8a966e8c4c0001075ee3987eefd67a1734342589b6cb00"
+      },
+      {
+        "path": "profiles/popsicle/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/popsicle/scripts/field.js",
+        "size": 53855,
+        "sha256": "d6833a1c4aa22f7bc728aba2d46ea43e59d14126ba735cc85dd447c2ea791a1b"
+      },
+      {
+        "path": "profiles/popsicle/scripts/native.js",
+        "size": 273715,
+        "sha256": "7109182ef85d977aa07664e0e4c800a5a0aa25a36ef25c5eed8444d28ab84b6e"
+      },
+      {
+        "path": "profiles/popsicle/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/popsicle/scripts/raw-cfa.js",
+        "size": 13846,
+        "sha256": "77c4df2c03760a2716c99fd5c05f63399b66124c498966426128c170e0cb94a9"
+      },
+      {
+        "path": "profiles/popsicle/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/popsicle/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/popsicle/stock-config.sha256",
+        "size": 55799,
+        "sha256": "f83bd8b3419a3641c6e63a524095eb4ef12db46a05037515f33880ff9ba33c3b"
+      },
+      {
+        "path": "profiles/popsicle/stock-native.sha256",
+        "size": 34234,
+        "sha256": "9f24651a3c43132e13a974d756a9252ffb0324f722db1a781b5d0a03bd9b6888"
+      },
+      {
+        "path": "profiles/popsicle-os4020/cfa-coverage.json",
+        "size": 15570,
+        "sha256": "34fdff67e621d19e987de6fa5ab161fdd784e00c83cf4c767bc218ce8db5c130"
+      },
+      {
+        "path": "profiles/popsicle-os4020/chi-override.so",
+        "size": 7878248,
+        "sha256": "4da5f06db28839b02a5954d30e1c87d68c7d8ff95fa649dd82caaac9bfbdc239"
+      },
+      {
+        "path": "profiles/popsicle-os4020/core.sha256",
+        "size": 65,
+        "sha256": "f27f5954c8031afee228933c8454813117e0332a9f4bfd6011c618a0e6163e0a"
+      },
+      {
+        "path": "profiles/popsicle-os4020/payload-extra.tar",
+        "size": 42178560,
+        "sha256": "a0d2281cdecae91df093412f7fa7e3723c48be7ed6578133107002638f5bec2b"
+      },
+      {
+        "path": "profiles/popsicle-os4020/profile.json",
+        "size": 215,
+        "sha256": "1143eee8a267cbe8064b0c384b5cb9d0a4c048105d22bd28aa95cd98467bbdb5"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/awb-live.js",
+        "size": 45415,
+        "sha256": "8004762844440970bcdba4d531eb72f5eeca911d8866112bb23fb81de4844b78"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/field.js",
+        "size": 53855,
+        "sha256": "a33f971c139d53708224b2d4427b4b833c3b12557a2730678d1d7e028d6f45be"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/native.js",
+        "size": 274804,
+        "sha256": "caa4fa6445ac1662d990f86765015058d76a464fa9cc85768ba041cba9790c5c"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/raw-cfa.js",
+        "size": 28821,
+        "sha256": "a154748deae16e0b3b07fb452faa6e5955e06ef50a5fc820ee6db7001442dd28"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/popsicle-os4020/stock-config.sha256",
+        "size": 55799,
+        "sha256": "890b73fcb6ce214841b023cb898efed65ddff2f8f541ee7b9f73c29e8ebf9343"
+      },
+      {
+        "path": "profiles/popsicle-os4020/stock-native.sha256",
+        "size": 34234,
+        "sha256": "3c382dbc4a937bfa3ebd3760632f2e7187edebddc212a963f49d87a0fd1b6f95"
+      },
+      {
+        "path": "profiles/popsicle-os4050/cfa-coverage.json",
+        "size": 15754,
+        "sha256": "d3f68a36ed2c25faca0d03e041fd0f22d1d2082f06f3ba7c00a4bf9a1b83327e"
+      },
+      {
+        "path": "profiles/popsicle-os4050/chi-override.so",
+        "size": 7845480,
+        "sha256": "a74bc941df1709b1024ead010de6ac760ce363b2e4fac9e5994175bf4c7993b1"
+      },
+      {
+        "path": "profiles/popsicle-os4050/core.sha256",
+        "size": 65,
+        "sha256": "b893f8d96e84e7e962c8597297b01873f23ea18d9436cc2d6f023437c3c95e2c"
+      },
+      {
+        "path": "profiles/popsicle-os4050/payload-extra.tar",
+        "size": 42178560,
+        "sha256": "9fae81fbb02741700e644042495cef9b55a252b18251b4e85ddcfbb0f4851e75"
+      },
+      {
+        "path": "profiles/popsicle-os4050/profile.json",
+        "size": 1030,
+        "sha256": "32d4eeb4ec781d20944f1591c2601065f02c04d1ab5d5d4241d7ea0b57a7b2f0"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "bcc0a6cd615f85044aca221ebe551490d70c51fa9aa70dc53a2a85779e4e29c9"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/awb-live.js",
+        "size": 45415,
+        "sha256": "5a9db55be59760636343b26887823f30ade4ce032b535a05b0ad06089e1dac1c"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/field.js",
+        "size": 53855,
+        "sha256": "56840ac313f75daed8e88532574ade4261dce2f796f90023c30374cfbabeb352"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/native.js",
+        "size": 262223,
+        "sha256": "7283d7ece90daaf385dd7bc02bd0bbee570cac9e76d5c49ac18d94e572e85f35"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/raw-cfa.js",
+        "size": 28931,
+        "sha256": "500b5eff247ffd412ed3f3a003d8254f9fb6e04e6e52deb6b0523cf003b10d40"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/popsicle-os4050/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/popsicle-os4050/stock-config.sha256",
+        "size": 55799,
+        "sha256": "950fe895ff605130fdc9159d9182784fd69f0fc7f53bc2119ce7282e8de941a7"
+      },
+      {
+        "path": "profiles/popsicle-os4050/stock-native.sha256",
+        "size": 34234,
+        "sha256": "128fdc0b7bc2eeb7294e68f36f783cf3659bf07454cd7ff905c330470d737b34"
+      },
+      {
+        "path": "profiles/pudding/chi-override.so",
+        "size": 7845480,
+        "sha256": "192aa21941777b9af9857a532bb54c53807c506b8c2e174a7014ec80e6cbb355"
+      },
+      {
+        "path": "profiles/pudding/core.sha256",
+        "size": 65,
+        "sha256": "ebda8e8d14e1df92fc3440298465f6f0a544813b352a5bb829eebf4c8c7417ac"
+      },
+      {
+        "path": "profiles/pudding/payload-extra.tar",
+        "size": 51865600,
+        "sha256": "0990628f78a46f2af0c779781691fe37126b4a66b7ad634ea96e2c2df511a681"
+      },
+      {
+        "path": "profiles/pudding/profile.json",
+        "size": 241,
+        "sha256": "c581d928bf141ba50651991cd2a51c2592f5156fbbf9e4f8a95d45c80341e907"
+      },
+      {
+        "path": "profiles/pudding/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+      },
+      {
+        "path": "profiles/pudding/scripts/awb-live.js",
+        "size": 45462,
+        "sha256": "8e54d0eabc9136b47ee1da3d76fda48e106cb89833f9548335aeb6666a34f767"
+      },
+      {
+        "path": "profiles/pudding/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/pudding/scripts/field.js",
+        "size": 53879,
+        "sha256": "f8f2a559b9feb39bc3c746576d49cdee5f13e84c6b008603545d176dd4c5f309"
+      },
+      {
+        "path": "profiles/pudding/scripts/native.js",
+        "size": 261107,
+        "sha256": "0000321ad8b1c1e5380dbaf6d39b7dd82202d41f53d160c6d71eb4792b9b0dec"
+      },
+      {
+        "path": "profiles/pudding/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/pudding/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/pudding/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/pudding/stock-config.sha256",
+        "size": 54224,
+        "sha256": "ad49023f9e7bc11232e4663244c4ed7489a499c5616e661d8d8e5609b91902e5"
+      },
+      {
+        "path": "profiles/pudding/stock-native.sha256",
+        "size": 35047,
+        "sha256": "b52afb9a0e88b5de492f972883e1b725bda76ca6265c8734d7c97a6eff559fc0"
+      },
+      {
+        "path": "profiles/pudding-os4020/cfa-coverage.json",
+        "size": 12512,
+        "sha256": "954b9362718dbb167af169aa9c048194c642ec4f3fa233454554f61df9b92b8e"
+      },
+      {
+        "path": "profiles/pudding-os4020/chi-override.so",
+        "size": 7878248,
+        "sha256": "22b0ed096d0a322a07163006cf58abdc6bdf39a2338809740c5aa2a2d962901c"
+      },
+      {
+        "path": "profiles/pudding-os4020/core.sha256",
+        "size": 65,
+        "sha256": "3a135df3cfe2e361dcfa6090c35fc8c1ab47829473194856ccdcaf392334cb0c"
+      },
+      {
+        "path": "profiles/pudding-os4020/payload-extra.tar",
+        "size": 51865600,
+        "sha256": "bd930168632f69ef3360d7719837f9a7768f9c822dcac85f63c4ea502cc4daf3"
+      },
+      {
+        "path": "profiles/pudding-os4020/profile.json",
+        "size": 214,
+        "sha256": "ce0dba2993b7b294ac27e63fa2f47868ac8e5e4b23e7e9b93c3ece46e687b258"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/awb-live.js",
+        "size": 45462,
+        "sha256": "f08014a41ede222dc2a722da3b8e699405175f8d887e61237d60dda6d6a96673"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/field.js",
+        "size": 53879,
+        "sha256": "a63efbd45cc51e88e6cc93c886b9cd18209ec1240f41871b13205b742e4c8b3b"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/native.js",
+        "size": 260785,
+        "sha256": "7651c034b22cc08fa15c32cfe98437f66f3d4f26c5e382e72e884a46c2cca82a"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/raw-cfa.js",
+        "size": 23599,
+        "sha256": "315127e2073c9b2701b41e10696c577a7230f023895823ced1877d5a08a179c3"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/pudding-os4020/stock-config.sha256",
+        "size": 54224,
+        "sha256": "dcb24ebb8c54a2861388784ac55214b4582678ee70050e262ec48c25cc217fde"
+      },
+      {
+        "path": "profiles/pudding-os4020/stock-native.sha256",
+        "size": 35047,
+        "sha256": "4955ad78775b4dea423244b3b3b452a9ac787c6010a806c876e73b4c04bd83bd"
+      },
+      {
+        "path": "profiles/pudding-os4040/cfa-coverage.json",
+        "size": 12778,
+        "sha256": "2dc82af24923af3ee8c2e13b00614067c91e941809706179edde6a4ea63500c9"
+      },
+      {
+        "path": "profiles/pudding-os4040/chi-override.so",
+        "size": 7845480,
+        "sha256": "fddebf88b240f27b98262465c542490c503c479ca72bafabd4a98427b6ede1e4"
+      },
+      {
+        "path": "profiles/pudding-os4040/core.sha256",
+        "size": 65,
+        "sha256": "58b8b74d63de2677fcbcbcf465cd1407cf4a75dc83dc6d049de7ea4c2154498e"
+      },
+      {
+        "path": "profiles/pudding-os4040/payload-extra.tar",
+        "size": 51865600,
+        "sha256": "d8f92f0e94b4b13fe5e1acd4c259e8577f5f33fae519ac04c13da3a791c01f84"
+      },
+      {
+        "path": "profiles/pudding-os4040/profile.json",
+        "size": 214,
+        "sha256": "88dd61b75b088339c94f71e92559b92a0698af2d2055b1fd9fc14383c298a018"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/awb-live.js",
+        "size": 45462,
+        "sha256": "e8fc0bf60b80dd5da748189605b0c38791f479cd7248a550f248b67235f62f66"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/field.js",
+        "size": 53879,
+        "sha256": "ce67f7c054582a54e7c9e7cfe24733015e68639c86a92fa0a3ca3f296b0dbc4f"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/native.js",
+        "size": 262605,
+        "sha256": "f7f69cec5efaecd6dd0ae4f1c7d325d404f5e1030e5f6deb514be8be17a3d0d5"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/raw-cfa.js",
+        "size": 23846,
+        "sha256": "9025f5ba708bb105d74130fe685fd9a02103a5fdaa4456f0640fe3ddfdbd8995"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/pudding-os4040/stock-config.sha256",
+        "size": 54224,
+        "sha256": "608460963fa2b22d466b8106cca804e8fdd81c8d76d2930c10502262bae1ec3a"
+      },
+      {
+        "path": "profiles/pudding-os4040/stock-native.sha256",
+        "size": 88769,
+        "sha256": "e30e957d9b5a064e8f3df08fda1bbe270a3c9c9fdaa1e5c5f644956654e480b7"
+      },
+      {
+        "path": "profiles/pudding-os4050/cfa-coverage.json",
+        "size": 12778,
+        "sha256": "01407bcc824a64fc5b77ee860f2414c2f2c7a7639478afd71a73f90540e5a476"
+      },
+      {
+        "path": "profiles/pudding-os4050/chi-override.so",
+        "size": 7845480,
+        "sha256": "4717e4ff73b77d7a1282940f0afa24c5184b85c6d4c3350ca47f0ad5f11e919b"
+      },
+      {
+        "path": "profiles/pudding-os4050/core.sha256",
+        "size": 65,
+        "sha256": "e5fbe2f12a5e4dc082b5c3e61aec3b7f9b431c6d2330a2fe1de312fa2cb8d852"
+      },
+      {
+        "path": "profiles/pudding-os4050/payload-extra.tar",
+        "size": 51865600,
+        "sha256": "909a82d0f02412c9888e882644c60a37712587bdd4f8fda5f0e901c236831210"
+      },
+      {
+        "path": "profiles/pudding-os4050/profile.json",
+        "size": 1028,
+        "sha256": "fd96c3ec308a7c20556cf52fa9c8839695c12d5805d247d74371c1dc5b841a4e"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "6b9ad1d43feb9ac74732157b0d5104a8294482b24ef1cb20d33bbd2d5515d9fa"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/awb-live.js",
+        "size": 45462,
+        "sha256": "5c69df3d12a9b4e2d5428b843b85c9df6682e942f54b331ee4728c8d1c50ba02"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/field.js",
+        "size": 53879,
+        "sha256": "7dc7b12ade2797d106d9a4948877544445175fa64af01736a355b1b8d41d514e"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/native.js",
+        "size": 262668,
+        "sha256": "8e6329cb8fd9a66cf22ce54e3810bcb6f78c598129b9d6396a42622cec5a10b0"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/raw-cfa.js",
+        "size": 23838,
+        "sha256": "7965bbdc3c4cf39c245f640699fce535a318728290d6a86d6786357814a529f5"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "profiles/pudding-os4050/stock-config.sha256",
+        "size": 54224,
+        "sha256": "c330cdb4b63335c2a85d116ca1a1b25e98d6bacdeb978874db05b85d2137a152"
+      },
+      {
+        "path": "profiles/pudding-os4050/stock-native.sha256",
+        "size": 88769,
+        "sha256": "48b93020aaaebc60cc282fa7758d7e9247e58678d894fb7e538e71c045046ed3"
+      },
+      {
+        "path": "root-runtime.sh",
+        "size": 1730,
+        "sha256": "c0930477b1878711e8daf1b59b44d9db7a63022190a4f4fd31bf7f0163bd6b0b"
+      },
+      {
+        "path": "scripts/aec-loader.js",
+        "size": 7910,
+        "sha256": "064cfd7c29d536869b8d0266871295bf6b3ae51a94e395df226569c9dec1c5ba"
+      },
+      {
+        "path": "scripts/awb-live.js",
+        "size": 44825,
+        "sha256": "6cae3c4184113e06691121a32bb5aef19277a20920ec6da43324235963649a31"
+      },
+      {
+        "path": "scripts/awb-loader.js",
+        "size": 10125,
+        "sha256": "0abeedc37430ac4973f5b6b621fd577223e6fb4c7f083fda3b1d0869d3a6366c"
+      },
+      {
+        "path": "scripts/awb-ready.js",
+        "size": 819,
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5"
+      },
+      {
+        "path": "scripts/color-diagnostics.js",
+        "size": 3526,
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271"
+      },
+      {
+        "path": "scripts/field.js",
+        "size": 53356,
+        "sha256": "a2b79f371267ed020b3aa422bd9879e2600719622a20697362d6f95568b335ce"
+      },
+      {
+        "path": "scripts/native.js",
+        "size": 271136,
+        "sha256": "a07fdcf1281d2f3d1a5748b00445e748891a7b27130e253b82cec02387a61296"
+      },
+      {
+        "path": "scripts/prime.js",
+        "size": 48,
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651"
+      },
+      {
+        "path": "scripts/raw-cfa.js",
+        "size": 13158,
+        "sha256": "6afb883163aef67365c1e356e5bc2655d52b862fb33c1b36fabe4973f52c1373"
+      },
+      {
+        "path": "scripts/readonly.js",
+        "size": 630,
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9"
+      },
+      {
+        "path": "scripts/tele-awb.js",
+        "size": 3200,
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1"
+      },
+      {
+        "path": "service.sh",
+        "size": 21251,
+        "sha256": "6d08134a3ea81dd93e97a78a035318d676e1565aa3110d9d01f7c60be410ec23"
+      },
+      {
+        "path": "session.sh",
+        "size": 11427,
+        "sha256": "f48b64cacd03e09fe79d2646c16db226bd965041f4d384541d49eadb07cdd050"
+      },
+      {
+        "path": "skip_mount",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "source-scripts.json",
+        "size": 53844,
+        "sha256": "f2e640344e6461e3c2b521b10fbff495b3459e10d61615d3e9a1ba6dfd705846"
+      },
+      {
+        "path": "stock-config.sha256",
+        "size": 55611,
+        "sha256": "ac6fbcf6feef7727c75eafe1eca77b281d1acd05a6211e0644e5cd0b8c89569e"
+      },
+      {
+        "path": "stock-native.sha256",
+        "size": 1511,
+        "sha256": "a1b9d70ca947fe0dcea80278aed037bd1f8b81a843d63c2e8910d18629cb87cd"
+      },
+      {
+        "path": "uninstall.sh",
+        "size": 4497,
+        "sha256": "ba2070b8c56c73a64ccb775000f3271bd30adae007cbbb574d8e440c156ec663"
+      }
+    ],
+    "testModuleChanges": [
+      "profiles/myron-os4050/scripts/awb-live.js",
+      "profiles/popsicle-os4050/scripts/native.js",
+      "profiles/pudding-os4020/scripts/native.js",
+      "profiles/pudding-os4040/scripts/native.js",
+      "profiles/pudding-os4050/scripts/native.js",
+      "profiles/pudding/scripts/native.js",
+      "service.sh"
+    ],
+    "profileMetadataCorrection": {
+      "files": [
+        "profiles/myron-os4040/profile.json",
+        "profiles/myron-os4050/profile.json",
+        "profiles/pandora-os4050/profile.json",
+        "profiles/popsicle-os4050/profile.json",
+        "profiles/pudding-os4050/profile.json"
+      ],
+      "updatedKeys": [
+        "m9MainGainFactors",
+        "m9TeleGainFactors",
+        "sourceStrategy",
+        "calibration"
+      ],
+      "otherKeysAndValuesPreserved": true,
+      "profileJsonNotConsumedByRuntime": true,
+      "awbPayloadChangedByMetadataCorrection": false
+    },
+    "rawCfaScriptsAndContractsPreserved": true,
+    "rawJpegAwbIndependenceVerified": false,
+    "aiCompositionArchivedInPlace": true,
+    "mode168DisabledWithFallback": true,
+    "deviceScope": "17 Pro/pandora test only",
+    "deviceVerified": false,
+    "zipBuilt": false
+  },
+  {
+    "name": "m10r-oem-query-integration-t60-pandora-diagnostics",
+    "baseline": "frozen 319 candidate module",
+    "profile": "pandora-os4050 only",
+    "scriptSource": "/Volumes/d/18pm_camera/work/m10r-awb-oem-query-t57-20261101/candidate/scripts/awb-live.js",
+    "scriptSourceSHA256": "c1e6f750ccff6743bceb6e102fc6616c6aa0817c0326f40d110c19008d34a2e6",
+    "candidateScriptSHA256": "7a26e0524311a6c03ba0323ed8340f9d2b622dbf388e1541991a64f48da9bd40",
+    "startupDiagnosticGate": "explicitly enabled in isolated test startup",
+    "query": "same OEM callback, raw Byte registry gate, original QueryListedMeta, immediate one-byte copy",
+    "diagnosticLogLimit": 24,
+    "diagnosticFields": [
+      "camera",
+      "request",
+      "legend",
+      "stage",
+      "result"
+    ],
+    "diagnosticCameraScope": [
+      0,
+      2,
+      3
+    ],
+    "diagnosticDeduplication": "first sample and changed value/status per camera",
+    "knownByteBudget": "up to 6 changes per camera; 18 reserved total",
+    "otherStatusBudget": "up to 2 changes per camera; 6 reserved total",
+    "rawMetadataLogged": false,
+    "awbOutputOrRoutingChanged": false,
+    "deviceVerified": false,
+    "releaseEligible": false
+  },
+  {
+    "name": "m10r-oem-query-integration-t63-public-resolver",
+    "baseline": "frozen 319 engineering candidate; minimal derivative of T60",
+    "profile": "pandora-os4050 only",
+    "parentCandidate": "/Volumes/d/18pm_camera/work/m10r-oem-query-integration-t60-20261101/candidate/module/profiles/pandora-os4050/scripts/awb-live.js",
+    "parentCandidateSHA256": "7a26e0524311a6c03ba0323ed8340f9d2b622dbf388e1541991a64f48da9bd40",
+    "resolver": "core+0x351870; head 5f2403d52300805266c44a1400000000; BTI c public wrapper",
+    "resolverABI": "int(section,name,uint32_t*); wrapper sets w3=1 then direct-branches to PLT +0x1602a10",
+    "resolverAcceptance": "return code 0 and rawTag != 0xffffffff before type/query",
+    "priorFailure": "T60 indirect-called PLT +0x1602a10 with fourth argument 0; SIGILL; not equivalent",
+    "query": "same OEM callback and original QueryListedMeta; immediate one-byte copy",
+    "diagnosticLogLimit": 24,
+    "diagnosticFields": [
+      "camera",
+      "request",
+      "legend",
+      "stage",
+      "result"
+    ],
+    "awbOutputOrRoutingChanged": false,
+    "deviceVerified": false,
+    "releaseEligible": false
+  },
+  {
+    "name": "m10r-oem-query-integration-t68-raw-tag-class0",
+    "baseline": "frozen 319; isolated derivative of T63 host-only candidate",
+    "profile": "pandora-os4050 only",
+    "parentCandidate": "/Volumes/d/18pm_camera/work/m10r-oem-query-integration-t63-20261101/candidate/module/profiles/pandora-os4050/scripts/awb-live.js",
+    "parentCandidateSHA256": "19bb5f9198268658180439e187a94635948f07560219a96315886f33fc918b27",
+    "candidateScriptSHA256": "16e117a1c10657e78a3debf15b9e732c4d43c67f3408be149e9661ba3af233d0",
+    "query": "same synchronous OEM callback/manager; raw registry tag without modifier; class-0 read-only QueryListedMeta; Byte type gate; immediate one-byte copy",
+    "stage": "oem-query-raw-class0",
+    "diagnosticLogLimit": 24,
+    "diagnosticFields": [
+      "camera",
+      "request",
+      "legend",
+      "stage",
+      "result"
+    ],
+    "rawPayloadLogged": false,
+    "awbOutputOrRoutingChanged": false,
+    "poolSemanticsAsserted": false,
+    "sameRequestMeaningAsserted": false,
+    "deviceVerified": false,
+    "releaseEligible": false
+  },
+  {
+    "name": "m10r-t70-320-native-near-thunk",
+    "baseline": "frozen319; fresh hardlink-derived from T68 host candidate",
+    "profile": "pandora-os4050 only",
+    "versionCode": 320,
+    "nativeParent": "/Volumes/d/18pm_camera/work/m10r-pandora319-native-route-t65r4-20261101/native.explicit-live.js",
+    "nativeParentSHA256": "d2894a96a9a6a3ab62cfcf98943ef3fa5d6e0fdd61b3bf04249740f99d54f055",
+    "nativeGate": true,
+    "nativeRoute": "selector byte3 maps to M9 byte1 only in exact mileicafilter stores; 1/2/other values pass through",
+    "nativeHookMethod": "two guarded single-instruction branches to bounded near thunks; no mid-function Interceptor callbacks",
+    "awbFile": "profiles/pandora-os4050/scripts/awb-live.js",
+    "awbSHA256": "16e117a1c10657e78a3debf15b9e732c4d43c67f3408be149e9661ba3af233d0",
+    "awbBehavior": "T68 class-0 read-only query; no T66 getter",
+    "APK": "Leica-camera-0.320-build320.apk",
+    "apkSHA256": "a24c4d8dd1bd70251990197274414b2663a9aff06680e246a5606c47f432db54",
+    "T67DEXSHA256": "4fbea2bdb43e4470c3dbf5d0cb68a7a25700b8dcf4de7e1cd1723dab436ab384",
+    "stillCaptureEligible": false,
+    "deviceVerified": false,
+    "releaseEligible": false
+  },
+  {
+    "name": "m10r-t71-320-asd-source-snapshot",
+    "baseline": "frozen319; fresh hardlink-derived from sealed T70 candidate",
+    "profile": "pandora-os4050 only",
+    "versionCode": 320,
+    "nativeParent": "/Volumes/d/18pm_camera/work/m10r-pandora319-native-route-t65r4-20261101/native.explicit-live.js",
+    "nativeParentSHA256": "d2894a96a9a6a3ab62cfcf98943ef3fa5d6e0fdd61b3bf04249740f99d54f055",
+    "nativeGate": true,
+    "nativeRoute": "selector byte3 maps to M9 byte1 only in exact mileicafilter stores; 1/2/other values pass through",
+    "nativeHookMethod": "two guarded single-instruction branches to bounded near thunks; no mid-function Interceptor callbacks",
+    "awbFile": "profiles/pandora-os4050/scripts/awb-live.js",
+    "awbParentT68SHA256": "16e117a1c10657e78a3debf15b9e732c4d43c67f3408be149e9661ba3af233d0",
+    "awbParentT70SHA256": "16e117a1c10657e78a3debf15b9e732c4d43c67f3408be149e9661ba3af233d0",
+    "awbBehavior": "only exact Pandora OS4.0.5.0 file changes: source ASD snapshot selector 3 joins M9 source decision when module=256 and the existing adapter caller matches; 1/2 unchanged; no metadata write, getter, or D50 override",
+    "APK": "Leica-camera-0.320-build320.apk",
+    "apkSHA256": "a24c4d8dd1bd70251990197274414b2663a9aff06680e246a5606c47f432db54",
+    "T67DEXSHA256": "4fbea2bdb43e4470c3dbf5d0cb68a7a25700b8dcf4de7e1cd1723dab436ab384",
+    "stillCaptureGatesEnabled": true,
+    "deviceVerified": false,
+    "releaseEligible": false
+  },
+  {
+    "name": "m10r-t72-321-native-device-property-guard",
+    "baseline": "sealed T71 module and T67/320 application source",
+    "profile": "pandora-os4050 only",
+    "versionCode": 321,
+    "appSourceTreeSHA256": "6f5a595734c8f3f314c8eba405092e8e52f09c6841931c2d111e4248b92fb4d6",
+    "appSourceChangedFiles": [
+      "M10RDeviceSupport.java",
+      "PhysicalIdentity.java"
+    ],
+    "appSourceBehavior": "M10RDeviceSupport.detect reads product and incremental via /system/bin/getprop; PhysicalIdentity reuses the helper for its existing fallback",
+    "strictSupportPredicateUnchanged": true,
+    "strictTuple": {
+      "Build.DEVICE": "nezha",
+      "physicalDevice": "pandora",
+      "productDevice": "pandora",
+      "incremental": "OS4.0.5.0.XBLCNXM"
+    },
+    "apk": "Leica-camera-0.321-build321.apk",
+    "apkSHA256": "d67f1b6d965fb3d2514fba1f2412b18e09a6ff0fceb8e068824577bf467ec609",
+    "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "inheritedNativeSHA256": "d2894a96a9a6a3ab62cfcf98943ef3fa5d6e0fdd61b3bf04249740f99d54f055",
+    "inheritedAwbSHA256": "51398f88fe97e5787f7c7189477a0f1bc72f526673ed46ae08880d8ef8f3e48b",
+    "m10rPipeline": "local M9-derived experiment; D50 override remains; automatic AWB incomplete; cloud M10R unverified",
+    "captureGatesEnabled": true,
+    "deviceVerified": false,
+    "releaseEligible": false
+  },
+  {
+    "name": "m10r-t73-322-exact-shutter-gate-t3-diagnostics",
+    "baseline": "sealed T72 module and T72 application source",
+    "profile": "pandora-os4050 only",
+    "versionCode": 322,
+    "appSourceTreeSHA256": "427a2f968ea38ecb59d01b1538d139fa30fb38b155085ba7eb3e078d3ab29675",
+    "appSourceChangedFiles": [
+      "M10RLegendStylePanel.java",
+      "M10RComponent256Byte3Producer.java"
+    ],
+    "shutterBehavior": "After exact owner and mode-256 M10R readback, delegate original shutter only when capture gate is true and selection state is not blocked.",
+    "producerBehavior": "Existing Byte3 producer predicates and setter rewrite unchanged; log at most eight T3 scope receipts with bounded counters and a fixed last outcome.",
+    "nativeRouteUnchanged": true,
+    "awbRouteUnchanged": true,
+    "apk": "Leica-camera-0.322-build322.apk",
+    "apkSHA256": "088be1b9a7cc9057c76c99bf4a38a43facef000e0ed431aae3e5d3af4d20cdde",
+    "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "m10rPipeline": "local M9-derived experiment; D50 override remains; automatic AWB incomplete; cloud M10R unverified",
+    "captureGatesEnabled": true,
+    "deviceVerified": false,
+    "releaseEligible": false
+  },
+  {
+    "name": "m10r-t74-323-jpegragg-byte3-m9-info-projection",
+    "baseline": "sealed T73 module; T73 runtime capture lacked Legend.M9.meta/RAW",
+    "profile": "pandora-os4050 only",
+    "versionCode": 323,
+    "plugin": {
+      "path": "/data/vendor/camera/leica-moment-nezha28/raw-original-100/com.xiaomi.plugin.jpegrAggr.so",
+      "buildId": "53a18ba9a32915174d71b62e06d99180",
+      "sha256": "fa63e66846bafbb32b756a71b3e6cc87cabf1fdfba9859f3c81345d41575ddc8"
+    },
+    "entries": [
+      {
+        "name": "parseLegendModeInfo",
+        "rva": "0x2306c",
+        "head": "3f2303d5ff8302d1fd7b04a9",
+        "exactReturnAddress": "module+0x1c6fc"
+      },
+      {
+        "name": "addLegendModeInfo",
+        "rva": "0x23d3c",
+        "head": "3f2303d5ff8304d1fd7b0ca9",
+        "exactReturnAddress": "module+0x1dee4"
+      }
+    ],
+    "effect": "Only a call with Info[0]==3 and Info[1]&1 temporarily sees Info[0]==1 inside the exact function; onLeave restores Info[0]==3. Other Info fields and metadata byte3 are unchanged.",
+    "hooksInstalledAfterSourceLoadBeforeProviderFactory": true,
+    "boundedLogEvents": 8,
+    "nativeSourceChanged": true,
+    "awbRouteUnchanged": true,
+    "apk": "Leica-camera-0.323-build323.apk",
+    "apkSHA256": "9e6f3b2f16e0197234a90aafb319cbacc91833fb5c0754c98210b87c04d05f9a",
+    "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "m10rPipeline": "local M9-derived experiment; D50 override remains; automatic AWB incomplete; cloud M10R unverified",
+    "deviceVerified": false,
+    "releaseEligible": false
+  },
+  {
+    "name": "m10r-t75-324-bounded-style-save-diagnostics",
+    "baseline": "sealed T74 module; full-size M10R JPEG and embedded RAW passed, Gallery badge absent, MakerNote unchanged",
+    "profile": "pandora-os4050 only",
+    "versionCode": 324,
+    "sourceFile": "M10RStyleMarkerPreserver.java",
+    "sourceChange": "bounded maximum 48 diagnostic events at exact existing save/EXIF hooks; adds install-ready status; no identity guard, merge rule, native script, or AWB route changed",
+    "diagnosticEvents": [
+      "install-ready",
+      "save-entry",
+      "save-request",
+      "save-scope",
+      "rf.b.z",
+      "rf.g-constructor",
+      "rf.g-serialize",
+      "merge-outcome",
+      "binding-recheck"
+    ],
+    "logsImageOrMakerNotePayload": false,
+    "captureAndBindingGuardsUnchanged": true,
+    "nativeRouteUnchanged": true,
+    "awbRouteUnchanged": true,
+    "apk": "Leica-camera-0.324-build324.apk",
+    "apkSHA256": "b1cfcf42fb17691e3c1d7bd38433d7e629e6bef2881a6ffabea410586225e7f5",
+    "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "m10rPipeline": "local M9-derived experiment; D50 override remains; automatic AWB incomplete; cloud M10R unverified",
+    "deviceVerified": false,
+    "releaseEligible": false
+  },
+  {
+    "name": "m10r-t76-325-source-exif-bound-style-marker",
+    "baseline": "sealed T75; real T74/323 and T75/324 M10R JPEGs had embedded RAW but lacked Gallery badge; original EXIF legendmode Byte3 was present",
+    "profile": "pandora-os4050 only",
+    "versionCode": 325,
+    "sourceFile": "M10RStyleMarkerPreserver.java",
+    "sourceChange": "when exact save builder context has null CaptureResult only, bind original EXIF legendmode descriptor BYTE/count1/value3; after normal d() return, revalidate exact builder/context/EXIF/MakerNote identities, stage the original rf.g serializer in memory, run the existing verified merger, and replace only MakerNote descriptor",
+    "captureResultRequestPathUnchanged": true,
+    "sourceExifModeValueMustRemain3": true,
+    "makerNoteUnknownSourceEntriesPreserved": true,
+    "logsImageOrMakerNotePayload": false,
+    "nativeRouteUnchanged": true,
+    "awbRouteUnchanged": true,
+    "apk": "Leica-camera-0.325-build325.apk",
+    "apkSHA256": "c5e87c334227f82c99da51f20f90ccb0ab9664e2a0de123cd145c63194c846b5",
+    "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "m10rPipeline": "local M9-derived experiment; D50 override remains; automatic AWB incomplete; cloud M10R unverified",
+    "deviceVerified": false,
+    "releaseEligible": false
+  },
+  {
+    "name": "m10r-t76-326-engineering-staging-awb-pending",
+    "baseline": "frozen T76/0.325 candidate module; module tree is pinned in the separate engineering-base receipt",
+    "versionCode": 326,
+    "purpose": "engineering staging for later root AWB integration; AWB work is not included in this staging",
+    "sourceTreeSHA256": "d26f639326f6498bd7fe2806bb253eff650764c0b560181245ed91e130151a49",
+    "sourceRowsIdenticalToFrozen325": true,
+    "profileRowsIdenticalToFrozen325": true,
+    "nativeRowsIdenticalToFrozen325": true,
+    "payloadRowsIdenticalToFrozen325": true,
+    "awbChanged": false,
+    "D50OverrideStillPresent": true,
+    "apk": "Leica-camera-0.326-build326.apk",
+    "apkSHA256": "5bb55432373106db663b4cbd86339caafbb5f3f9f57fb424e0058ee71d7dbbff",
+    "signerCertificateSHA256": "f6798ee9e94e4ceb7e6fcf6aa7b096cdfeba9646d6530deb6094a4d829d698b5",
+    "deviceVerified": false,
+    "photoTaken": false,
+    "releaseZipBuilt": false,
+    "finalPackage": false
+  },
+  {
+    "name": "m10r-auto-awb-326-integration",
+    "versionCode": 326,
+    "baseline": "frozen 326 engineering module",
+    "baselineTreeSHA256": "eea4f684e2d3413c06200a2140e6d03190a65c6df04c8f93a73c1e5953614a2a",
+    "changedProfileScript": "profiles/pandora-os4050/scripts/awb-live.js",
+    "previousAWBSHA256": "51398f88fe97e5787f7c7189477a0f1bc72f526673ed46ae08880d8ef8f3e48b",
+    "sourceAWBPath": "/Volumes/d/18pm_camera/work/m10r-continuous-transport-t130-20261101/candidate/awb-live-explicit.js",
+    "sourceAWBSHA256": "8cc9e3e805323842bf8186ca22159e699138350b55773f20532939a889c842bc",
+    "t130HostReceiptPath": "/Volumes/d/18pm_camera/work/m10r-continuous-transport-t130-20261101/host-receipt.json",
+    "t130HostReceiptSHA256": "32e80ca7288980f573a3cd560a3e95607b6abca52ffe7bccf9a67f2e48de611b",
+    "t130SourceCandidate": "candidate/awb-live-explicit.js",
+    "nativeProofContext": null,
+    "continuousProofContext": null,
+    "t130AWBHostPinned": true,
+    "otherProfilesUnchanged": true,
+    "nativeLibrariesAndPayloadUnchanged": true,
+    "applicationAPKUnchanged": true,
+    "D50OverrideUnchanged": true,
+    "hostPreparedFromFrozen326": true
+  },
+  {
+    "name": "m10r-capsule327",
+    "versionCode": 327,
+    "baseline": "326",
+    "sourceTreeSHA256": "60f1c70b289280c2a7aacd74904d1c959a64e6c0843a48abe65795cc098c579b",
+    "apkSHA256": "5ce046de8aff4f0b6a7af53569ab561765cec2426a0b8d8f9c5cf6425f7ff50a",
+    "imagingChanged": false,
+    "phoneVerified": false
+  },
+  {
+    "name": "17u-selector330-exclusive",
+    "versionCode": 330,
+    "baseline": "327",
+    "sourceTreeSHA256": "4ae1b6ba0fd806140754147ba4506e19fb38f4177d97ef2ad74c59a12d9dbf18",
+    "apkSHA256": "c8f7a374c3646a2f7b4c17d9e1dbe5e28e0d3d670c77ce371b18303100f057c9",
+    "imagingChanged": false,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh331-offline",
+    "versionCode": 331,
+    "baseline": "330",
+    "sourceTreeSHA256": "5b40039001cc1902b99b4a19ffd1acbb58cdfa9a3b3cc8ad01e3c5f1bb37904a",
+    "apkSHA256": "25d6eb772d7bd4628e28663cf5228e52931fa3e13c9be96dbcfe06341e0f90fb",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh332-offline",
+    "versionCode": 332,
+    "baseline": "331",
+    "sourceTreeSHA256": "c51daea2e65d9bdd3870ce40b67cd5b3d8bd13c194a52e276814e1cfafb347b9",
+    "apkSHA256": "0b481dc16b8c92ee32926ae9f6c3d3920fbb5446f08639a26f170a7b9c167cf1",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh333-offline",
+    "versionCode": 333,
+    "baseline": "332",
+    "sourceTreeSHA256": "c3fada8970ea3f4186233c3326ab72ab7719eb38c34a3419c02032c887dece4c",
+    "apkSHA256": "25e11f65a8c6bdd6dc0ae926a2734926b527ebcc8d45a0399c92874921a36f6d",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh334-offline",
+    "versionCode": 334,
+    "baseline": "333",
+    "sourceTreeSHA256": "74b18e05f8efd5897a89be16aa6baba73faa96c56dd8f30edda14139bd6c6e30",
+    "apkSHA256": "047a6e2eb542621f42ab385871cf5aebe8cddbbca56282d522e5d422a05b0c8a",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh335-offline",
+    "versionCode": 335,
+    "baseline": "334",
+    "sourceTreeSHA256": "722909d13970081ca23625351d8558c79551203925416bff530d59d18e390c7a",
+    "apkSHA256": "31040dbabb668f923e677acaa8be12daa83dd3f106ab12d4123a5e0166831d9e",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh336-offline",
+    "versionCode": 336,
+    "baseline": "335",
+    "sourceTreeSHA256": "722909d13970081ca23625351d8558c79551203925416bff530d59d18e390c7a",
+    "apkSHA256": "d90ea4bea6cd1c281dd6df8029c9b0d77ee0cbe5f00125299936deb1702e135b",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh338-offline",
+    "versionCode": 338,
+    "baseline": "336",
+    "sourceTreeSHA256": "a864f67ee2e130bfb254161ce18177535e4f00b002fbaa515e3fc0ce1b0750ed",
+    "apkSHA256": "f78a9d704b5eda30fd697712dd6a669409f18e206aa8b904d0e4e61f1721fa67",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh339-offline",
+    "versionCode": 339,
+    "baseline": "338",
+    "sourceTreeSHA256": "13b37be80c090db7abdd7c776159d2ed569365843b37f68e136c82d138435725",
+    "apkSHA256": "ff56956ed546d489df0826078454215391e3ea6ba82ffe1f20a87463979f0bcf",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh340-offline",
+    "versionCode": 340,
+    "baseline": "339",
+    "sourceTreeSHA256": "4c96017a737affdc21b1522928db95f2fc656be8797015513de2adbd50f6aba2",
+    "apkSHA256": "5030482cc3efe937719733e6fb51940bcc912c5352b664f57adf0dfc8b81cb9c",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh341-offline",
+    "versionCode": 341,
+    "baseline": "340",
+    "sourceTreeSHA256": "4c96017a737affdc21b1522928db95f2fc656be8797015513de2adbd50f6aba2",
+    "apkSHA256": "ab4dda250475b5522e849c32c89adc68255fc4c7890b2f7935f70ec3dfeae0f0",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh342-offline",
+    "versionCode": 342,
+    "baseline": "341",
+    "sourceTreeSHA256": "d7bebe7cacfe63c474fd9af32da92449b476c376feaa7dc911f69d92f7516a28",
+    "apkSHA256": "ee641b2947a2daf8d3975d27376354a900b6d7fbb58e68aeca3d21e13d8865fe",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh343-offline",
+    "versionCode": 343,
+    "baseline": "342",
+    "sourceTreeSHA256": "d7bebe7cacfe63c474fd9af32da92449b476c376feaa7dc911f69d92f7516a28",
+    "apkSHA256": "9b00caeb44cccbc2ddb5f9c00414a960f6e9f02281b4a6d92167e12ebe9fd78c",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh344-offline",
+    "versionCode": 344,
+    "baseline": "343",
+    "sourceTreeSHA256": "d7bebe7cacfe63c474fd9af32da92449b476c376feaa7dc911f69d92f7516a28",
+    "apkSHA256": "d4f4fafcfe520250f3a7245c5586038a2b689143d34495fa0822f3e585249cac",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh345-offline",
+    "versionCode": 345,
+    "baseline": "344",
+    "sourceTreeSHA256": "d7bebe7cacfe63c474fd9af32da92449b476c376feaa7dc911f69d92f7516a28",
+    "apkSHA256": "2cd5fc1c33bc955a57aa18bd27521de2bd4ab5ef1f1ee8e543ad5b0fcbbc5599",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh346-offline",
+    "versionCode": 346,
+    "baseline": "345",
+    "sourceTreeSHA256": "d7bebe7cacfe63c474fd9af32da92449b476c376feaa7dc911f69d92f7516a28",
+    "apkSHA256": "0211797321968d133c1c89b3691dc4ffdd7658fa4fe7a2eebc11ce61e4cab1f2",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh347-offline",
+    "versionCode": 347,
+    "baseline": "346",
+    "sourceTreeSHA256": "d7bebe7cacfe63c474fd9af32da92449b476c376feaa7dc911f69d92f7516a28",
+    "apkSHA256": "c9ebc3faffbec712743863c52dafa98d37b320315bd397a52e7ec52b3d7b6244",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh348-offline",
+    "versionCode": 348,
+    "baseline": "347",
+    "sourceTreeSHA256": "d8dbe057a3e6242a48ef04e9f4661b0ad74fe60b710efc506b457a49217895fa",
+    "apkSHA256": "071f911107b994e943b0dc548489b519191e7ece3f6b93afd909ffcb020e2c54",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh349-offline",
+    "versionCode": 349,
+    "baseline": "348",
+    "sourceTreeSHA256": "59f9e506a1ff9e41e9d941efd0edf81dbe0fa384dee305b931b788853877a68b",
+    "apkSHA256": "621f54241fde0aa2306d14b9952c0dac44194b9aeee15d27d505ca45f849bc68",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh350-offline",
+    "versionCode": 350,
+    "baseline": "349",
+    "sourceTreeSHA256": "59f9e506a1ff9e41e9d941efd0edf81dbe0fa384dee305b931b788853877a68b",
+    "apkSHA256": "55161532ceea103fb749ab84cb2d2ee04b6ae2d0987fe37855b0c878ede0d4b4",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh351-offline",
+    "versionCode": 351,
+    "baseline": "350",
+    "sourceTreeSHA256": "59f9e506a1ff9e41e9d941efd0edf81dbe0fa384dee305b931b788853877a68b",
+    "apkSHA256": "add72c0dc7a3999d5c60921a33ebe8cdee930b1724b85a8e85715435a4b646d7",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh352-offline",
+    "versionCode": 352,
+    "baseline": "351",
+    "sourceTreeSHA256": "59f9e506a1ff9e41e9d941efd0edf81dbe0fa384dee305b931b788853877a68b",
+    "apkSHA256": "53671287a015c3fc8dbf42e39b7f6bb71f3b92c6116812baa1ee0ed856faacf9",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh353-offline",
+    "versionCode": 353,
+    "baseline": "352",
+    "sourceTreeSHA256": "59f9e506a1ff9e41e9d941efd0edf81dbe0fa384dee305b931b788853877a68b",
+    "apkSHA256": "aa395cbacab740f11d3c83b5731ecbdaa0d4acc6c6ba02f299303c156e9c4556",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh354-offline",
+    "versionCode": 354,
+    "baseline": "353",
+    "sourceTreeSHA256": "451accd71f194df166c8a78cc226c11801afbbe315dede8735cc8b892460c584",
+    "apkSHA256": "a7221558e154482115f0aa9a002e635703949cd77f3326b6454fcee8493f12d2",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh355-offline",
+    "versionCode": 355,
+    "baseline": "354",
+    "sourceTreeSHA256": "c9e55be96dc172376e540d25a68fd7e28d59015e1ab5eddf0a2b9a779cd59e10",
+    "apkSHA256": "9564944234d4cc8a936ac5c18cba99997cb97cddd432d0bbfb8a93a989f5dd48",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh357-offline",
+    "versionCode": 357,
+    "baseline": "355",
+    "sourceTreeSHA256": "c9e55be96dc172376e540d25a68fd7e28d59015e1ab5eddf0a2b9a779cd59e10",
+    "apkSHA256": "43071ef6be7b5ac0ca590296d72b407b61f1678accf7b7d4c0e97a1e9004db34",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh358-offline",
+    "versionCode": 358,
+    "baseline": "357",
+    "sourceTreeSHA256": "b7a420ab3076680b3fe0bf85751a0730939c94c6c2bafbf657e048405c5735ad",
+    "apkSHA256": "0bf11b78f456bd01724aa7f3fea5ee5cbff10825a68f98db350aba8ce87cc1e4",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh359-offline",
+    "versionCode": 359,
+    "baseline": "358",
+    "sourceTreeSHA256": "4bd7ac70f07b99f5abe44179138eb7a4575f19aeaae7a8bd6f965c960ded1946",
+    "apkSHA256": "248b619dd409c76033e338e1bfe76e16b1a2f9adc221b2c2b3f28ac5dc892e65",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh361-offline",
+    "versionCode": 361,
+    "baseline": "359",
+    "sourceTreeSHA256": "e0f0bf9d4b5eb5984647da636b7a810b3e618d5cc18dd0f47014a384fb4dbabd",
+    "apkSHA256": "4a0119ec6ebcab57e466761afec432e270c415b9af9dd3e46d548cd2e0f76cae",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh362-offline",
+    "versionCode": 362,
+    "baseline": "361",
+    "sourceTreeSHA256": "f561c91ac54d64626d9ce601c15cac7593eda0adb741c86711164d5d355851cb",
+    "apkSHA256": "02fb728fbd03dff9c9e256eafe84d8d13b420a4098a098a5e9daabd67223d503",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh363-offline",
+    "versionCode": 363,
+    "baseline": "362",
+    "sourceTreeSHA256": "2f757b1b4fe2245af0ceb159ad65395d8fb3aed4e3ec435b10a7cfceb5bf486a",
+    "apkSHA256": "be2d35228d16011747bb8ab7c8437bfa12d2e82d3cfc124b0f174a551b6f41cf",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh364-offline",
+    "versionCode": 364,
+    "baseline": "363",
+    "sourceTreeSHA256": "a8d5c24ea9633b4c3559395b6081ddcea68842229c241677ac711ab6966caca3",
+    "apkSHA256": "d64611840f95ad89515e1c25d7ba0bcc46f63b7390cac5e76ddf3b54a335a8b5",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh365-offline",
+    "versionCode": 365,
+    "baseline": "364",
+    "sourceTreeSHA256": "1328c7caa0b400cf761f3d13ed386d98ebdeb4c6d01a7ea574fa5aa56fcf4dd3",
+    "apkSHA256": "0e197eacdf34c55ccf0b6780be7ea7d9ce4f7c2f3d829ff4e97c1ffd4fa6bda4",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh366-offline",
+    "versionCode": 366,
+    "baseline": "365",
+    "sourceTreeSHA256": "1328c7caa0b400cf761f3d13ed386d98ebdeb4c6d01a7ea574fa5aa56fcf4dd3",
+    "apkSHA256": "9a1d592525f85649c6c97f4d20b9c1a8f3c0dabc005edbeb1f26eb54ec0540f0",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh368-offline",
+    "versionCode": 368,
+    "baseline": "366",
+    "sourceTreeSHA256": "1328c7caa0b400cf761f3d13ed386d98ebdeb4c6d01a7ea574fa5aa56fcf4dd3",
+    "apkSHA256": "324f5150ffe441a7b316a9f14f2a495e70e04e7ae75d33ce2b9cfaca36c87530",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh369-offline",
+    "versionCode": 369,
+    "baseline": "368",
+    "sourceTreeSHA256": "1328c7caa0b400cf761f3d13ed386d98ebdeb4c6d01a7ea574fa5aa56fcf4dd3",
+    "apkSHA256": "2c2875b94a5462bcf1f6cced4570b92b19c76613bf9215673070acbbaf34230d",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh370-offline",
+    "versionCode": 370,
+    "baseline": "369",
+    "sourceTreeSHA256": "1328c7caa0b400cf761f3d13ed386d98ebdeb4c6d01a7ea574fa5aa56fcf4dd3",
+    "apkSHA256": "d9473c64545cd5dffc0ad991c37ba274345eb18e9a64afe22f52e16c41d9876c",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh371-offline",
+    "versionCode": 371,
+    "baseline": "370",
+    "sourceTreeSHA256": "1328c7caa0b400cf761f3d13ed386d98ebdeb4c6d01a7ea574fa5aa56fcf4dd3",
+    "apkSHA256": "a5fa5a8c882528c419432971ce71e299b2008e1c9435313d68a7b1772cc647d4",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh372-offline",
+    "versionCode": 372,
+    "baseline": "371",
+    "sourceTreeSHA256": "1328c7caa0b400cf761f3d13ed386d98ebdeb4c6d01a7ea574fa5aa56fcf4dd3",
+    "apkSHA256": "4ca7848a00aebafc9d2767c29b35ce2de4cf39931f2f79a8c1dce6743d96308d",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh373-offline",
+    "versionCode": 373,
+    "baseline": "372",
+    "sourceTreeSHA256": "1328c7caa0b400cf761f3d13ed386d98ebdeb4c6d01a7ea574fa5aa56fcf4dd3",
+    "apkSHA256": "39ce47cc3f90c2810b3f8070fba80341b09b953d7c488a69198056de7e7fb6fc",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh374-offline",
+    "versionCode": 374,
+    "baseline": "373",
+    "sourceTreeSHA256": "1328c7caa0b400cf761f3d13ed386d98ebdeb4c6d01a7ea574fa5aa56fcf4dd3",
+    "apkSHA256": "cd8b143809ddd629d69dc3f26a27c14e37f3c4e4071e0ec9ded247a8d408b4ce",
+    "nativeBinaryPayloadChanged": false,
+    "graphConfigurationChanged": true,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh375-offline",
+    "versionCode": 375,
+    "baseline": "374",
+    "sourceTreeSHA256": "4ad9f05c35f8b372469762158e932c52b010d03e844c166ddef7c33047bfb58f",
+    "apkSHA256": "a51c26e81e7fe0a2b35987fddbb5db0faa5b82d72c448895ec2fccce9bb44f1a",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh376-offline",
+    "versionCode": 376,
+    "baseline": "375",
+    "sourceTreeSHA256": "c9619e038a2e3d6c9c0ecfc504ab7071b4c26bbbfc082dc38129142248a7fc59",
+    "apkSHA256": "28f5b9676cba27a1a1160b532df438f47e295b029e6ac103f8375be9e8e75e59",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh377-offline",
+    "versionCode": 377,
+    "baseline": "376",
+    "sourceTreeSHA256": "c9619e038a2e3d6c9c0ecfc504ab7071b4c26bbbfc082dc38129142248a7fc59",
+    "apkSHA256": "9e0faef31979a935d2e61a5cd0db3defd757ab8f3a68a82c4a43ba17493d2769",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh378-offline",
+    "versionCode": 378,
+    "baseline": "377",
+    "sourceTreeSHA256": "c9619e038a2e3d6c9c0ecfc504ab7071b4c26bbbfc082dc38129142248a7fc59",
+    "apkSHA256": "fe39fa320ae65a43a813fe672fecd01280956f16626b664b81550d801e17c6e3",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh379-offline",
+    "versionCode": 379,
+    "baseline": "378",
+    "sourceTreeSHA256": "c9619e038a2e3d6c9c0ecfc504ab7071b4c26bbbfc082dc38129142248a7fc59",
+    "apkSHA256": "9b36f9dfc3b6e55e9940c144daea1cb3edfd369557de0bc3a78210ece7e41a4f",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh380-offline",
+    "versionCode": 380,
+    "baseline": "379",
+    "sourceTreeSHA256": "c9619e038a2e3d6c9c0ecfc504ab7071b4c26bbbfc082dc38129142248a7fc59",
+    "apkSHA256": "e71b6224168fd82cee891c20c8372fdce427a4a6900b72c0ac498a5f8c75a5a7",
+    "imagingPayloadChanged": false,
+    "requestAndSessionRoutingChanged": true,
+    "phoneVerified": false
+  },
+  {
+    "name": "legend-bokeh381-long-tail-container-offline",
+    "versionCode": 381,
+    "baseline": "380",
+    "sourceTreeSHA256": "91167c2f53f178123ee84128231aed78b7c1589612e558ae2994326ddd6a9c50",
+    "apkSHA256": "f68f5516ddac90ff97f2d7c22a266f827b308f562d6d63b3d92b3a5119454c66",
+    "sourceChanges": [
+      "LegendPortraitContainer.java"
+    ],
+    "nativeChanged": false,
+    "profilesChanged": false,
+    "imagingPayloadChanged": false,
+    "phoneVerified": false
+  },
+  {
+    "name": "pandora4060-and-serial-observer382",
+    "versionCode": 382,
+    "baseline": 381,
+    "sourceTreeSHA256": "b8e6bd3d4097b03ec721183eda581edc8311d7ac6c099564b91cd871465a5eb3",
+    "apkSHA256": "6493422857dfd9709e833f8022fe7395cd390b520030a3eb944787f66ce74f26",
+    "sourceChanges": [
+      "M10RDeviceSupport.java"
+    ],
+    "newProfiles": [
+      "pandora-os4060"
+    ],
+    "phoneVerified": false
+  },
+  {
+    "name": "off-zoom-and-readonly-probe383",
+    "versionCode": 383,
+    "baseline": 382,
+    "sourceTreeSHA256": "504da117622fd8729e1cbc6b61df788bc79605de4a48f260384230c8da1fdceb",
+    "apkSHA256": "7d64eabc95d61f71454b91f7f457af4b15581ce8258264a694cf857cc87f801c",
+    "sourceChanges": [
+      "LegendBokehControl.java",
+      "OffZoomTapGate.java"
+    ],
+    "phoneVerified": false
+  },
+  {
+    "name": "off-zoom-cfalse-replay385",
+    "versionCode": 385,
+    "sourceBaselineVersion": 384,
+    "moduleBaselineVersion": 383,
+    "sourceTreeSHA256": "146548e22329b1a01b70422ef6ecfa5781ea911ec98a7278493ac8a5d94ccdba",
+    "apkSHA256": "9deae4b40569cc40ac4ec1caeac6c3e56ca0a302f45ffd67f044dff4ed4cf090",
+    "sourceChanges": [
+      "LegendBokehControl.java"
+    ],
+    "legendBokehControlSha256": "cc84acf67c2940a1541f617b6da0348595f63c60db42eca57f0e4e4876ec434a",
+    "runtimeVerified": false,
+    "phoneVerified": false,
+    "note": "Host candidate only; no claim of device verification."
+  },
+  {
+    "name": "pandora-dsac-storage-only-trace386-r2-tag-preserving",
+    "versionCode": 386,
+    "baselineModuleVersion": 385,
+    "appSourceChangesFrom385": [],
+    "appSourceTreeSHA256": "146548e22329b1a01b70422ef6ecfa5781ea911ec98a7278493ac8a5d94ccdba",
+    "apkSHA256": "a5407b3b5685f9b44b638406e7560c812311d104a0336035abf3ca839f1fba62",
+    "nativePath": "profiles/pandora-os4060/scripts/native.js",
+    "nativeBaseSHA256": "b4ff8ef3f3d118d82e8c1336d252e772b6ff11ad7de4c59a6f02bf909f277003",
+    "nativeOverlaySHA256": "3d7449635d0d0388ff7761c4b10d39625ccf08984b679012c21fbf53e17d6f11",
+    "nativeOverlayReceipt": "work/four4060-m10r-bokeh-open/pandora-dsac-observer-r2/overlay-receipt.json",
+    "nativeOverlayReceiptSHA256": "bba2f5254045bf1da660f3a95a5d73d6fb20b4704533b6ab072897b9bdfd3793",
+    "traceSourceSHA256": "2e595325af53f6041cde8256e9df4d0d367aecc03fbf39998cfd1cadc96fa7c6",
+    "traceBuildId": "30a3566ed8798e172f68a3301f1cd870",
+    "traceEntries": [
+      {
+        "symbol": "_ZN4dsac7UfsForm13serializeTaskENSt3__110shared_ptrINS_11StorageTaskEEE",
+        "va": "0xdddc0",
+        "size": "0x1ff4",
+        "head": "3f2303d5e80f19fcfd7b01a9fc6f02a9"
+      },
+      {
+        "symbol": "_ZN4dsac7UfsForm15deserializeTaskENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+        "va": "0xe04cc",
+        "size": "0x1c88",
+        "head": "3f2303d5fd7bbaa9fc6f01a9fa6702a9"
+      }
+    ],
+    "limits": {
+      "maxEvents": 32,
+      "maxErrors": 8,
+      "sampleTaskInfos": 4,
+      "rawPayloadBytesRead": false,
+      "nativeWrites": false,
+      "sourceAioHook": false
+    },
+    "runtimeVerified": false,
+    "phoneVerified": false
+  },
+  {
+    "name": "pandora-dsac-storage-only-trace387-r3-bounded-logcat",
+    "versionCode": 387,
+    "baselineModuleVersion": 386,
+    "appSourceChangesFrom386": [],
+    "appSourceTreeSHA256": "146548e22329b1a01b70422ef6ecfa5781ea911ec98a7278493ac8a5d94ccdba",
+    "apkSHA256": "b67f3277be308a6c6629b78416313c254b5e84fd3d4e32221608d742e3f673e6",
+    "nativePath": "profiles/pandora-os4060/scripts/native.js",
+    "nativeBaseSHA256": "3d7449635d0d0388ff7761c4b10d39625ccf08984b679012c21fbf53e17d6f11",
+    "nativeOverlaySHA256": "92dcd30f08bedd18841a769905f1abb1736bbad567c0bffd4856f89b33b52e17",
+    "nativeOverlayReceipt": "work/four4060-m10r-bokeh-open/pandora-dsac-observer-r3/overlay-receipt.json",
+    "nativeOverlayReceiptSHA256": "76504939cb1461433cbd01e4d754eef3c9bf7d38210b9467a2c7abec44bcad78",
+    "r2NativeSHA256": "3d7449635d0d0388ff7761c4b10d39625ccf08984b679012c21fbf53e17d6f11",
+    "traceSourceSHA256": "2e595325af53f6041cde8256e9df4d0d367aecc03fbf39998cfd1cadc96fa7c6",
+    "traceBuildId": "30a3566ed8798e172f68a3301f1cd870",
+    "traceEntries": [
+      {
+        "symbol": "_ZN4dsac7UfsForm13serializeTaskENSt3__110shared_ptrINS_11StorageTaskEEE",
+        "va": "0xdddc0",
+        "size": "0x1ff4",
+        "head": "3f2303d5e80f19fcfd7b01a9fc6f02a9"
+      },
+      {
+        "symbol": "_ZN4dsac7UfsForm15deserializeTaskENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+        "va": "0xe04cc",
+        "size": "0x1c88",
+        "head": "3f2303d5fd7bbaa9fc6f01a9fa6702a9"
+      }
+    ],
+    "loggerContract": {
+      "sink": "__android_log_write",
+      "tag": "LeicaDsacStorage",
+      "priorityNormal": 4,
+      "priorityError": 6,
+      "maxWrites": 40,
+      "maxUtf8BytesPerLine": 3500,
+      "jsonEvents": true,
+      "globalSendUsedByDsacTrace": false,
+      "globalSendOutsideTraceUnchanged": true,
+      "eventsBounded": 32,
+      "errorsBounded": 8
+    },
+    "pointerTagContract": {
+      "rangeLookupUsesCanonicalAddress": true,
+      "safeReturnsOriginalTaggedPointer": true,
+      "deserializeSretPreservesCpuX8Tag": true,
+      "mockedTopByteTestNoRealMemoryRead": true,
+      "noRuntimeMemoryReadByMockTest": true
+    },
+    "limits": {
+      "maxEvents": 32,
+      "maxErrors": 8,
+      "sampleTaskInfos": 4,
+      "rawPayloadBytesRead": false,
+      "nativeWrites": false,
+      "sourceAioHook": false
+    },
+    "runtimeVerified": false,
+    "phoneVerified": false
+  },
+  {
+    "name": "pandora-m10r-awb-nobokeh-v400",
+    "versionCode": 400,
+    "baselineModuleVersion": 387,
+    "appSourceChangesFrom386": [
+      "LeicaFlavor.java",
+      "M10RComponent256Byte3Producer.java"
+    ],
+    "appSourceTreeSHA256": "af0b6f498a03025e0931113339cb74f59fc87145417f451ed3d50baf56533a1c",
+    "apkSHA256": "f62e849fcc0b1f78a4f3cc7e88522c3b0152af3e9ffe91179bf79f9c8576c2ae",
+    "runtimeVerified": false,
+    "phoneVerified": false
+  },
+  {
+    "name": "pudding-ultrawide-cfa-426",
+    "versionCode": 426,
+    "baseCandidateTreeSHA256": "b60e5465503d6de08de4cc4b37d5216578f56d72071225f65e322cc6b75759d3",
+    "coreSHA256": {
+      "pudding-os4050": "fe959bed55aadf9d534ffaf2524164659cd5e442cf455852867fa2d149b4af95",
+      "pudding-os4060": "aed559c82afb2ae6414bcf43625bbb79321741fb1a6db0250be31c739a623a43"
+    },
+    "savedOutputContract": {
+      "sensorType": 2,
+      "sensorMode": 0,
+      "rawType": 2,
+      "width": 4096,
+      "height": 3072,
+      "savedOutputBayer": 1,
+      "transform": "phase-shift-y"
+    },
+    "changedFiles": [
+      {
+        "path": "profiles/pudding-os4050/cfa-coverage.json",
+        "size": 12969,
+        "sha256": "b69cfb05d8c9b0a2546f1a249923f67a0a3be8a05e676656610250c7c58316d1"
+      },
+      {
+        "path": "profiles/pudding-os4050/scripts/raw-cfa.js",
+        "size": 27201,
+        "sha256": "7eb427e7eec2c0686f145da27a537e291463951ef06c1c4675d23db67b3585fc"
+      },
+      {
+        "path": "profiles/pudding-os4060/cfa-coverage.json",
+        "size": 12969,
+        "sha256": "e9b5082697c51da1189f038c71780a62a66ba15810b31b2e9b794e102b29dadf"
+      },
+      {
+        "path": "profiles/pudding-os4060/scripts/raw-cfa.js",
+        "size": 27201,
+        "sha256": "abf263ced64be8850a10cd065984815ea26ca455c519c09c6713abd20c02c2de"
+      }
+    ],
+    "targetDeviceVerified": false
+  },
+  {
+    "name": "style-resource-owner-427",
+    "versionCode": 427,
+    "baseCandidateTreeSHA256": "4e41389b71613db5e05892362920ca43679200e79b1697766acdbd17b5940ea7",
+    "appSourceTreeSHA256": "94efb8b0e734dde2334414e1569c2a2d49c61779fc3dd882261c9fbceaf51862",
+    "appChanges": [
+      "M10RResourceArchiveBootstrap.java",
+      "M10RResourceCarrier.java"
+    ],
+    "targetDeviceVerified": false
+  },
+  {
+    "name": "four-device-m10r-428",
+    "versionCode": 428,
+    "baseCandidateTreeSHA256": "d4374435f2328a78897243812bbfcd39126d64f2aec42995f9449f5b70b81bf5",
+    "appSourceTreeSHA256": "ea02576880afab2fb000c493c35e700fd2f002cf995b71d07963c342afac756a",
+    "appChanges": [
+      "M10RComponent256Byte3Producer.java",
+      "M10RDeviceSupport.java",
+      "M10RLegendStylePanel.java"
+    ],
+    "profileScripts": {
+      "profiles/myron-os4050/scripts/native.js": "dbce15784f9f28011bd9e7c20eb871e960fd80ebaf0eded000995eed91d711b3",
+      "profiles/myron-os4050/scripts/awb-live.js": "b339072100878d37d09f37e6dec695c6218a8a8e0c971e9619728227c4a0e6eb",
+      "profiles/myron-os4060/scripts/native.js": "3d83ceb0d4ccdc75640600c34cbc77156ec1f33263663c789b3820a8d8754d7f",
+      "profiles/myron-os4060/scripts/awb-live.js": "37777356ec3ce1b16338500e3190340b24d4622471aa4aa28201b05b0e5b1fe7",
+      "profiles/popsicle-os4050/scripts/native.js": "843019a1553ac2daf7c43785c694d9a3e11758930481226596a69660b2865956",
+      "profiles/popsicle-os4050/scripts/awb-live.js": "321277d6354831cb18d12180a580c88136961e2109140bb762d099aed7e8fab0",
+      "profiles/popsicle-os4060/scripts/native.js": "86389df4b8b66dcbf450c7746324d7d2ba48957bf6ab121c64398d65e26adced",
+      "profiles/popsicle-os4060/scripts/awb-live.js": "1f801659154eb327d81ce2b657667beaee4ccf39a5b065e973416555082d176e",
+      "profiles/pudding-os4050/scripts/native.js": "cfc7b71867e73ccacb128eab0659f53a5630c0ecaea24371d81dfc7371f3c9cb",
+      "profiles/pudding-os4050/scripts/awb-live.js": "0373a3488925aa82ba0c34db8163b217ebb86e99f7393cd10ec23a3885ee6b51",
+      "profiles/pudding-os4060/scripts/native.js": "5cfcb9c06bf415da22a40f26c20f7246b5a781638401adff79a0b203f9208486",
+      "profiles/pudding-os4060/scripts/awb-live.js": "c8d4b446bd571cc8ad5c7c1350dfcc33a4c647d53148d63d41e48b700c4beb2b"
+    },
+    "targetDeviceVerified": false
+  },
+  {
+    "name": "camera-stutter-429",
+    "versionCode": 429,
+    "baseCandidateTreeSHA256": "0f0a41ea0487ab64fe1debfde0217a4beed90edb4a12f6267e19841051284d1e",
+    "appSourceTreeSHA256": "ea02576880afab2fb000c493c35e700fd2f002cf995b71d07963c342afac756a",
+    "appChanges": [],
+    "patches": {
+      "README.md": "87cbd79a63aa2e6279f0e51aa008f067a1f76dbc23befcf83c2ebda85935d10c",
+      "customize.sh": "e860b1115e834797ae5b2f9cc6660dabc8dca18b996a4ba59e315c6fca896d22",
+      "diagnostics.sh": "8a9a673bdf981693a588db4d2e4ed8514cf9c5afd74ea9de20ea57397758a81b",
+      "profiles/myron-os4040/scripts/native.js": "b4e25c3ba330ddd9ca76ff3cf83aea5077d25103343a1810cfd6d97ef050d11f",
+      "profiles/myron-os4050/scripts/native.js": "1f396b0f866ffd6af99dbc0eaad68cb6b6ef6489cca7f63a0040935d70324425",
+      "profiles/myron-os4060/scripts/native.js": "fd45b75badc347de37cfbeaace1d9a2d02a145924a6e45ca84ac914d1b2f8387",
+      "profiles/pandora/scripts/native.js": "25d829a8b1a4301bfb3e826737f9d8874e806313ace1e50906e5862bc4c0bb50",
+      "profiles/pandora-os4020/scripts/native.js": "cb6c9d389bfdba15a974a48a1ab9ab410682f166071b7afa3cdf5cd6dd94601f",
+      "profiles/pandora-os4050/scripts/native.js": "3eee304ebf42c586c0dfe6ff16f265d38dcb818a41131464f30c942cfe11b5be",
+      "profiles/pandora-os4060/scripts/native.js": "fe9b1466fadb6660be239f2b06fa9d456842970351189658608c06c956fd0e1b",
+      "profiles/popsicle/scripts/native.js": "9ecfac759547496238400b7476e8b4a22a6c225fefe69bfca7de226895305c9e",
+      "profiles/popsicle-os4020/scripts/native.js": "05deab96d23f7e4d5fcddf12cdacb15dacc8d974c3a6cedec5f92c6cc0c30670",
+      "profiles/popsicle-os4050/scripts/native.js": "c6a417c912d1347c3c897714168192465936c86e496a99195d43fb46e0445472",
+      "profiles/popsicle-os4060/scripts/native.js": "0744eeab6fd7ada128a8bd020b29967110c1a672074d8910856e4bd546f43a54",
+      "profiles/pudding/scripts/native.js": "43bda3a225477d4f8d4940fad803f4ec9ca7544b83a2a1c0f8b766a410943a54",
+      "profiles/pudding-os4020/scripts/native.js": "b2861fa8092cc8c3d9b3c6b532e12f02573d28046da2b332ceace666509c37fb",
+      "profiles/pudding-os4040/scripts/native.js": "6e1fe6fcc5d754056529c80e6f33a4ed0d28cf925b6cb88d1d1fba66f0435dab",
+      "profiles/pudding-os4050/scripts/native.js": "6c46a3b91de7dca8f420942fe22c2feec7cae10d838f25ff03287c6728a5f80b",
+      "profiles/pudding-os4060/scripts/native.js": "48bb2607e790b1ac995d4e5e6ed62db14213e8500207653a63059045e97fd8c1",
+      "scripts/native.js": "b9f6d070f179ece355a7606a21294e4e5d90b934cc66bcc5bf74bd55e6c82cd4"
+    },
+    "targetDeviceVerified": false
+  },
+  {
+    "name": "camera-first-frame-430",
+    "versionCode": 430,
+    "baseCandidateTreeSHA256": "1ccf21644ff16ac4e8fd729d5a82815a6af7be66fe81bb6b1592af4975a54c4f",
+    "appSourceTreeSHA256": "ea02576880afab2fb000c493c35e700fd2f002cf995b71d07963c342afac756a",
+    "appChanges": [],
+    "patches": {
+      "README.md": "d095cd868d5a021ff67e9283144f112ad5a7c59e95dde1e126b5ebb5056f507c",
+      "profiles/myron-os4040/scripts/native.js": "c8095b7250191263e3879dca14034a09e94bea5614aef5d4fce6c79832858c32",
+      "profiles/myron-os4050/scripts/native.js": "456eb7878988c60a3d02b13845e8032d6ebd717691b0ae89fe43294222b42b8d",
+      "profiles/myron-os4060/scripts/native.js": "0865d7ad2a92a8ec4bc7344cf5e690e7924cd6b2f6517121e8f80cc7d0678c7a",
+      "profiles/pandora/scripts/native.js": "006e7c81d4814809f459aa7484706c0c64368c2fcd22683fadafc866fc52a5a6",
+      "profiles/pandora-os4020/scripts/native.js": "0d214ba228d3f1a72aaeea3528a0c922975be5c6dd982d00df117ad399847248",
+      "profiles/pandora-os4050/scripts/native.js": "e2fd6c501ab445e54c7c616cc186beeb49f70dbf3000ce8f524633d4ccc7f781",
+      "profiles/pandora-os4060/scripts/native.js": "3385283754fe1c8ff83850b2d9245da728f1629b1828c51bfa1e6f86c24740c7",
+      "profiles/popsicle/scripts/native.js": "4bf1fb127418af3f9fef82021231f7fd95c3f491796a76aaf7f14523134dd093",
+      "profiles/popsicle-os4020/scripts/native.js": "896b804e8530b60847a02a86a8539211d02c6406b61298ccef8b52c58b09c42b",
+      "profiles/popsicle-os4050/scripts/native.js": "eccd42b96fc7f69d799c35c152a534d70a2c0657aa3f18ea401a7f99936aff35",
+      "profiles/popsicle-os4060/scripts/native.js": "69aca949100d8dfd25d4438e4fbe42f29ab394f28687c8af3c5097b12c97be19",
+      "profiles/pudding/scripts/native.js": "507af8f4d3db98d442a8c981a319fe46a201943be0a819dbbfcebb8f61298c77",
+      "profiles/pudding-os4020/scripts/native.js": "9549262db85237bdb37bd6090133b7911731a235789b334e94ea9fee65d735be",
+      "profiles/pudding-os4040/scripts/native.js": "a994a87147530d2260e461092f513a4cddb661aa1e5e64539c38196ac1248745",
+      "profiles/pudding-os4050/scripts/native.js": "44fedebe37a5555cb102096bdb94cec875670afecc45696a2e01139a6d7a174e",
+      "profiles/pudding-os4060/scripts/native.js": "72533959c480d631da9c615f0ee5afc282ae3e0f68f0377523a4d72185fdcfff",
+      "scripts/native.js": "2e5899238f73629f1004183256c2db75e192ddf364de56c5696c3083eef70d3b"
+    },
+    "targetDeviceVerified": false
+  },
+  {
+    "name": "camera-no-activation-431",
+    "versionCode": 431,
+    "baseCandidateTreeSHA256": "021b0f4d0ade54e6cdc73d5540ffc3e61ce0c599bda186b3c649491b9df33131",
+    "appSourceTreeSHA256": "2181fb3e0916912ef2943e3cde702a915e3e928766303501ca850acbb2d855b1",
+    "appChanges": [
+      "GalleryMomentEntry.java",
+      "LeicaFlavor.java",
+      "MomentActivation.java",
+      "MomentLicense.java",
+      "MomentTrial.java",
+      "local_only_variant.py"
+    ],
+    "patches": {
+      "README.md": "a5cfc9590660dd9d1b5a01dcd9c41422bfc808c40284fa8d3b72e135454f3fc0"
+    },
+    "targetDeviceVerified": false
+  },
+  {
+    "name": "enhancement-color-432",
+    "versionCode": 432,
+    "baseCandidateTreeSHA256": "7e209dbfb38030a29dc47334a9e37c51131619d76d3624f2e852179c4cdcaf79",
+    "appSourceTreeSHA256": "dea2298df30b37009c8a2f379dc3f9a61f3f6bba37ebb165aca9ec37bb729aab",
+    "appChanges": [
+      "M9NeutralCorrection.java",
+      "M9NeutralPostprocess.java"
+    ],
+    "patches": {
+      "README.md": "45c2ad60062066d1fc6c94699aaf28a019853481944cd2220ed0fe088169efe2"
+    },
+    "targetDeviceVerified": false
+  },
+  {
+    "name": "style-resource-recovery-434",
+    "versionCode": 434,
+    "baseCandidateTreeSHA256": "2965fe152f701c733c56439b0dedb1b3d83b90d807c60e062b50f5ba871a8746",
+    "appSourceTreeSHA256": "07a65742eb1bf36187ff59ba70391246217fa0006c7a4ab876b8b00feff5aef5",
+    "appChanges": [
+      "M10RLegendStylePanel.java",
+      "M10RPickerOpenRequests.java",
+      "M10RResourceArchiveBootstrap.java",
+      "M10RResourceCarrier.java"
+    ],
+    "patches": {
+      "README.md": "284efbeb869f97b8b395235075cbb52475bb39a315c7bccb85ccc98c4c483349"
+    },
+    "targetDeviceVerified": false
+  },
+  {
+    "name": "telephoto-color-436",
+    "versionCode": 436,
+    "baseCandidateTreeSHA256": "5d3734a78c70ed6884789d325e81ca470b0fb6ba14672b5ece595bf9b3e46a5d",
+    "appSourceTreeSHA256": "d8c3b789a6ff86f68a52f937e80886a6abf011d8d365bdeb7cbb7870b1b548da",
+    "appChanges": [
+      "M9NeutralCorrection.java",
+      "M9NeutralPostprocess.java"
+    ],
+    "patches": {
+      "README.md": "484859c58a714af75ac5ac3e2cb095b5fa442f9de1a4a886f0648e11307919d9"
+    },
+    "targetDeviceVerified": false
+  },
+  {
+    "name": "color-video-diagnostics-437",
+    "versionCode": 437,
+    "baseCandidateTreeSHA256": "b48432993a1feb60a3ab610d6af34a4ae34590fa0dbbcf3a675673976d97648f",
+    "appSourceTreeSHA256": "d730c5924d239c6d9743c9973e1e19df7c691626ebaa488cb6290aa29eee15d8",
+    "appChanges": [
+      "LeicaFlavor.java"
+    ],
+    "patches": {
+      "README.md": "e00a224d30aa82350a593f4e80dcc548ef53234aac7fa8ca087677f51151b8b4",
+      "diagnostics.sh": "16b695333425d984de69dfade08dd801f18b6ecf7b904cba248471dd32cfb007",
+      "platform.sh": "bd18052f7afdaf0f9f5da6f9477336184d314fac5983b9129941a7b011dbc14b",
+      "profiles/pudding-os4060/payload-extra.tar": "43508bcf85155740507b14e4f1d7a4702e8be2c7f8fd7ec5aa558b4feb0081e5",
+      "profiles/pudding-os4060/profile.json": "a707e43d131b5b739e5bca4ae42695d165911d2f9abcde37729a1e16c09d71ca"
+    },
+    "pudding4060TeleAwbExperiment": {
+      "label": "module22/mode4/feature7",
+      "donor": "original main preference e72b6d1f083b4a2ec71c0e8847a97f7c6c12e2bbdbf0fa602fe31247d6f86ff0",
+      "status": "offline candidate; selector and imaging not proven"
+    },
+    "targetDeviceVerified": false
+  }
+]

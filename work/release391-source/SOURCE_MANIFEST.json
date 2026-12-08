@@ -1,0 +1,46 @@
+[
+  {
+    "path": "build-recipes/build_candidate391.py",
+    "sha256": "aaf6f0b76962ea94f9884bef6dc457dcbe1e381505fe72be168cbef05cd139ce"
+  },
+  {
+    "path": "build-recipes/stage391.py",
+    "sha256": "34af67820d3fe57f5b0d151caa212236e6c9505adfb3d7c86a86234cd12ff2c6"
+  },
+  {
+    "path": "build-recipes/package391.py",
+    "sha256": "5c7a8c0d872d40bb41106bce9e2427dd75b4100aca69dd74f9c0f824c78750b5"
+  },
+  {
+    "path": "tests/test_native_adapter.js",
+    "sha256": "805f9535ad4214f706306787af9020895b9c11ac57ff7a68c1740e631d1ac4e4"
+  },
+  {
+    "path": "receipts/native-receipt391.json",
+    "sha256": "e27d570fbcb5f60a91acf702b78a79383cf3cc03b77ecc5366ec293193bd5721"
+  },
+  {
+    "path": "receipts/apk-candidate-receipt-391.json",
+    "sha256": "34b9b3878f2a34f5cfeb46d6ccf78a0848e8bf11f56424ed19d49e49d25df6ae"
+  },
+  {
+    "path": "receipts/module-receipt391.json",
+    "sha256": "d274d98f5b66ed496c6de08867de810973ae55902a0109a802596c7a305f3c77"
+  },
+  {
+    "path": "module-source/profiles/popsicle-os4060/scripts/native.js",
+    "sha256": "8a113abda431f003e558b120dca0a14b9877c533c08157a6ad2ff046c9e5c665"
+  },
+  {
+    "path": "module-source/profiles/pudding-os4060/scripts/native.js",
+    "sha256": "566007c0510418ab6afc752fefd67b006cde4eadc4911ceba2b0238eed9204d7"
+  },
+  {
+    "path": "module-source/profiles/myron-os4060/scripts/native.js",
+    "sha256": "cd405bef3e4b22ba364e27cd97d9d67359f56fd24df956245cc4bce885a9de36"
+  },
+  {
+    "path": "receipts/package-receipt391.json",
+    "sha256": "ca3b9f0482be9205b60b4f325fe80ca745df6b85cf066f77a477da60aa25da1a"
+  }
+]

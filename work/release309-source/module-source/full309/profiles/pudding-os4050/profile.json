@@ -1,0 +1,29 @@
+{
+  "device": "pudding-os4050",
+  "experimental": true,
+  "deviceTested": false,
+  "identity": "exact OS4.0.5.0 core ELF SHA256 + complete stock-native/config manifests",
+  "manualProColorCalibrationCopied": false,
+  "m9MainGainFactors": {
+    "red": 0.95,
+    "blue": 1.1
+  },
+  "inheritedProfile": "pudding-os4040",
+  "newFirmware": "OS4.0.5.0",
+  "candidate": true,
+  "runtimeTested": false,
+  "sourceFirmware": "nezha OS4.0.0.28 source payload/strategy",
+  "sourceStrategy": "Nezha OS4.0.0.28 M3/M9; shared experimental M9 WB/main-AE compensation; per-device hardware calibration retained",
+  "calibration": "304 all-device offline experiment: M9 main AWB R0.95/B1.10 and main AE -0.55 EV; M9 tele AWB R0.95/B1.05; tele AE null (original AEC unchanged); CFA unchanged; device/runtime/image not verified.",
+  "runtimeVerified": false,
+  "imageVerified": false,
+  "manualColorCalibration": true,
+  "m9TeleGainFactors": {
+    "red": 0.95,
+    "blue": 1.05
+  },
+  "m9NominalAEStops": {
+    "main": -0.55,
+    "tele": null
+  }
+}

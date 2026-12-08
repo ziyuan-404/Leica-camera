@@ -1,0 +1,23 @@
+{
+  "device": "popsicle-os4050",
+  "experimental": true,
+  "deviceTested": false,
+  "identity": "exact OS4.0.5.0 core ELF SHA256 + complete stock-native/config manifests",
+  "manualProColorCalibrationCopied": false,
+  "m9MainGainFactors": null,
+  "inheritedProfile": "popsicle-os4020",
+  "newFirmware": "OS4.0.5.0",
+  "candidate": true,
+  "runtimeTested": false,
+  "sourceFirmware": "nezha OS4.0.0.28 source payload/strategy",
+  "sourceStrategy": "Nezha OS4.0.0.28 M3/M9 strategy; 304 shared M9 AWB curves rolled back in 317 and absent; shared experimental main AEC retained; per-device hardware calibration retained",
+  "calibration": "304 shared M9 AWB curves (main R0.95/B1.10; tele R0.95/B1.05) were rolled back in 317 and remain absent; base/hardware AWB calibration is unchanged. Nominal main AEC -0.55 EV remains an unverified shared experiment; tele AEC remains original (nominal compensation null); CFA unchanged; device/runtime/image not verified.",
+  "runtimeVerified": false,
+  "imageVerified": false,
+  "manualColorCalibration": true,
+  "m9TeleGainFactors": null,
+  "m9NominalAEStops": {
+    "main": -0.55,
+    "tele": null
+  }
+}

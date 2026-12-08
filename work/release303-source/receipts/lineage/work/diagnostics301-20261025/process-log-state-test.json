@@ -1,0 +1,8 @@
+{
+  "status": "PASS_HOST_MOCK_ONLY",
+  "providerRestartPreviousLogRetained": true,
+  "bootChangeClearsOldPID": true,
+  "invalidPIDRejected": true,
+  "cameraAppPIDSelected": true,
+  "phoneAccessed": false
+}

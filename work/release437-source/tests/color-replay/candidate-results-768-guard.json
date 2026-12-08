@@ -1,0 +1,936 @@
+{
+  "pudding-17-20261113-tele-measured": {
+    "description": "17, tele, 0.431 pre-432 correction, user feedback",
+    "baseline": "samples=22905 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\napplied=false correctedPixels=0",
+    "candidate": "samples=22905 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=3 alignment=0.9610403634003708 shift=0,0 tone=false\napplied=true correctedPixels=0 teleCorrected=259837",
+    "changedPixels": 259221,
+    "maxChannelChange": 0.0275,
+    "meanAbsRgbChange": 0.00281,
+    "groups": {
+      "0-20": {
+        "n": 95348,
+        "median_abs_before_deg": 3.64,
+        "median_abs_after_deg": 3.41,
+        "improved_gt2_fraction": 0.0366,
+        "worsened_gt2_fraction": 0.0005
+      },
+      "20-40": {
+        "n": 188215,
+        "median_abs_before_deg": 13.15,
+        "median_abs_after_deg": 8.86,
+        "improved_gt2_fraction": 0.7695,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 2,
+        "median_abs_before_deg": 23.36,
+        "median_abs_after_deg": 21.11,
+        "improved_gt2_fraction": 0.5,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 3224,
+        "median_abs_before_deg": 3.83,
+        "median_abs_after_deg": 3.83,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 16080,
+        "median_abs_before_deg": 5.0,
+        "median_abs_after_deg": 5.0,
+        "improved_gt2_fraction": 0.0019,
+        "worsened_gt2_fraction": 0.0001
+      }
+    }
+  },
+  "pandora-17pro-20261107-tele-before-measured": {
+    "description": "17 Pro, tele, 0.415 original enhanced; log shows no neutral pass",
+    "baseline": "samples=5028 tiles=35 activeBins=4 warm=false warmBins=0 localTiles=0 red=[-0.25, -0.25, -0.25, -0.20988857638527708, -0.20988857638527708, -0.20988857638527708] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\napplied=true correctedPixels=772145",
+    "candidate": "samples=5028 tiles=35 activeBins=4 warm=false warmBins=0 localTiles=0 red=[-0.25, -0.25, -0.25, -0.20988857638527708, -0.20988857638527708, -0.20988857638527708] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=1 alignment=0.9506968831318567 shift=0,0 tone=false\napplied=true correctedPixels=965284 teleCorrected=342027",
+    "changedPixels": 341670,
+    "maxChannelChange": 0.0314,
+    "meanAbsRgbChange": 0.00354,
+    "groups": {
+      "0-20": {
+        "n": 41373,
+        "median_abs_before_deg": 6.43,
+        "median_abs_after_deg": 6.43,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 55315,
+        "median_abs_before_deg": 2.73,
+        "median_abs_after_deg": 2.73,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 123681,
+        "median_abs_before_deg": 7.34,
+        "median_abs_after_deg": 7.34,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 690,
+        "median_abs_before_deg": 11.48,
+        "median_abs_after_deg": 11.48,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 375537,
+        "median_abs_before_deg": 2.64,
+        "median_abs_after_deg": 2.5,
+        "improved_gt2_fraction": 0.0249,
+        "worsened_gt2_fraction": 0.006
+      },
+      "240-360": {
+        "n": 4878,
+        "median_abs_before_deg": 32.86,
+        "median_abs_after_deg": 32.86,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0002
+      }
+    }
+  },
+  "pandora-17pro-20261107-tele-before-legacy": {
+    "description": "17 Pro, tele, 0.415 original enhanced; log shows no neutral pass",
+    "baseline": "samples=5028 tiles=35 activeBins=4 warm=false warmBins=0 localTiles=582 red=[-0.29363250323241186, -0.282862786015832, -0.2507113646997294, -0.20988857638527708, -0.20988857638527708, -0.20988857638527708] blue=[0.027398974188114347, 0.05480823649499503, 0.04893503921495889, 0.0372731933535305, 0.0372731933535305, 0.0372731933535305]\napplied=true correctedPixels=772023",
+    "candidate": "samples=5028 tiles=35 activeBins=4 warm=false warmBins=0 localTiles=582 red=[-0.29363250323241186, -0.282862786015832, -0.2507113646997294, -0.20988857638527708, -0.20988857638527708, -0.20988857638527708] blue=[0.027398974188114347, 0.05480823649499503, 0.04893503921495889, 0.0372731933535305, 0.0372731933535305, 0.0372731933535305] teleHueBins=4 alignment=0.9500902749748211 shift=0,0 tone=false\napplied=true correctedPixels=965138 teleCorrected=366965",
+    "changedPixels": 363743,
+    "maxChannelChange": 0.0392,
+    "meanAbsRgbChange": 0.004,
+    "groups": {
+      "0-20": {
+        "n": 40688,
+        "median_abs_before_deg": 5.13,
+        "median_abs_after_deg": 4.96,
+        "improved_gt2_fraction": 0.0433,
+        "worsened_gt2_fraction": 0.0065
+      },
+      "20-40": {
+        "n": 55323,
+        "median_abs_before_deg": 3.08,
+        "median_abs_after_deg": 2.82,
+        "improved_gt2_fraction": 0.0174,
+        "worsened_gt2_fraction": 0.001
+      },
+      "40-80": {
+        "n": 123881,
+        "median_abs_before_deg": 8.4,
+        "median_abs_after_deg": 8.4,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 714,
+        "median_abs_before_deg": 14.05,
+        "median_abs_after_deg": 14.05,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 418431,
+        "median_abs_before_deg": 3.39,
+        "median_abs_after_deg": 2.56,
+        "improved_gt2_fraction": 0.3528,
+        "worsened_gt2_fraction": 0.0639
+      },
+      "240-360": {
+        "n": 3763,
+        "median_abs_before_deg": 45.82,
+        "median_abs_after_deg": 44.73,
+        "improved_gt2_fraction": 0.067,
+        "worsened_gt2_fraction": 0.0037
+      }
+    }
+  },
+  "pandora-17pro-20261107-tele-after-measured": {
+    "description": "same source, 0.416 previously corrected",
+    "baseline": "samples=7234 tiles=36 activeBins=4 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.09665367448186435, 0.15762894420358314, 0.0950071178087537, 0.07966740273387132, 0.07966740273387132, 0.07966740273387132]\napplied=true correctedPixels=772142",
+    "candidate": "samples=7234 tiles=36 activeBins=4 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.09665367448186435, 0.15762894420358314, 0.0950071178087537, 0.07966740273387132, 0.07966740273387132, 0.07966740273387132] teleHueBins=3 alignment=0.9499587591706733 shift=0,0 tone=false\napplied=true correctedPixels=965263 teleCorrected=396232",
+    "changedPixels": 394174,
+    "maxChannelChange": 0.0196,
+    "meanAbsRgbChange": 0.00204,
+    "groups": {
+      "0-20": {
+        "n": 39823,
+        "median_abs_before_deg": 6.12,
+        "median_abs_after_deg": 6.15,
+        "improved_gt2_fraction": 0.0006,
+        "worsened_gt2_fraction": 0.0026
+      },
+      "20-40": {
+        "n": 54244,
+        "median_abs_before_deg": 2.37,
+        "median_abs_after_deg": 2.28,
+        "improved_gt2_fraction": 0.0021,
+        "worsened_gt2_fraction": 0.0011
+      },
+      "40-80": {
+        "n": 123226,
+        "median_abs_before_deg": 8.82,
+        "median_abs_after_deg": 8.42,
+        "improved_gt2_fraction": 0.0141,
+        "worsened_gt2_fraction": 0.0096
+      },
+      "80-160": {
+        "n": 704,
+        "median_abs_before_deg": 25.38,
+        "median_abs_after_deg": 25.38,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 428361,
+        "median_abs_before_deg": 5.67,
+        "median_abs_after_deg": 3.77,
+        "improved_gt2_fraction": 0.3201,
+        "worsened_gt2_fraction": 0.0259
+      },
+      "240-360": {
+        "n": 3897,
+        "median_abs_before_deg": 31.82,
+        "median_abs_after_deg": 31.82,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "pandora-17pro-20261107-tele-after-legacy": {
+    "description": "same source, 0.416 previously corrected",
+    "baseline": "samples=7234 tiles=36 activeBins=4 warm=true warmBins=4 localTiles=539 red=[0.028579854018560114, -0.03955745906846707, 0.034516981396915704, 0.06372330112522112, 0.06372330112522112, 0.06372330112522112] blue=[0.09665367448186435, 0.15762894420358314, 0.0950071178087537, 0.07966740273387132, 0.07966740273387132, 0.07966740273387132]\napplied=true correctedPixels=772142",
+    "candidate": "samples=7234 tiles=36 activeBins=4 warm=true warmBins=4 localTiles=539 red=[0.028579854018560114, -0.03955745906846707, 0.034516981396915704, 0.06372330112522112, 0.06372330112522112, 0.06372330112522112] blue=[0.09665367448186435, 0.15762894420358314, 0.0950071178087537, 0.07966740273387132, 0.07966740273387132, 0.07966740273387132] teleHueBins=5 alignment=0.9498123408095132 shift=0,0 tone=false\napplied=true correctedPixels=965263 teleCorrected=251400",
+    "changedPixels": 201288,
+    "maxChannelChange": 0.0235,
+    "meanAbsRgbChange": 0.00054,
+    "groups": {
+      "0-20": {
+        "n": 40489,
+        "median_abs_before_deg": 5.41,
+        "median_abs_after_deg": 5.28,
+        "improved_gt2_fraction": 0.0492,
+        "worsened_gt2_fraction": 0.0089
+      },
+      "20-40": {
+        "n": 55114,
+        "median_abs_before_deg": 3.78,
+        "median_abs_after_deg": 3.47,
+        "improved_gt2_fraction": 0.0555,
+        "worsened_gt2_fraction": 0.0014
+      },
+      "40-80": {
+        "n": 123882,
+        "median_abs_before_deg": 6.48,
+        "median_abs_after_deg": 6.37,
+        "improved_gt2_fraction": 0.0067,
+        "worsened_gt2_fraction": 0.0004
+      },
+      "80-160": {
+        "n": 717,
+        "median_abs_before_deg": 12.13,
+        "median_abs_after_deg": 11.27,
+        "improved_gt2_fraction": 0.0377,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 428734,
+        "median_abs_before_deg": 2.25,
+        "median_abs_after_deg": 2.22,
+        "improved_gt2_fraction": 0.038,
+        "worsened_gt2_fraction": 0.0007
+      },
+      "240-360": {
+        "n": 3757,
+        "median_abs_before_deg": 43.64,
+        "median_abs_after_deg": 43.64,
+        "improved_gt2_fraction": 0.0737,
+        "worsened_gt2_fraction": 0.0011
+      }
+    }
+  },
+  "pandora-17pro-20261024-tele-measured": {
+    "description": "17 Pro tele, 0.285 neutral reference insufficient: unchanged",
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=8 alignment=0.9793592573512848 shift=0,0 tone=false\napplied=true correctedPixels=0 teleCorrected=339601",
+    "changedPixels": 339594,
+    "maxChannelChange": 0.0275,
+    "meanAbsRgbChange": 0.00289,
+    "groups": {
+      "0-20": {
+        "n": 19690,
+        "median_abs_before_deg": 3.77,
+        "median_abs_after_deg": 3.75,
+        "improved_gt2_fraction": 0.011,
+        "worsened_gt2_fraction": 0.0003
+      },
+      "20-40": {
+        "n": 39879,
+        "median_abs_before_deg": 7.23,
+        "median_abs_after_deg": 5.89,
+        "improved_gt2_fraction": 0.2388,
+        "worsened_gt2_fraction": 0.0014
+      },
+      "40-80": {
+        "n": 214745,
+        "median_abs_before_deg": 19.38,
+        "median_abs_after_deg": 12.25,
+        "improved_gt2_fraction": 0.6133,
+        "worsened_gt2_fraction": 0.0517
+      },
+      "80-160": {
+        "n": 54913,
+        "median_abs_before_deg": 6.42,
+        "median_abs_after_deg": 5.34,
+        "improved_gt2_fraction": 0.2864,
+        "worsened_gt2_fraction": 0.0101
+      },
+      "160-240": {
+        "n": 92971,
+        "median_abs_before_deg": 4.39,
+        "median_abs_after_deg": 4.39,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 26025,
+        "median_abs_before_deg": 7.45,
+        "median_abs_after_deg": 6.24,
+        "improved_gt2_fraction": 0.3292,
+        "worsened_gt2_fraction": 0.057
+      }
+    }
+  },
+  "pandora-17pro-20261024-tele-legacy": {
+    "description": "17 Pro tele, 0.285 neutral reference insufficient: unchanged",
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=8 alignment=0.9793592573512848 shift=0,0 tone=false\napplied=true correctedPixels=0 teleCorrected=339601",
+    "changedPixels": 339594,
+    "maxChannelChange": 0.0275,
+    "meanAbsRgbChange": 0.00289,
+    "groups": {
+      "0-20": {
+        "n": 19690,
+        "median_abs_before_deg": 3.77,
+        "median_abs_after_deg": 3.75,
+        "improved_gt2_fraction": 0.011,
+        "worsened_gt2_fraction": 0.0003
+      },
+      "20-40": {
+        "n": 39879,
+        "median_abs_before_deg": 7.23,
+        "median_abs_after_deg": 5.89,
+        "improved_gt2_fraction": 0.2388,
+        "worsened_gt2_fraction": 0.0014
+      },
+      "40-80": {
+        "n": 214745,
+        "median_abs_before_deg": 19.38,
+        "median_abs_after_deg": 12.25,
+        "improved_gt2_fraction": 0.6133,
+        "worsened_gt2_fraction": 0.0517
+      },
+      "80-160": {
+        "n": 54913,
+        "median_abs_before_deg": 6.42,
+        "median_abs_after_deg": 5.34,
+        "improved_gt2_fraction": 0.2864,
+        "worsened_gt2_fraction": 0.0101
+      },
+      "160-240": {
+        "n": 92971,
+        "median_abs_before_deg": 4.39,
+        "median_abs_after_deg": 4.39,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 26025,
+        "median_abs_before_deg": 7.45,
+        "median_abs_after_deg": 6.24,
+        "improved_gt2_fraction": 0.3292,
+        "worsened_gt2_fraction": 0.057
+      }
+    }
+  },
+  "pandora-17pro-20261023-tele-measured": {
+    "description": "17 Pro tele, 0.284 neutral hook skipped",
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=7 alignment=0.9828218315142505 shift=0,0 tone=false\napplied=true correctedPixels=0 teleCorrected=343032",
+    "changedPixels": 341707,
+    "maxChannelChange": 0.0275,
+    "meanAbsRgbChange": 0.00273,
+    "groups": {
+      "0-20": {
+        "n": 19862,
+        "median_abs_before_deg": 3.14,
+        "median_abs_after_deg": 3.14,
+        "improved_gt2_fraction": 0.0099,
+        "worsened_gt2_fraction": 0.0002
+      },
+      "20-40": {
+        "n": 39442,
+        "median_abs_before_deg": 7.3,
+        "median_abs_after_deg": 5.89,
+        "improved_gt2_fraction": 0.2577,
+        "worsened_gt2_fraction": 0.0018
+      },
+      "40-80": {
+        "n": 222477,
+        "median_abs_before_deg": 17.6,
+        "median_abs_after_deg": 11.47,
+        "improved_gt2_fraction": 0.6055,
+        "worsened_gt2_fraction": 0.0401
+      },
+      "80-160": {
+        "n": 63504,
+        "median_abs_before_deg": 6.67,
+        "median_abs_after_deg": 5.73,
+        "improved_gt2_fraction": 0.2422,
+        "worsened_gt2_fraction": 0.0255
+      },
+      "160-240": {
+        "n": 81378,
+        "median_abs_before_deg": 4.17,
+        "median_abs_after_deg": 4.17,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 30031,
+        "median_abs_before_deg": 7.62,
+        "median_abs_after_deg": 6.25,
+        "improved_gt2_fraction": 0.4346,
+        "worsened_gt2_fraction": 0.0762
+      }
+    }
+  },
+  "pandora-17pro-20261023-tele-legacy": {
+    "description": "17 Pro tele, 0.284 neutral hook skipped",
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=7 alignment=0.9828218315142505 shift=0,0 tone=false\napplied=true correctedPixels=0 teleCorrected=343032",
+    "changedPixels": 341707,
+    "maxChannelChange": 0.0275,
+    "meanAbsRgbChange": 0.00273,
+    "groups": {
+      "0-20": {
+        "n": 19862,
+        "median_abs_before_deg": 3.14,
+        "median_abs_after_deg": 3.14,
+        "improved_gt2_fraction": 0.0099,
+        "worsened_gt2_fraction": 0.0002
+      },
+      "20-40": {
+        "n": 39442,
+        "median_abs_before_deg": 7.3,
+        "median_abs_after_deg": 5.89,
+        "improved_gt2_fraction": 0.2577,
+        "worsened_gt2_fraction": 0.0018
+      },
+      "40-80": {
+        "n": 222477,
+        "median_abs_before_deg": 17.6,
+        "median_abs_after_deg": 11.47,
+        "improved_gt2_fraction": 0.6055,
+        "worsened_gt2_fraction": 0.0401
+      },
+      "80-160": {
+        "n": 63504,
+        "median_abs_before_deg": 6.67,
+        "median_abs_after_deg": 5.73,
+        "improved_gt2_fraction": 0.2422,
+        "worsened_gt2_fraction": 0.0255
+      },
+      "160-240": {
+        "n": 81378,
+        "median_abs_before_deg": 4.17,
+        "median_abs_after_deg": 4.17,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 30031,
+        "median_abs_before_deg": 7.62,
+        "median_abs_after_deg": 6.25,
+        "improved_gt2_fraction": 0.4346,
+        "worsened_gt2_fraction": 0.0762
+      }
+    }
+  },
+  "pandora-17pro-20261022-tele-measured": {
+    "description": "17 Pro tele 0.258 previously corrected",
+    "baseline": "samples=63702 tiles=61 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\napplied=false correctedPixels=0",
+    "candidate": "samples=63702 tiles=61 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=5 alignment=0.9738474981599278 shift=0,0 tone=false\napplied=true correctedPixels=0 teleCorrected=199457",
+    "changedPixels": 196231,
+    "maxChannelChange": 0.0353,
+    "meanAbsRgbChange": 0.00226,
+    "groups": {
+      "0-20": {
+        "n": 7774,
+        "median_abs_before_deg": 6.02,
+        "median_abs_after_deg": 5.71,
+        "improved_gt2_fraction": 0.0244,
+        "worsened_gt2_fraction": 0.0013
+      },
+      "20-40": {
+        "n": 23671,
+        "median_abs_before_deg": 4.0,
+        "median_abs_after_deg": 3.88,
+        "improved_gt2_fraction": 0.0278,
+        "worsened_gt2_fraction": 0.0004
+      },
+      "40-80": {
+        "n": 7117,
+        "median_abs_before_deg": 6.23,
+        "median_abs_after_deg": 5.14,
+        "improved_gt2_fraction": 0.0008,
+        "worsened_gt2_fraction": 0.0003
+      },
+      "80-160": {
+        "n": 124,
+        "median_abs_before_deg": 14.81,
+        "median_abs_after_deg": 13.71,
+        "improved_gt2_fraction": 0.0323,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 8197,
+        "median_abs_before_deg": 4.94,
+        "median_abs_after_deg": 4.94,
+        "improved_gt2_fraction": 0.014,
+        "worsened_gt2_fraction": 0.0135
+      },
+      "240-360": {
+        "n": 870,
+        "median_abs_before_deg": 9.6,
+        "median_abs_after_deg": 7.97,
+        "improved_gt2_fraction": 0.2299,
+        "worsened_gt2_fraction": 0.0046
+      }
+    }
+  },
+  "pandora-17pro-20261022-tele-legacy": {
+    "description": "17 Pro tele 0.258 previously corrected",
+    "baseline": "samples=63702 tiles=61 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\napplied=true correctedPixels=0",
+    "candidate": "samples=63702 tiles=61 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=7 alignment=0.9735421069571505 shift=0,0 tone=false\napplied=true correctedPixels=0 teleCorrected=273663",
+    "changedPixels": 273490,
+    "maxChannelChange": 0.0353,
+    "meanAbsRgbChange": 0.00336,
+    "groups": {
+      "0-20": {
+        "n": 7780,
+        "median_abs_before_deg": 3.87,
+        "median_abs_after_deg": 4.0,
+        "improved_gt2_fraction": 0.0015,
+        "worsened_gt2_fraction": 0.0012
+      },
+      "20-40": {
+        "n": 23675,
+        "median_abs_before_deg": 3.17,
+        "median_abs_after_deg": 3.15,
+        "improved_gt2_fraction": 0.0034,
+        "worsened_gt2_fraction": 0.0027
+      },
+      "40-80": {
+        "n": 7193,
+        "median_abs_before_deg": 3.03,
+        "median_abs_after_deg": 3.03,
+        "improved_gt2_fraction": 0.0039,
+        "worsened_gt2_fraction": 0.0132
+      },
+      "80-160": {
+        "n": 124,
+        "median_abs_before_deg": 11.6,
+        "median_abs_after_deg": 11.6,
+        "improved_gt2_fraction": 0.1129,
+        "worsened_gt2_fraction": 0.0081
+      },
+      "160-240": {
+        "n": 8197,
+        "median_abs_before_deg": 10.42,
+        "median_abs_after_deg": 10.4,
+        "improved_gt2_fraction": 0.0173,
+        "worsened_gt2_fraction": 0.0009
+      },
+      "240-360": {
+        "n": 870,
+        "median_abs_before_deg": 4.83,
+        "median_abs_after_deg": 5.19,
+        "improved_gt2_fraction": 0.0184,
+        "worsened_gt2_fraction": 0.0103
+      }
+    }
+  },
+  "pandora-17pro-20261022-main49-measured": {
+    "description": "17 Pro physical main 4.9x; non-tele negative",
+    "baseline": "samples=59904 tiles=60 activeBins=6 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.1863400823380053, 0.13545854681510583, 0.10110334645772806, 0.07000147725643581, 0.03373001037669306, 0.01770595846920467]\napplied=true correctedPixels=747265",
+    "candidate": "samples=59904 tiles=60 activeBins=6 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.1863400823380053, 0.13545854681510583, 0.10110334645772806, 0.07000147725643581, 0.03373001037669306, 0.01770595846920467] teleHueBins=0 alignment=0.0 shift=0,0 tone=false\napplied=true correctedPixels=747265 teleCorrected=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 5939,
+        "median_abs_before_deg": 1.89,
+        "median_abs_after_deg": 1.89,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 10083,
+        "median_abs_before_deg": 3.14,
+        "median_abs_after_deg": 3.14,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 20358,
+        "median_abs_before_deg": 3.13,
+        "median_abs_after_deg": 3.13,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 14845,
+        "median_abs_before_deg": 4.34,
+        "median_abs_after_deg": 4.34,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 9001,
+        "median_abs_before_deg": 9.2,
+        "median_abs_after_deg": 9.2,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 43,
+        "median_abs_before_deg": 30.0,
+        "median_abs_after_deg": 30.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "pandora-17pro-20261022-main49-legacy": {
+    "description": "17 Pro physical main 4.9x; non-tele negative",
+    "baseline": "samples=59904 tiles=60 activeBins=3 warm=true warmBins=3 localTiles=168 red=[0.0, 0.0, 0.048651669605122266, 0.0350587855874821, 0.020638342262331008, 0.0] blue=[0.0, 0.0, 0.10110334645772806, 0.07000147725643581, 0.03373001037669306, 0.0]\napplied=true correctedPixels=625405",
+    "candidate": "samples=59904 tiles=60 activeBins=3 warm=true warmBins=3 localTiles=168 red=[0.0, 0.0, 0.048651669605122266, 0.0350587855874821, 0.020638342262331008, 0.0] blue=[0.0, 0.0, 0.10110334645772806, 0.07000147725643581, 0.03373001037669306, 0.0] teleHueBins=0 alignment=0.0 shift=0,0 tone=false\napplied=true correctedPixels=625405 teleCorrected=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 5945,
+        "median_abs_before_deg": 1.99,
+        "median_abs_after_deg": 1.99,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 10097,
+        "median_abs_before_deg": 3.8,
+        "median_abs_after_deg": 3.8,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 20402,
+        "median_abs_before_deg": 4.47,
+        "median_abs_after_deg": 4.47,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "80-160": {
+        "n": 14844,
+        "median_abs_before_deg": 7.22,
+        "median_abs_after_deg": 7.22,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 8948,
+        "median_abs_before_deg": 32.86,
+        "median_abs_after_deg": 32.86,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 43,
+        "median_abs_before_deg": 80.0,
+        "median_abs_after_deg": 80.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "pudding-17-20261017-tele-cfa-measured": {
+    "description": "17 tele old CFA error, purple, must not count as ordinary white-balance fix",
+    "baseline": "applied=false reason=insufficient neutral reference",
+    "candidate": "samples=0 tiles=0 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.8511115394248442 shift=0,0 tone=false\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 44504,
+        "median_abs_before_deg": 62.34,
+        "median_abs_after_deg": 62.34,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 16303,
+        "median_abs_before_deg": 82.75,
+        "median_abs_after_deg": 82.75,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 8,
+        "median_abs_before_deg": 95.07,
+        "median_abs_after_deg": 95.07,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 161928,
+        "median_abs_before_deg": 94.96,
+        "median_abs_after_deg": 94.96,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 64306,
+        "median_abs_before_deg": 43.09,
+        "median_abs_after_deg": 43.09,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "synthetic-identity": {
+    "baseline": "samples=22951 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\napplied=false correctedPixels=0",
+    "candidate": "samples=22951 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.0 shift=0,0 tone=true\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 96143,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 188343,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 2,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 3227,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 24743,
+        "median_abs_before_deg": 0.0,
+        "median_abs_after_deg": 0.0,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "synthetic-gamma1.2": {
+    "baseline": "samples=22951 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\napplied=false correctedPixels=0",
+    "candidate": "samples=22951 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.0 shift=0,0 tone=true\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 96143,
+        "median_abs_before_deg": 1.21,
+        "median_abs_after_deg": 1.21,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 188343,
+        "median_abs_before_deg": 0.89,
+        "median_abs_after_deg": 0.89,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 2,
+        "median_abs_before_deg": 0.61,
+        "median_abs_after_deg": 0.61,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 3227,
+        "median_abs_before_deg": 0.81,
+        "median_abs_after_deg": 0.81,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 24743,
+        "median_abs_before_deg": 1.41,
+        "median_abs_after_deg": 1.41,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "synthetic-exposure0.7": {
+    "baseline": "samples=22951 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\napplied=false correctedPixels=0",
+    "candidate": "samples=22951 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.0 shift=0,0 tone=true\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 96143,
+        "median_abs_before_deg": 0.49,
+        "median_abs_after_deg": 0.49,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 188343,
+        "median_abs_before_deg": 0.32,
+        "median_abs_after_deg": 0.32,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 2,
+        "median_abs_before_deg": 0.58,
+        "median_abs_after_deg": 0.58,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 3227,
+        "median_abs_before_deg": 0.91,
+        "median_abs_after_deg": 0.91,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 24743,
+        "median_abs_before_deg": 1.36,
+        "median_abs_after_deg": 1.36,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "synthetic-shift_x8": {
+    "baseline": "samples=22474 tiles=58 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\napplied=false correctedPixels=0",
+    "candidate": "samples=22474 tiles=58 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.06760119930739933 shift=-4,0 tone=false\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 92251,
+        "median_abs_before_deg": 1.69,
+        "median_abs_after_deg": 1.69,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 185760,
+        "median_abs_before_deg": 1.27,
+        "median_abs_after_deg": 1.27,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 2,
+        "median_abs_before_deg": 3.7,
+        "median_abs_after_deg": 3.7,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 3164,
+        "median_abs_before_deg": 2.89,
+        "median_abs_after_deg": 2.89,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 23911,
+        "median_abs_before_deg": 6.67,
+        "median_abs_after_deg": 6.67,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  },
+  "synthetic-shift_y8": {
+    "baseline": "samples=22387 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]\napplied=false correctedPixels=0",
+    "candidate": "samples=22387 tiles=59 activeBins=0 warm=false warmBins=0 localTiles=0 red=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] blue=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0] teleHueBins=0 alignment=0.2818669253725395 shift=0,-4 tone=false\napplied=false correctedPixels=0",
+    "changedPixels": 0,
+    "maxChannelChange": 0.0,
+    "meanAbsRgbChange": 0.0,
+    "groups": {
+      "0-20": {
+        "n": 91878,
+        "median_abs_before_deg": 1.54,
+        "median_abs_after_deg": 1.54,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "20-40": {
+        "n": 186699,
+        "median_abs_before_deg": 1.1,
+        "median_abs_after_deg": 1.1,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "40-80": {
+        "n": 2,
+        "median_abs_before_deg": 67.07,
+        "median_abs_after_deg": 67.07,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "160-240": {
+        "n": 3157,
+        "median_abs_before_deg": 3.06,
+        "median_abs_after_deg": 3.06,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      },
+      "240-360": {
+        "n": 24463,
+        "median_abs_before_deg": 5.09,
+        "median_abs_after_deg": 5.09,
+        "improved_gt2_fraction": 0.0,
+        "worsened_gt2_fraction": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "path": "app-src/M10RResourceArchiveBootstrap.java",
+    "sha256": "6451e5b3b97912316e7c21183b1521c44e41088af96b7c1e3b3e39447bfe74d8"
+  },
+  {
+    "path": "module-source/action.sh",
+    "sha256": "0bfc68474006f2a02564500af5a3eb73341cd0b580ae65e529499da79dffc95f"
+  },
+  {
+    "path": "build-recipes/build_candidate390.py",
+    "sha256": "2d8cdbe2cc4e28123038b08a35d042c9d76f4bcd08a5a7dfc04feaa74003a413"
+  },
+  {
+    "path": "build-recipes/stage390.py",
+    "sha256": "ac7190813139c6d674ebc44e5deb459d379a163d8af98f975ac8fa5daf55aa1a"
+  },
+  {
+    "path": "build-recipes/package390.py",
+    "sha256": "a8c53b2811abb81f03c42cd7acc4866db29c0ae14ef2400bdb18490ad43b792d"
+  },
+  {
+    "path": "tests/CameraOwnerHostTest.java",
+    "sha256": "cf047e204ed0610159f8f50e031bbd8982d9672a86f83923a09cd57fcd61d6ce"
+  },
+  {
+    "path": "tests/test_action_recovery.py",
+    "sha256": "ed1fd785d8239a2ff06ae0f5aa14cb05d745b9d7fb074da3f6600f549829f291"
+  },
+  {
+    "path": "receipts/apk-candidate-receipt-390.json",
+    "sha256": "27504ecb8f49c1237e7541d538acacd001cbecfd301fdc6ef821fbe0a0b27bef"
+  },
+  {
+    "path": "receipts/module-receipt390.json",
+    "sha256": "73e13955ec250e7657d128976caad58e5f9d588aedc4cbef65f959ec08ed8f05"
+  },
+  {
+    "path": "receipts/package-receipt390.json",
+    "sha256": "099c1262db7d18998895fdc390f441231fe1c9c3f492420972da5ca9b513f954"
+  }
+]

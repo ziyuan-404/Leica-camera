@@ -1,0 +1,10 @@
+{
+  "status": "PASS_HOST_ONLY",
+  "buildReceiptSHA256": "2192bde8cf406b673044be0dfa86352788926ed32b8e28264775d3227ba23394",
+  "sourceFreezeSHA256": "4a31140658ae2a730cb8f7586a70b7814b0e60dd452f7221686c874c572df75d",
+  "apkSHA256": "c3b0b740170a7eba215a9aed98fa275c24226bebf0b5742526b039a4eae7f0be",
+  "versionCode": 309,
+  "versionName": "0.309",
+  "phoneAccessed": false,
+  "deviceVerified": false
+}

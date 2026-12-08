@@ -1,0 +1,11 @@
+{
+  "status": "PASS_ISOLATED_FIX_REVIEW",
+  "diagnosisSummarySHA256": "c7b5a1baffbf61a443df1aee0bc0b3c1effe4240b6b51d03e7f4f8e4511fc295",
+  "fixReceiptSHA256": "3ddc8dce17d67858a0dcab71158b780be8fafeedd05bbc9788e9f1b896a1b197",
+  "testReceiptSHA256": "dc07325fb672c6588824c349a385b42073839c9946fc4e94c565987c269aeed8",
+  "changes": "spacedcoreID/scope/coverage.scriptSHA only",
+  "rawAlgorithmAndContractsUnchanged": true,
+  "runtimeVerified": false,
+  "phoneAccessed": false,
+  "newZipBuilt": false
+}

@@ -1,0 +1,8 @@
+{
+  "device": "pudding-os4020",
+  "experimental": true,
+  "deviceTested": false,
+  "identity": "actual ELF and configuration fingerprints",
+  "manualProColorCalibrationCopied": false,
+  "m9MainGainFactors": null
+}

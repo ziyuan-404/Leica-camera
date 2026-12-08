@@ -1,0 +1,828 @@
+{
+  "release": "Leica camera 0.248 / build248",
+  "source_only": true,
+  "source_zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.248-build248-KernelSU.zip",
+  "source_zip_sha256": "62e85741e9f4ff80005fc7f3a58e74927545b21e067f754fe0aa1eee92cdf215",
+  "app_source_dir": "/Volumes/d/18pm_camera/work/repair240-20261019/app-src248",
+  "app_source_freeze_sha256": "ee0f40626553df19151b844e252f8c264f7653f3605940d30ff095ead5446572",
+  "app_source_tree_sha256": "2f39182e2e29aab091264f4b6af7e8df9731113760cf301e7a1ee95f1d0f5f0b",
+  "app_original_file_count": 30,
+  "app_copied_source_file_count": 29,
+  "app_excluded_non_source_files": [
+    "branding/leica-camera-icon.png"
+  ],
+  "module_runtime_manifest_sha256": "e10c30856b8269ae66d0a21c7279a92fe81a390e8c4bbd15799f031dbd61d970",
+  "module_source_file_count": 132,
+  "excluded_runtime_file_count": 72,
+  "files": {
+    "app-src": [
+      {
+        "path": "CameraStartup.java",
+        "sha256": "63f3e495c5d36ee4d980f859d2f4c8e0dfb17f39781be0db188ca34487cdd8b3",
+        "source": "app-src248"
+      },
+      {
+        "path": "GalleryDiagnostics.java",
+        "sha256": "dbfeb78a3eea38b1af5015507ccdf0a7e546640e9a763782056c22c52fd9be60",
+        "source": "app-src248"
+      },
+      {
+        "path": "GalleryMomentEntry.java",
+        "sha256": "a2caeea5f37e4c028718f2e167852a251be811247cad90277a6f8c13d1a58d36",
+        "source": "app-src248"
+      },
+      {
+        "path": "LegacyEntry.java",
+        "sha256": "df45dae84677dfbb8c74126ef1e248b326bbaa9efd13276691eb467e19dfe902",
+        "source": "app-src248"
+      },
+      {
+        "path": "LeicaFlavor.java",
+        "sha256": "889668de39ddf603f88c1e99185efecdcd7625c6124c7567d88c3967cb897cb6",
+        "source": "app-src248"
+      },
+      {
+        "path": "ModernEntry.java",
+        "sha256": "ee40b2526eb9c5171fde0cb12cea3c40fd492788e9e9d0bf999be1e27f173e2f",
+        "source": "app-src248"
+      },
+      {
+        "path": "MomentActivation.java",
+        "sha256": "889c31d34013f61a898eaf43282461ae3e8b2d9f84e3478f9cdf18ff5d7841d6",
+        "source": "app-src248"
+      },
+      {
+        "path": "MomentLicense.java",
+        "sha256": "8ff7ae8ccea653046147394cad7e70038811835f3262c60b0f182043cca2a717",
+        "source": "app-src248"
+      },
+      {
+        "path": "MomentTrial.java",
+        "sha256": "0bab48278bccb4cec374a65b58762b1d2de3e9be540cdd49685b7f834176d3ef",
+        "source": "app-src248"
+      },
+      {
+        "path": "P.java",
+        "sha256": "aa74521b76100595a141ccf965be2fb1f7162e57c0ccfbedb218a3ef94bbbaa1",
+        "source": "app-src248"
+      },
+      {
+        "path": "RearMenu.java",
+        "sha256": "cd06f97f10b110b7a4064fc1b3daaa214e531ab232ea2fa3c8c3ae9c82f1efb6",
+        "source": "app-src248"
+      },
+      {
+        "path": "branding/generate.swift",
+        "sha256": "3d5fb98a53aadc21c81f049d743fcb5bac15ba947116b18e6d4e7ec65ccdc185",
+        "source": "app-src248"
+      },
+      {
+        "path": "branding/leica-camera-icon.svg",
+        "sha256": "2c730bda2b297746d119b83d92f2f5ac4c4c102f4ab767c7b6726da30fdb96da",
+        "source": "app-src248"
+      },
+      {
+        "path": "branding/res/drawable/leica_legacy.xml",
+        "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d",
+        "source": "app-src248"
+      },
+      {
+        "path": "branding/res/drawable/leica_mark.xml",
+        "sha256": "72c2d1e735ea01e516ae49becd9f2fc0325057bb912fd31883bc74523f77e853",
+        "source": "app-src248"
+      },
+      {
+        "path": "branding/res/mipmap-anydpi/ic_launcher.xml",
+        "sha256": "bbfae73d3bee3cebfdfb32a23c9fd26b4a5952ac4878d717efcbdc62ea5b850d",
+        "source": "app-src248"
+      },
+      {
+        "path": "branding/res/mipmap-anydpi-v26/ic_launcher.xml",
+        "sha256": "ed36ed0483295fedbda348ceb88e5fa35a35445a92860781386f85ad291e47d2",
+        "source": "app-src248"
+      },
+      {
+        "path": "branding/res/values/branding.xml",
+        "sha256": "f0e2523017e0be9447412c5f83a13f1a27188a9ee003af599b69f1fd6cd8354f",
+        "source": "app-src248"
+      },
+      {
+        "path": "compat/Bridge.java",
+        "sha256": "ab68606e4f6097527ddb97a44f4c48272f69c83c2ae56d1c31de606378d47863",
+        "source": "app-src248"
+      },
+      {
+        "path": "compat/HookBackend.java",
+        "sha256": "1895f10a9c57dc29a7899728480c2bc0eaec46fe321e10138e36901088fa31e0",
+        "source": "app-src248"
+      },
+      {
+        "path": "compat/IXposedHookLoadPackage.java",
+        "sha256": "1b9034b45352a726be65a29b94e5e80ce522e2fffafa8bac4368a38b6159fa84",
+        "source": "app-src248"
+      },
+      {
+        "path": "compat/LegacyBackend.java",
+        "sha256": "a58168f6f66cc87f4691ab0b368b99e4117ed74307dab156d689c39edf33d4ab",
+        "source": "app-src248"
+      },
+      {
+        "path": "compat/ModernBackend.java",
+        "sha256": "fc56a45d50b3ade4aa1dc6d3d2768c18e94c5e5e2cba8e2f832ff89815576711",
+        "source": "app-src248"
+      },
+      {
+        "path": "compat/XC_MethodHook.java",
+        "sha256": "67799f3212ba82ae57c9d8ed5e7217a5c3f185cb6ec7678af64f6fe3aa00c361",
+        "source": "app-src248"
+      },
+      {
+        "path": "compat/XC_MethodReplacement.java",
+        "sha256": "c8799542d809f6f5e62296f09de4bfb87dcbdcf7edff4467f3c22f80e7000964",
+        "source": "app-src248"
+      },
+      {
+        "path": "compat/XposedBridge.java",
+        "sha256": "b268af171f8a12969a62520f73f67d5bd3536129de83295f5ee0a7ff7ca35408",
+        "source": "app-src248"
+      },
+      {
+        "path": "compat/XposedHelpers.java",
+        "sha256": "3e179d16bbc5e47dd84afd8a23a2ea36569c775b7f390f64fd859dd920c39ba9",
+        "source": "app-src248"
+      },
+      {
+        "path": "compat/callbacks/XC_LoadPackage.java",
+        "sha256": "73d7202da7c909f16c958522ad96834596e13350010eca1fdda5828321b35b84",
+        "source": "app-src248"
+      },
+      {
+        "path": "local_only_variant.py",
+        "sha256": "7e08b02b0e86328a1853a564a03e6c87ec7958ee177a53c9c82bc8ea8886050b",
+        "source": "app-src248"
+      }
+    ],
+    "module-src": [
+      {
+        "path": "action.sh",
+        "sha256": "d75a25683243cfa3a24687819745e18544cc9256aaf5140209795bf0f79305d8",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "camera-install.sh",
+        "sha256": "4f3c55a05705c666b1ba95609f83e7d1cb2035c3e2f902b76e0a9e6708dda2d1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "customize.sh",
+        "sha256": "338807de0488e34f520db4711c580437a1936ec6ba5ac8fc7d17bcf59936e3b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "diagnostics.sh",
+        "sha256": "ad3ecd7b6c9c86f85fb022e15bfb051e01e9545257496c3e8e06306f5028f03f",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "editor-install.sh",
+        "sha256": "f8f80132dfddc41976d9074555b77bdfa23eeaf8c814562cbebb12879be395f4",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "harbo/harbo_sr_config.json",
+        "sha256": "a2be1f124b95c3af028f353d53557c669b64123e26eee828ef8b73de4a44e85f",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "module.prop",
+        "sha256": "d4afd0b5141149b9a8f2e8ed5e820c672d819f008434cca7663b720f85a1f800",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "platform.sh",
+        "sha256": "933581e83d98fae2ff836ae42b67a15af6670e7b51309e25a65051d9c85b22a8",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "post-fs-data.sh",
+        "sha256": "2f7b77217a4ae51eaecdec4c2b4098dc7ec0ab80f0664b065f055b1b95e98e92",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/cfa-coverage.json",
+        "sha256": "aa0a506e866a11f3538299fd7e80a9048f7f6804418359d109ea088a49a69c30",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/profile.json",
+        "sha256": "16a0492ddd100728ed154b130f564d15eefd6e9f6d9be72d651ad0c9fe99645a",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/aec-loader.js",
+        "sha256": "c0f26deaef323dc0e2e9cb89138f85b007e1dee795f8cfb83c867f0c6db8de2c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/awb-live.js",
+        "sha256": "0153316a7e2649cf1b72e44dc04f13335c46d774929da399f8519ae0261208c8",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/awb-loader.js",
+        "sha256": "3f6229ce12c1dd2b81f95a41dd5ed515a6cc4f67dafa38e545127f04d814799c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/awb-ready.js",
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/color-diagnostics.js",
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/field.js",
+        "sha256": "6204a9881069a9590dc825ab9de643ed6d7b8157d6bc510f160b6827924c4d28",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/native.js",
+        "sha256": "071426cbe1e1bed51a651dd59aa9e28ee30cdc916304a214474cb75ccf566afb",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/prime.js",
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/raw-cfa.js",
+        "sha256": "8db155e2150a5c6d5990f7d81dd98281cb68e29fc45b51782950288a1effcd70",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/readonly.js",
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/myron-os4040/scripts/tele-awb.js",
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/profile.json",
+        "sha256": "521838e39fd5249487e4ec677e5fc2732e63b934c021074d25f5d7793a6920b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/aec-loader.js",
+        "sha256": "7cee3b994cced2449bd445490df12d7bef5c38336d64cf22693ad9c4aaaf8edc",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/awb-live.js",
+        "sha256": "022c190c6ab35343921e73b27ffbc8041d06b313048ecfa7b6b601777e78ab7c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/awb-loader.js",
+        "sha256": "3f6229ce12c1dd2b81f95a41dd5ed515a6cc4f67dafa38e545127f04d814799c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/awb-ready.js",
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/color-diagnostics.js",
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/field.js",
+        "sha256": "99b46af6b8f53341a5d639bf49d025033f276e5928df5bc6088315965f5e6166",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/native.js",
+        "sha256": "9172852c80ba49cc1f476bd509dd7d84d28df1ed1d30b8f2303aa215508789a0",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/prime.js",
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/raw-cfa.js",
+        "sha256": "ad18552c8c9ce3e816895fecf06865b9d53ea2998c6dd12823f9728a1a32c9fa",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/readonly.js",
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora-os4020/scripts/tele-awb.js",
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/aec-loader.js",
+        "sha256": "7cee3b994cced2449bd445490df12d7bef5c38336d64cf22693ad9c4aaaf8edc",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/awb-live.js",
+        "sha256": "0ef6b76a617ba992706af76fbc4b5de7cf22008d9e79f86ab0ef409fdc42a566",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/awb-loader.js",
+        "sha256": "3f6229ce12c1dd2b81f95a41dd5ed515a6cc4f67dafa38e545127f04d814799c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/awb-ready.js",
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/color-diagnostics.js",
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/field.js",
+        "sha256": "807eeb1d601a46a9756594c802aab3787fd1a1036576ef8107d20ea1c3227a54",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/native.js",
+        "sha256": "8028ebeadedcefe3cbf67eda0934b268968e237818340e4940f7b6651a46c95e",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/prime.js",
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/raw-cfa.js",
+        "sha256": "6afb883163aef67365c1e356e5bc2655d52b862fb33c1b36fabe4973f52c1373",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/readonly.js",
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pandora/scripts/tele-awb.js",
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/cfa-coverage.json",
+        "sha256": "be769c35f29a3193a8e74d18b1f9c5d1cb46ac519ebe2460095f93be19c7880e",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/profile.json",
+        "sha256": "5dfbdd4c499bec73d7a3dc0ddc3c5c937cd9f4eee9504d09eb97ece4ba45f271",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/aec-loader.js",
+        "sha256": "72f3d194a872d1924762b1f1433df46fb8091eb8a869b7070fe24ba068746418",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/awb-live.js",
+        "sha256": "cfc378e9b6bea38972ebba1f85c1994dc21b2ecc5adbcb87bdcea8ee3208fc87",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/awb-loader.js",
+        "sha256": "3f6229ce12c1dd2b81f95a41dd5ed515a6cc4f67dafa38e545127f04d814799c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/awb-ready.js",
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/color-diagnostics.js",
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/field.js",
+        "sha256": "1280733252411d92c22f22d24757b6bf2a7e0bbc1ef778a19e9f50e7c5faf370",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/native.js",
+        "sha256": "368a35670c5cff643c1543af14d1f4bcbf8f8e83f9e203a4ca582a1d941eddbb",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/prime.js",
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/raw-cfa.js",
+        "sha256": "9a336275df7d4a17a6a92236fa7c09596abbd875128205d377b21b3849e5898d",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/readonly.js",
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os40040/scripts/tele-awb.js",
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/cfa-coverage.json",
+        "sha256": "34fdff67e621d19e987de6fa5ab161fdd784e00c83cf4c767bc218ce8db5c130",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/profile.json",
+        "sha256": "1143eee8a267cbe8064b0c384b5cb9d0a4c048105d22bd28aa95cd98467bbdb5",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/aec-loader.js",
+        "sha256": "72f3d194a872d1924762b1f1433df46fb8091eb8a869b7070fe24ba068746418",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/awb-live.js",
+        "sha256": "2860eee93f217cc60f07b7523d08b3469b911620b521aad86c399a1584ddf302",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/awb-loader.js",
+        "sha256": "3f6229ce12c1dd2b81f95a41dd5ed515a6cc4f67dafa38e545127f04d814799c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/awb-ready.js",
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/color-diagnostics.js",
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/field.js",
+        "sha256": "333ff0bd4cec2d7eb5420c112aabe0171f10d898997ff138ef88cdd840176bdb",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/native.js",
+        "sha256": "91ed73566c8e9fbf42158f822653ffae36441758bbf4c3148f5363fa05affcfe",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/prime.js",
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/raw-cfa.js",
+        "sha256": "a154748deae16e0b3b07fb452faa6e5955e06ef50a5fc820ee6db7001442dd28",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/readonly.js",
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle-os4020/scripts/tele-awb.js",
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle/profile.json",
+        "sha256": "c147621cf2388e35a3b4aab24979384961ec5899574402cbceb9b8fe0a7013f7",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle/scripts/aec-loader.js",
+        "sha256": "72f3d194a872d1924762b1f1433df46fb8091eb8a869b7070fe24ba068746418",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle/scripts/awb-live.js",
+        "sha256": "a644485f1acefbf016e7009d8e085529c2d4809bd1636c79db347c4f216e5c10",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle/scripts/awb-loader.js",
+        "sha256": "3f6229ce12c1dd2b81f95a41dd5ed515a6cc4f67dafa38e545127f04d814799c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle/scripts/field.js",
+        "sha256": "8860e2fcd6a79f6ee15ae17e67bf7a932f9b2b4dfe9ace62f884403e7cd8600b",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle/scripts/native.js",
+        "sha256": "0ca47daca4dafbab95d69d46f0697c97e5eb6debe66572ee9068899aaf9ed38c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle/scripts/prime.js",
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle/scripts/raw-cfa.js",
+        "sha256": "77c4df2c03760a2716c99fd5c05f63399b66124c498966426128c170e0cb94a9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle/scripts/readonly.js",
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/popsicle/scripts/tele-awb.js",
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/cfa-coverage.json",
+        "sha256": "954b9362718dbb167af169aa9c048194c642ec4f3fa233454554f61df9b92b8e",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/profile.json",
+        "sha256": "ce0dba2993b7b294ac27e63fa2f47868ac8e5e4b23e7e9b93c3ece46e687b258",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/aec-loader.js",
+        "sha256": "3878e9d0fcc683d32ebf7e7a5604fb50117e0c217ede4813b48b13d57149fb3b",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/awb-live.js",
+        "sha256": "39a0ac27a8f62c9c9c0eb09d7c8bfb0ea464f9471fdab4150fe2eecadbf58a0b",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/awb-loader.js",
+        "sha256": "3f6229ce12c1dd2b81f95a41dd5ed515a6cc4f67dafa38e545127f04d814799c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/awb-ready.js",
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/color-diagnostics.js",
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/field.js",
+        "sha256": "ca312e780e82256f91d759238ce47f946539e5edf695243045543abb5a031a4c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/native.js",
+        "sha256": "2a5aef45f414dccc0396974a7225b9146ef5ffb8b385a1f9387a641f9298728f",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/prime.js",
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/raw-cfa.js",
+        "sha256": "315127e2073c9b2701b41e10696c577a7230f023895823ced1877d5a08a179c3",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/readonly.js",
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4020/scripts/tele-awb.js",
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/cfa-coverage.json",
+        "sha256": "2dc82af24923af3ee8c2e13b00614067c91e941809706179edde6a4ea63500c9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/profile.json",
+        "sha256": "88dd61b75b088339c94f71e92559b92a0698af2d2055b1fd9fc14383c298a018",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/aec-loader.js",
+        "sha256": "3878e9d0fcc683d32ebf7e7a5604fb50117e0c217ede4813b48b13d57149fb3b",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/awb-live.js",
+        "sha256": "3c9de5faac3833ca0482100c9ec225ee7138166aebea0dd04d65d387e6ddaab3",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/awb-loader.js",
+        "sha256": "3f6229ce12c1dd2b81f95a41dd5ed515a6cc4f67dafa38e545127f04d814799c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/awb-ready.js",
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/color-diagnostics.js",
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/field.js",
+        "sha256": "c51aea3a0ed6f88756e05096339658d2db1698919aa6dff003b32612e47b7352",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/native.js",
+        "sha256": "f0e914e73bcd35b1346a5cf6a1a5bc95abd61028740d53af9a0e31d9e3a789c1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/prime.js",
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/raw-cfa.js",
+        "sha256": "9025f5ba708bb105d74130fe685fd9a02103a5fdaa4456f0640fe3ddfdbd8995",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/readonly.js",
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding-os4040/scripts/tele-awb.js",
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding/profile.json",
+        "sha256": "c581d928bf141ba50651991cd2a51c2592f5156fbbf9e4f8a95d45c80341e907",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding/scripts/aec-loader.js",
+        "sha256": "3878e9d0fcc683d32ebf7e7a5604fb50117e0c217ede4813b48b13d57149fb3b",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding/scripts/awb-live.js",
+        "sha256": "6266f3cf4128fc2bd59e623254b80a6a665783e65f426e94cfa5b239eef26829",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding/scripts/awb-loader.js",
+        "sha256": "3f6229ce12c1dd2b81f95a41dd5ed515a6cc4f67dafa38e545127f04d814799c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding/scripts/field.js",
+        "sha256": "f69b9c8974e253f35e4097d8b1f8405ebd4b2583971752281274a28293d1b4cb",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding/scripts/native.js",
+        "sha256": "617945e83526036100ecedf9eddc84c5a032ad1b935ca163d073b1c85a36ba40",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding/scripts/prime.js",
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding/scripts/readonly.js",
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "profiles/pudding/scripts/tele-awb.js",
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "root-runtime.sh",
+        "sha256": "c0930477b1878711e8daf1b59b44d9db7a63022190a4f4fd31bf7f0163bd6b0b",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/aec-loader.js",
+        "sha256": "7cee3b994cced2449bd445490df12d7bef5c38336d64cf22693ad9c4aaaf8edc",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/awb-live.js",
+        "sha256": "0ef6b76a617ba992706af76fbc4b5de7cf22008d9e79f86ab0ef409fdc42a566",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/awb-loader.js",
+        "sha256": "3f6229ce12c1dd2b81f95a41dd5ed515a6cc4f67dafa38e545127f04d814799c",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/awb-ready.js",
+        "sha256": "58866a2c4dfcb1cc73f67811054292f46f2b056f7c7de8b0b5e0ac354acaaab5",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/color-diagnostics.js",
+        "sha256": "7e3ff3926e1f3af963398c18b553146737e697eb51299cb660726b10202c8271",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/field.js",
+        "sha256": "807eeb1d601a46a9756594c802aab3787fd1a1036576ef8107d20ea1c3227a54",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/native.js",
+        "sha256": "8028ebeadedcefe3cbf67eda0934b268968e237818340e4940f7b6651a46c95e",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/prime.js",
+        "sha256": "9dcdfa33ad450e98301a50456bb7ae144ab60f64d5377234ca80560303fe8651",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/raw-cfa.js",
+        "sha256": "6afb883163aef67365c1e356e5bc2655d52b862fb33c1b36fabe4973f52c1373",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/readonly.js",
+        "sha256": "dbc8a27b6a817434e4169e0f03d31719705887a52765e217bc797d6b6158e4b9",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "scripts/tele-awb.js",
+        "sha256": "90c228048e22fb7404658251b4ee5a85d4eb6183b4f89ed524f81d15510226b1",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "service.sh",
+        "sha256": "bbb7fd017efd98df9fa431ca1416beb09cd87e3ba712843bcf4c80a55d3633df",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "session.sh",
+        "sha256": "aa2fb2c643e8fbc188e12e185b56f626518659239a3fcc319c09198268896668",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "source-scripts.json",
+        "sha256": "02762a762f722f89c543ee4ee5cce66fed4d00de5551fce3e0bd67993a7d8a28",
+        "source": "248 ZIP runtime.sha256"
+      },
+      {
+        "path": "uninstall.sh",
+        "sha256": "ba2070b8c56c73a64ccb775000f3271bd30adae007cbbb574d8e440c156ec663",
+        "source": "248 ZIP runtime.sha256"
+      }
+    ]
+  }
+}

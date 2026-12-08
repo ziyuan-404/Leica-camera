@@ -1,0 +1,21 @@
+{
+  "status": "DELIVERED_HOST_ONLY_TEST",
+  "versionCode": 308,
+  "versionName": "0.308",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.308-build308-K90PM-OS4050-Test-KernelSU.zip",
+  "zipSHA256": "3cdb8fb66f7f4132d1e98a787b4624101cbf5d8d4f613dcfcf36a3d280cf90f5",
+  "zipBytes": 917835754,
+  "zipMemberCount": 263,
+  "allMembersShaAndCrcVerified": true,
+  "fileModesPreserved": true,
+  "zipHardlinkedToEvidence": true,
+  "assemblyReceiptSHA256": "7be58971e2a6971a4541b3a7d3af3cee72d48a813e4d00a2628efbe45fc6137b",
+  "buildReceiptSHA256": "aa6f94cbd0c8cd4575d0e7303ebe42c1d99d5b3cb6c74d37a7960b829f3c0760",
+  "moduleTreeSHA256": "c3ce911eab7a30997e3b2bd4058ff4151fe95584e6dec7c934b19e9c3143305b",
+  "runtimeIndexSHA256": "38bee4ca293fa65a6e5a233b6082211fbc8404c0ccce797711ac00b860340f00",
+  "profileCount": 12,
+  "deviceVerified": false,
+  "phoneAccessed": false,
+  "cloudSubmissions": 0,
+  "testPackageExplicitlyRequested": true
+}

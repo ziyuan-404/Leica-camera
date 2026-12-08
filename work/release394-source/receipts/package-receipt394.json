@@ -1,0 +1,16 @@
+{
+  "status": "PASS_M10R_ASD_EXPERIMENTAL_ZIP",
+  "zip": "/Volumes/d/18pm_camera/zip/Leica-camera-0.394-build394-M10R-ASD-Color-Experimental-KernelSU.zip",
+  "sha256": "145cfdb9ad242c4b71a21e9ea90d8568299e3f2a6eba84d6a08304a60fb70b99",
+  "bytes": 995587013,
+  "entries": 350,
+  "version": 394,
+  "moduleTree": "f7a8bba8fae9b65bedd5bbe22dac63711ff2fcc3fa9c8fcf620f8f9d0d28ff0b",
+  "warnings": [
+    "M10R source ASD snapshot route host tested only",
+    "Green-magenta/exposure requires physical photo verification",
+    "75mm bokeh crash remains unresolved",
+    "No target phone testing"
+  ],
+  "phoneVerifiedComplete": false
+}
